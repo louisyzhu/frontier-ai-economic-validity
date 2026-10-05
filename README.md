@@ -1,4 +1,4 @@
-# One Capability or Many? — Testing the Economic Validity of Frontier AI Benchmarks
+# One Capability or Many? Structural and Predictive Tests of Benchmark Validity Disagree About Economic Benchmarks for Frontier AI
 **Louis Yiven Zhu** · Department of Statistics, London School of Economics
 
 Reproducibility bundle for the submitted paper. All results trace to the SHA-256-pinned data snapshots
@@ -84,6 +84,8 @@ and k-factor rungs that every reported quantity is built from agreed to ~1e-7 on
 divergence there is a platform fact, not a broken pipeline, and the assertions above are what
 decide whether it matters.
 
+**Independent recomputation.** [benchprobe v0.1.0](https://github.com/louisyzhu/benchprobe) ([doi 10.5281/zenodo.22705351](https://doi.org/10.5281/zenodo.22705351)) re-derives this paper's twelve archived result tables from the pinned snapshot by one command, `python -m benchprobe.report one-capability --out DIR`. Its reproducibility ledger records the tier of each. The tables recompute to the archive's printed precision, two bootstrap tables are statistically reproduced because their random stream is unrecorded, and `lobo_rung_summary.csv` is recomputed byte for byte under `--full-ladder` and regenerated on the fast path.
+
 **Tables that ship without notebook derivation.** Twelve result tables are read by the notebook
 rather than recomputed in it: `loadings_raw.csv`, `loadings_residualised.csv`,
 `task1_structure_results.json`, `cluster_validation.csv`, `lobo_rung_summary.csv`,
@@ -123,17 +125,19 @@ repository for the code and pinned data:
 ```bibtex
 @misc{zhu2026onecapability,
   author = {Zhu, Louis Yiven},
-  title  = {One Capability or Many? Testing the Economic Validity of Frontier AI Evaluation},
+  title  = {One Capability or Many? Structural and Predictive Tests of Benchmark Validity
+            Disagree About Economic Benchmarks for Frontier AI},
   year   = {2026},
   eprint = {2608.29420},
   archivePrefix = {arXiv},
-  url    = {https://arxiv.org/abs/2608.29420}
+  note   = {Version 2},
+  url    = {https://arxiv.org/abs/2608.29420v2}
 }
 
 @misc{onecapability_code,
   author = {Zhu, Louis Yiven},
-  title  = {One Capability or Many? Testing the Economic Validity of Frontier AI Evaluation
-            --- code and pinned data},
+  title  = {One Capability or Many? Structural and Predictive Tests of Benchmark Validity
+            Disagree About Economic Benchmarks for Frontier AI (code and pinned data)},
   year   = {2026},
   howpublished = {\url{https://github.com/louisyzhu/frontier-ai-economic-validity}}
 }
@@ -158,11 +162,12 @@ the exact bytes so results are stable regardless of live-page drift.
 ## Status
 - [x] **Phase 1** — extraction, access & licensing audit, density gate → **PASS**
 - [x] **Phase 2** — EDA + Task-1 unsupervised structure (PCA / ML-EFA / clustering; date residualisation)
-      → **RQ1 adjudicated**: H1 supported (74.5%), H2(i) supported (logistic-fit date-R²=0.505; OLS 0.477), H2(ii) not met
+      → **RQ1 adjudicated**: H1 supported (74.5%, the first factor's share of common variance in the exploratory three-factor solution), H2(i) supported (logistic-fit date-R²=0.505; OLS 0.477), H2(ii) not met
       (14.9pp < 15pp), H3 supported under over-extraction (PA retains k=1). See `PHASE2_REPORT.md`.
 - [x] **Phase 3** — Task-2 predictive validity (LOBO regression, nested 5×5 CV, 4 learners)
-      → **H4 SUPPORTED**: k-factor beats single mean-index on pooled economic block (ΔMSE +0.037,
-      95% CI [+0.019,+0.055]) and 3/4 economic columns; far larger gain over date/scale. See `PHASE3_REPORT.md`.
+      → **H4 SUPPORTED**: k-factor beats single mean-index on pooled economic block under ridge, the best-fitting linear
+      learner (ΔMSE +0.037, 95% CI [+0.019,+0.055]), and on 3/4 economic columns; elastic net gives
+      +0.036, and the advantage reverses for random forest (−0.23) and gradient boosting (−0.18); far larger gain over date/scale. See `PHASE3_REPORT.md`.
 - [x] **Phase 4** — paper written as **LaTeX** in two column layouts (`paper_singlecol.tex`,
       `paper_twocol.tex`) sharing one body, appendix, and bibliography. Times New Roman via newtx,
       clickable numeric citations via hyperref, booktabs tables, one-per-line equations. Byline
