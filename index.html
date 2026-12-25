@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Capability or Many? Structural and Predictive Tests of Benchmark Validity Disagree About Economic Benchmarks for Frontier AI</title>
+<meta name="description" content="Four economic AI benchmarks form no group of their own, and linear models still guess them better from three factor scores than from one average. Tree models reverse that. Paper by Louis Yiven Zhu, University of Oxford.">
+<link rel="canonical" href="https://louisyzhu.github.io/frontier-ai-economic-validity/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="One Capability or Many?">
+<meta property="og:description" content="A structural test finds no separate group among four economic AI benchmarks. A predictive test finds that one average misses something about them, with linear models only.">
+<meta property="og:url" content="https://louisyzhu.github.io/frontier-ai-economic-validity/">
+<meta property="og:image" content="https://louisyzhu.github.io/frontier-ai-economic-validity/media/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#D3E2EC">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/besley-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/alegreya-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/alegreya-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<noscript><style>.tabs,.under,.bench,#say,#read,.axis,#dates,#who,.play,.copy{display:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="page">
+  <div>
+    <h1>One Capability or Many?</h1>
+    <p class="sub">Structural and Predictive Tests of Benchmark Validity Disagree About Economic Benchmarks for Frontier AI</p>
+  </div>
+  <div class="by">
+    <p><a href="https://louisyzhu.github.io/">Louis Yiven Zhu</a><br>University of Oxford<br>September 2026</p>
+    <nav aria-label="Paper links">
+      <a href="https://arxiv.org/abs/2608.29420">Paper</a>
+      <a href="https://github.com/louisyzhu/frontier-ai-economic-validity">Code and data</a>
+      <a href="#cite">Cite</a>
+    </nav>
+  </div>
+  <p class="lede">Leaderboards now score AI models on economic benchmarks, built to stand in for paid professional work and multi-step tool use. We ask whether four of them measure something that one overall score misses, using the scores of 96 AI models, some at several reasoning settings, on twelve benchmarks. A structural test says no. A predictive test says yes with linear models and no with tree models.</p>
+</header>
+
+<main id="main">
+
+<section class="page two" aria-label="The two tests">
+  <article>
+    <h2>Structural test</h2>
+    <p class="ask">Do the four economic benchmarks form a group of their own?</p>
+    <p class="answer">No. <span>no second pattern beats chance</span></p>
+    <p>If the four formed a group, the scores would hold a second pattern that beats chance. Only one pattern does, since the next carries 0.91 benchmarks&rsquo; worth of variation and random scores reach 1.57. Our analysis plan, fixed before the data were captured, sets the test on scores with the release-date trend removed, and one pattern passes either way.</p>
+    <figure id="patterns">
+      <fieldset class="tabs"><legend class="hush">Scores to sort</legend>
+        <label><input type="radio" name="sort" value="pattern" checked><span>As scored</span></label>
+        <label><input type="radio" name="sort" value="dated"><span>Release date removed</span></label>
+      </fieldset>
+      <div class="rows" role="img" aria-label="Variation carried by each shared pattern, in benchmarks. The first pattern carries 9.53, the second 0.91, the third 0.42 and the other nine together 1.14. Random scores reach 1.79, 1.57 and 1.41.">
+        <div style="--v:9.525;--r:1.792"><span>First <b>9.53</b></span><i class="bar"></i><i class="reach"></i></div>
+        <div style="--v:.912;--r:1.568"><span>Second <b>0.91</b></span><i class="bar"></i><i class="reach"></i><em>random scores reach 1.57</em></div>
+        <div style="--v:.422;--r:1.411"><span>Third <b>0.42</b></span><i class="bar"></i><i class="reach"></i></div>
+        <div style="--v:1.14" class="rest"><span><span>Other nine, summed</span> <b>1.14</b></span><i class="bar"></i></div>
+      </div>
+      <p class="under"><button type="button" id="draw">Draw ten random tables</button> <span id="drawn" role="status"></span></p>
+      <figcaption><b>Figure 1.</b> The variation in twelve benchmarks, one square each, sorted into shared patterns. A dashed box marks the length that 95% of random tables stay within. We recomputed the date-adjusted lengths with <span class="nb">benchprobe</span>.</figcaption>
+    </figure>
+  </article>
+  <article>
+    <h2>Predictive test</h2>
+    <p class="ask">Does one average of the other benchmarks miss something about these four?</p>
+    <p class="answer yes">Yes. <span>with linear models</span></p>
+    <p>We hide one economic benchmark and guess it from the other eleven. Linear models guess it more closely from three factor scores, weighted blends of the eleven, than from one average. With ridge regression the saving in mean squared error averages 0.037 over the four (95% interval 0.019 to 0.055). Tree models reverse the result, and the average then guesses better.</p>
+    <figure id="gains">
+      <table class="ci">
+        <thead><tr><th scope="col"><span class="hush">Benchmark</span></th><td aria-hidden="true"><i style="left:15.38%">0</i><i style="left:53.85%">0.05</i><i style="left:92.31%">0.10</i></td><th scope="col">Error saved</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">GDPval</th><td aria-hidden="true"><s style="left:23.08%;width:26.15%"></s><u style="left:35.38%"></u></td><td><b>0.026</b> <span class="nb">0.010 to 0.044</span></td></tr>
+          <tr><th scope="row"><span class="nb">Terminal-Bench</span> v2.1</th><td aria-hidden="true"><s style="left:16.15%;width:42.31%"></s><u style="left:36.92%"></u></td><td><b>0.028</b> <span class="nb">0.001 to 0.056</span></td></tr>
+          <tr><th scope="row"><span class="nb">&tau;&sup3;-Banking</span></th><td aria-hidden="true"><s style="left:21.54%;width:73.08%"></s><u style="left:58.46%"></u></td><td><b>0.056</b> <span class="nb">0.008 to 0.103</span></td></tr>
+          <tr><th scope="row"><span class="nb">&tau;&sup2;-Bench</span></th><td aria-hidden="true"><s style="left:6.92%;width:74.62%"></s><u style="left:44.62%"></u></td><td><b>0.038</b> <span class="nb">&minus;0.011 to 0.086</span></td></tr>
+          <tr class="all"><th scope="row">Mean of the four</th><td aria-hidden="true"><s style="left:30.0%;width:27.69%"></s><u style="left:43.85%"></u></td><td><b>0.037</b> <span class="nb">0.019 to 0.055</span></td></tr>
+        </tbody>
+      </table>
+      <figcaption><b>Figure 2.</b> Error that three factor scores save on each economic benchmark, with 95% intervals, for ridge regression. Scores are standardised, so the unit is a squared standard deviation. The same change adds 0.23 to the error of a random forest and 0.18 to that of gradient boosting.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section class="page" aria-label="Animation">
+  <figure class="loop">
+    <video id="loop" autoplay muted loop playsinline poster="media/poster.jpg" aria-label="A table of 96 AI models by twelve benchmarks. On the left its variation sorts into one long shared pattern and several that random scores also reach, and the answer is No. On the right each economic benchmark is hidden and guessed. With a linear model the misses from three factors add up to less than those from one average, with a tree model to more, and the answer is Yes, with a linear model.">
+      <source src="media/one-capability-loop-tall.mp4" type="video/mp4" media="(max-width:900px)">
+      <source src="media/one-capability-loop.mp4" type="video/mp4">
+    </video>
+    <figcaption><b>Figure 3.</b> Both tests on one table, with the scores as published. Each row is an AI model, each column a benchmark, and darker means a higher score. Dashed boxes mark the length that 95% of random tables stay within. The red columns average the squared misses over the economic four, for ridge regression and for a random forest, and the bracket is the 95% interval of the saving. The factor strips are fitted on all 96 models, and each guess uses a fit that leaves its model out. <button type="button" class="play" data-for="loop">Pause</button></figcaption>
+  </figure>
+</section>
+
+<section class="page spread" id="hide">
+  <div>
+    <h2>Hide a benchmark and guess it</h2>
+    <p>Pick a benchmark to hide. The other eleven then guess it for each AI model, using a fit that never saw that model. One guess rests on their average, which weighs all eleven alike. The other rests on three factor scores, blends whose weights are fitted afresh for each hidden benchmark. On all twelve benchmarks, those blends follow agentic work, academic knowledge and hard reasoning.</p>
+  </div>
+  <div>
+    <p>The saving extends to the other eight benchmarks, where it averages 0.048 with ridge regression and only Humanity&rsquo;s Last Exam (HLE) loses. For a linear model, one average therefore misses structure well beyond the economic four. With either tree model, the average guesses better on all twelve.</p>
+  </div>
+  <figure id="lab" class="wide">
+    <fieldset class="tabs learner"><legend class="hush">Guess with</legend>
+      <div role="group" aria-labelledby="linear"><b id="linear">Linear models</b><label><input type="radio" name="fit" value="ridge" checked><span>Ridge regression</span></label><label><input type="radio" name="fit" value="elasticnet"><span>Elastic net</span></label></div>
+      <div role="group" aria-labelledby="trees"><b id="trees">Tree models</b><label><input type="radio" name="fit" value="rf"><span>Random forest</span></label><label><input type="radio" name="fit" value="gbm"><span>Gradient boosting</span></label></div>
+    </fieldset>
+    <div class="bench">
+      <fieldset id="list"><legend>Hide</legend></fieldset>
+      <div id="view">
+        <div class="heads" aria-hidden="true"><span class="h0">the other eleven</span><span class="m1">miss</span><span class="h1">guess from<br>one average</span><span class="h2">actual<br>score</span><span class="h3">guess from<br>three factors</span><span class="m3">miss</span></div>
+        <div id="stage" tabindex="0" role="slider" aria-label="AI model, oldest first" aria-valuemin="1" aria-valuemax="96" aria-valuenow="1"><canvas></canvas></div>
+        <div class="sums"><p><b id="m0"></b>mean squared error</p><p><b id="m1"></b>mean squared error</p></div>
+      </div>
+    </div>
+    <p id="say" role="status"></p>
+    <p id="read" aria-live="off"></p>
+    <figcaption><b>Figure 4.</b> Real scores of 96 AI models, oldest at the top. Each red bar is the distance from a guess to the actual score, and the blocks below show the mean of the squared distances. Beside each benchmark, a blue bar to the right is error that three factor scores save, and a red outline to the left is error they add. The paper gives intervals for the economic four, with ridge regression.</figcaption>
+    <noscript><p>This figure needs JavaScript. Sections 5.4 and 5.5 and Appendix&nbsp;L of the paper give the results.</p></noscript>
+  </figure>
+</section>
+
+<section class="page spread" id="why">
+  <div>
+    <h2>Why both answers stand</h2>
+    <p>The tests set different bars. The structural test asks for a whole further pattern that beats chance, which is a high bar with 96 models. The predictive test asks only for a saving in error, on models left out of the fit, whose 95% interval excludes zero.</p>
+    <p>With ridge regression, one average already explains 77% of the variation in a hidden economic score, and three factor scores explain 81%. The further patterns are too weak to beat chance, and they still hold enough to improve a linear guess. Tree models guess worse from three factors than from the average. A claim that a benchmark is valid should therefore say which test it passed.</p>
+  </div>
+  <figure>
+    <div class="stack" role="img" aria-label="With ridge regression, one average explains 77 percent, three factor scores add 4 percent, and 19 percent is missed.">
+      <span class="s1"><b>77%</b> explained by one average</span><span class="s2"></span><span class="s3"><b>19%</b> missed</span><span class="tag"><b>4%</b> added by three factor scores</span>
+    </div>
+    <figcaption><b>Figure 5.</b> Variation in a hidden economic score that the other eleven benchmarks explain on models left out of the fit, averaged over the economic four. Ridge regression, <i>R</i>&sup2; of 0.771 and 0.808.</figcaption>
+  </figure>
+</section>
+
+<section class="page spread" id="time">
+  <div>
+    <h2>The leading factor tracks release date</h2>
+    <p>Newer models tend to score higher on all twelve benchmarks, and release date accounts for about half of the variation in the leading factor, the first of the three blends <span class="nb">(<i>R</i>&sup2; = 0.505)</span>. Removing the date trend also lowers the first factor&rsquo;s share of the variation that the benchmarks have in common, from 74.5% to 59.6%. That drop falls just short of the fifteen points that our plan required, and its 95% interval <span class="nb">(&minus;5.3 to 32.7)</span> includes zero.</p>
+    <p>A leaderboard that ranks models released months apart therefore ranks them largely along an axis that tracks release date. A comparison within one release window holds that trend fixed, as a buyer choosing between current models needs.</p>
+  </div>
+  <figure>
+    <p class="axis">Leading factor</p>
+    <svg id="dates" role="img" aria-label="Scatter of 96 models. The fitted leading factor rises from about minus 1.3 in July 2024 to 1.1 in June 2026. Models released in 2026 range from minus 1.4 to 1.9."></svg>
+    <p id="who" aria-live="off"></p>
+    <figcaption><b>Figure 6.</b> Leading factor of the rotated three-factor solution against release date, in standard deviations, with the logistic fit. The shares in the text come from the unrotated solution.</figcaption>
+    <noscript><p>This figure needs JavaScript. Section&nbsp;5.2 of the paper gives the result.</p></noscript>
+  </figure>
+</section>
+
+<section class="page spread" id="use">
+  <div>
+    <h2>Two tests for a new benchmark</h2>
+    <p>Anyone who releases a benchmark can run both tests once a leaderboard publishes its scores and each model&rsquo;s release date. The structural step removes the date trend and asks whether the benchmark separates from the factor that all of them share. The predictive step hides the benchmark and asks whether several factors guess it better than one average, with a linear model and with tree models beside it. Our library <a href="https://github.com/louisyzhu/benchprobe"><span class="nb">benchprobe</span></a> runs both from one table of scores.</p>
+    <p>The predictive step needs related benchmarks on the same leaderboard. A benchmark for something that they do not cover needs an outside criterion.</p>
+  </div>
+  <table>
+    <caption><b>Table 1.</b> What the two results say together.</caption>
+    <thead><tr><th scope="col">Structural</th><th scope="col">Predictive</th><th scope="col">The benchmark adds</th></tr></thead>
+    <tbody>
+      <tr><td>Passes</td><td>Passes</td><td>A construct that the others do not measure</td></tr>
+      <tr class="here"><td>Fails</td><td>Passes</td><td>Structure it shares with the others, which one average misses<br><span>The economic four together, with linear models</span></td></tr>
+      <tr><td>Fails</td><td>Fails</td><td>The progress trend, measured again</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="page spread" id="limits">
+  <div>
+    <h2>Limits</h2>
+    <p>The three-factor solution is exploratory. When we force three factors, the economic four load together on one of them, yet no criterion supports three. With ridge regression the saving holds for any number from two to five, and a confirmatory test needs another snapshot.</p>
+    <p>Our plan did not say which model should do the guessing. We report ridge regression, which had the lowest average error on the economic four with either kind of guess, and the other three beside it.</p>
+    <p>Some models appear at several reasoning settings. With one row per base model the saving over the four is 0.038 (0.020 to 0.056). Single benchmarks vary more, and GDPval&rsquo;s own saving falls to 0.004 there.</p>
+  </div>
+  <div>
+    <p>Each economic benchmark is guessed with the other three among its companions, and we did not hide all four at once. Our plan also counted <span class="nb">Terminal-Bench</span> Hard as economic, and the paper places it with scientific coding.</p>
+    <p>The scores come from one leaderboard on one day, and the economic results rest on the 96 models that carry all twelve benchmarks. Release date stands in for everything that arrives with newer models, real progress included. Neither test shows how a model performs in professional work.</p>
+    <p>We fixed the hypotheses and thresholds before capturing the data and <a href="https://doi.org/10.17605/OSF.IO/VD34J">deposited the plan</a> afterwards. Appendix&nbsp;J of the paper lists every departure from it.</p>
+  </div>
+</section>
+
+<section class="page spread" id="cite">
+  <div>
+    <h2>Citation</h2>
+    <p>The <a href="https://arxiv.org/abs/2608.29420">paper</a>, the <a href="https://github.com/louisyzhu/frontier-ai-economic-validity">data and the notebook</a> are public, and <a href="https://doi.org/10.5281/zenodo.22705351"><span class="nb">benchprobe</span></a> recomputes the main results from the leaderboard as saved on 6&nbsp;July 2026.</p>
+    <p><button type="button" class="copy">Copy BibTeX</button></p>
+  </div>
+  <pre tabindex="0" role="region" aria-label="BibTeX entry"><code id="bib">@misc{zhu2026onecapability,
+  title = {One Capability or Many? Structural and Predictive Tests of Benchmark Validity Disagree About Economic Benchmarks for Frontier {AI}},
+  author = {Zhu, Louis Yiven},
+  year = {2026},
+  eprint = {2608.29420},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG}
+}</code></pre>
+</section>
+
+</main>
+
+<footer class="page">
+  <p>All scores originate with <a href="https://artificialanalysis.ai/leaderboards/models">Artificial Analysis</a>, from its public leaderboard on 6 July 2026. It does not endorse this work. The figures use the derived tables released with the paper under CC&nbsp;BY&nbsp;4.0. We refitted the guesses in Figures 3 and 4 and the factor scores in Figure 6 with <span class="nb">benchprobe</span>, and every printed error is the value archived with the paper.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
