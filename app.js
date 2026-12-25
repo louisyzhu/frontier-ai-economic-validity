@@ -2,7 +2,7 @@
 'use strict';
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const D = window.ONE, N = D.names.length, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const INK = '#0F2236', QUIET = '#3F566C', EMPTY = '#C2D4E1', TRACK = '#A9BFCF', GROUND = '#D3E2EC', BLUE = '#3A5A8C', LIGHT = '#7F99BD', MISS = '#AD3712';
+const INK = '#0F2236', QUIET = '#3F566C', EMPTY = '#C2D4E1', TRACK = '#A9BFCF', GROUND = '#D3E3EC', BLUE = '#3A5A8C', LIGHT = '#7F99BD', MISS = '#AD3712';
 const minus = s => String(s).replace('-', '\u2212'), sd = v => minus((v / 100).toFixed(2));
 const day = s => new Date(s + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 

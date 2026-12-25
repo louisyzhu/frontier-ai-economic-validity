@@ -2,7 +2,7 @@
 @font-face{font-family:"Alegreya Sans";src:url(fonts/alegreya-sans-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Alegreya Sans";src:url(fonts/alegreya-sans-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"Alegreya Sans";src:url(fonts/alegreya-sans-700.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{--ground:#D3E2EC;--ink:#0F2236;--quiet:#3F566C;--empty:#C2D4E1;--track:#A9BFCF;--blue:#3A5A8C;--light:#7F99BD;--miss:#AD3712;--gap:clamp(36px,5.6vw,84px)}
+:root{--ground:#D3E3EC;--ink:#0F2236;--quiet:#3F566C;--empty:#C2D4E1;--track:#A9BFCF;--blue:#3A5A8C;--light:#7F99BD;--miss:#AD3712;--gap:clamp(36px,5.6vw,84px)}
 *{box-sizing:border-box}
 html{background:var(--ground);color:var(--ink);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font:400 20px/1.5 "Alegreya Sans",system-ui,sans-serif;font-variant-numeric:lining-nums;overflow-x:hidden}
