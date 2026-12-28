@@ -4,73 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>One Capability or Many?</title>
-<meta name="description" content="Do economic benchmarks for AI measure something that general benchmarks miss? Two tests on one leaderboard give opposite answers.">
-<meta property="og:title" content="One Capability or Many?">
-<meta property="og:description" content="Do economic benchmarks for AI measure something that general benchmarks miss? Two tests on one leaderboard give opposite answers.">
-<meta property="og:image" content="https://louisyzhu.github.io/frontier-ai-economic-validity/media/loop.jpg">
-<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://louisyzhu.github.io/papers/one-capability/">
+<meta http-equiv="refresh" content="0; url=https://louisyzhu.github.io/papers/one-capability/">
+<script>location.replace('https://louisyzhu.github.io/papers/one-capability/' + location.hash)</script>
 </head>
-<body>
-
-<h1>One Capability or Many? Structural and Predictive Tests of Benchmark Validity Disagree About Economic Benchmarks for Frontier AI</h1>
-<p class="by"><a href="https://louisyzhu.github.io/">Louis Yiven Zhu</a><br>University of Oxford</p>
-<p class="links"><a href="https://arxiv.org/abs/2608.29420">arXiv</a> <a href="https://arxiv.org/pdf/2608.29420">PDF</a> <a href="https://github.com/louisyzhu/frontier-ai-economic-validity">Code and data</a> <a href="#bibtex">BibTeX</a></p>
-
-<figure>
-<video id="film" autoplay muted loop playsinline controls poster="media/loop.jpg" data-tall="media/loop-tall.jpg" aria-label="A table of 96 AI models by twelve benchmarks is tested twice. Its variation sorts into one long shared pattern, and no second pattern beats random scores. Each economic benchmark is then hidden and guessed, and a linear model makes a smaller error with three factors than with one average.">
-<source src="media/loop-tall.mp4" media="(max-width:600px)" type="video/mp4">
-<source src="media/loop.mp4" type="video/mp4">
-</video>
-<figcaption><b>Figure 1.</b> The two tests on the same scores. Rows are 96 AI models and columns are twelve benchmarks. The first test sorts the scores into shared patterns, or factors, and compares each with random scores. The second hides each economic benchmark, guesses it from the other eleven, and adds up the squared error.</figcaption>
-</figure>
-
-<p>Leaderboards now rank AI models on economic benchmarks such as GDPval and Terminal-Bench, which stand in for paid work. We ask whether four of them measure anything that general benchmarks miss.</p>
-<p>Two tests of validity give opposite answers. In a factor analysis, all twelve benchmarks share one factor and the economic four form no group of their own. In a prediction test, a linear model guesses a hidden economic score better from three factors than from one average, so the average does miss something. A claim that a benchmark is valid should therefore say which test it passed.</p>
-
-<h2>Structural test</h2>
-<p>If the economic benchmarks measured a separate ability, the scores would contain a second factor larger than chance. The second eigenvalue is 0.91, and random scores of the same size reach 1.57. The answer is the same after we remove the effect of release date.</p>
-<figure>
-<svg class="plot" viewBox="0 0 460 280" role="img" aria-label="Scree plot. The first eigenvalue is 9.53, far above the random line at 1.79. The second is 0.91, below the random line at 1.57, and the rest fall further."><line x1="35.0" x2="40.0" y1="238.0" y2="238.0"/><text x="31.0" y="242.5" text-anchor="end">0</text><line x1="35.0" x2="40.0" y1="192.4" y2="192.4"/><text x="31.0" y="196.9" text-anchor="end">2</text><line x1="35.0" x2="40.0" y1="146.8" y2="146.8"/><text x="31.0" y="151.3" text-anchor="end">4</text><line x1="35.0" x2="40.0" y1="101.2" y2="101.2"/><text x="31.0" y="105.7" text-anchor="end">6</text><line x1="35.0" x2="40.0" y1="55.6" y2="55.6"/><text x="31.0" y="60.1" text-anchor="end">8</text><line x1="35.0" x2="40.0" y1="10.0" y2="10.0"/><text x="31.0" y="14.5" text-anchor="end">10</text><line x1="54.0" x2="54.0" y1="238.0" y2="243.0"/><text x="54.0" y="257.0" text-anchor="middle">1</text><line x1="89.1" x2="89.1" y1="238.0" y2="243.0"/><text x="89.1" y="257.0" text-anchor="middle">2</text><line x1="124.2" x2="124.2" y1="238.0" y2="243.0"/><text x="124.2" y="257.0" text-anchor="middle">3</text><line x1="159.3" x2="159.3" y1="238.0" y2="243.0"/><text x="159.3" y="257.0" text-anchor="middle">4</text><line x1="194.4" x2="194.4" y1="238.0" y2="243.0"/><text x="194.4" y="257.0" text-anchor="middle">5</text><line x1="229.5" x2="229.5" y1="238.0" y2="243.0"/><text x="229.5" y="257.0" text-anchor="middle">6</text><line x1="264.5" x2="264.5" y1="238.0" y2="243.0"/><text x="264.5" y="257.0" text-anchor="middle">7</text><line x1="299.6" x2="299.6" y1="238.0" y2="243.0"/><text x="299.6" y="257.0" text-anchor="middle">8</text><line x1="334.7" x2="334.7" y1="238.0" y2="243.0"/><text x="334.7" y="257.0" text-anchor="middle">9</text><line x1="369.8" x2="369.8" y1="238.0" y2="243.0"/><text x="369.8" y="257.0" text-anchor="middle">10</text><line x1="404.9" x2="404.9" y1="238.0" y2="243.0"/><text x="404.9" y="257.0" text-anchor="middle">11</text><line x1="440.0" x2="440.0" y1="238.0" y2="243.0"/><text x="440.0" y="257.0" text-anchor="middle">12</text><path d="M40 10V238H452" fill="none" class="ax"/><text x="246.0" y="275.0" text-anchor="middle">Factor</text><text transform="translate(11 124.0) rotate(-90)" text-anchor="middle">Eigenvalue</text><polyline points="54.0,197.2 89.1,202.2 124.2,205.8 159.3,208.7 194.4,211.1 229.5,213.4 264.5,215.4 299.6,217.3 334.7,219.2 369.8,221.0 404.9,222.9 440.0,224.9" stroke="#777" stroke-dasharray="5 4"/><polyline points="54.0,20.8 89.1,217.2 124.2,228.4 159.3,230.5 194.4,233.0 229.5,234.6 264.5,235.1 299.6,235.7 334.7,236.4 369.8,236.5 404.9,237.0 440.0,237.1" stroke="#3a5a8c"/><circle cx="54.0" cy="20.8" r="3.2" fill="#3a5a8c"/><circle cx="89.1" cy="217.2" r="3.2" fill="#3a5a8c"/><circle cx="124.2" cy="228.4" r="3.2" fill="#3a5a8c"/><circle cx="159.3" cy="230.5" r="3.2" fill="#3a5a8c"/><circle cx="194.4" cy="233.0" r="3.2" fill="#3a5a8c"/><circle cx="229.5" cy="234.6" r="3.2" fill="#3a5a8c"/><circle cx="264.5" cy="235.1" r="3.2" fill="#3a5a8c"/><circle cx="299.6" cy="235.7" r="3.2" fill="#3a5a8c"/><circle cx="334.7" cy="236.4" r="3.2" fill="#3a5a8c"/><circle cx="369.8" cy="236.5" r="3.2" fill="#3a5a8c"/><circle cx="404.9" cy="237.0" r="3.2" fill="#3a5a8c"/><circle cx="440.0" cy="237.1" r="3.2" fill="#3a5a8c"/><text x="65.0" y="25.8" text-anchor="start" fill="#3a5a8c">scores</text><text x="124.2" y="196.8" text-anchor="start" fill="#555">95th percentile of random scores</text></svg>
-<figcaption><b>Figure 2.</b> Parallel analysis of the twelve benchmarks. Only the first factor exceeds random scores.</figcaption>
-</figure>
-
-<h2>Predictive test</h2>
-<p>We hide one benchmark, guess it from the other eleven, and compare two summaries of those eleven. With ridge regression, three factors reduce the error on the economic benchmarks by 0.037 (95% interval 0.019 to 0.055). On the other eight the reduction averages 0.048, so the economic benchmarks share this structure with the rest. With tree models the average does better.</p>
-<table>
-<caption><b>Table 1.</b> Mean squared error on hidden benchmarks, in squared standard deviations. The lower error in each pair is bold.</caption>
-<thead>
-<tr><th></th><th class="sp" colspan="2" scope="colgroup">Economic (4)</th><th class="sp" colspan="2" scope="colgroup">Other (8)</th></tr>
-<tr><th scope="col">Model</th><th scope="col">Average</th><th scope="col">Three factors</th><th scope="col">Average</th><th scope="col">Three factors</th></tr>
-</thead>
-<tbody>
-<tr><th scope="row">Ridge regression</th><td>0.233</td><td><b>0.196</b></td><td>0.266</td><td><b>0.218</b></td></tr>
-<tr><th scope="row">Elastic net</th><td>0.235</td><td><b>0.199</b></td><td>0.266</td><td><b>0.221</b></td></tr>
-<tr><th scope="row">Random forest</th><td><b>0.244</b></td><td>0.474</td><td><b>0.195</b></td><td>0.477</td></tr>
-<tr><th scope="row">Gradient boosting</th><td><b>0.281</b></td><td>0.465</td><td><b>0.228</b></td><td>0.440</td></tr>
-</tbody>
-</table>
-
-<h2>Limitations</h2>
-<p>The three-factor model is exploratory, and the scores come from one leaderboard on one day. Our plan took one row per base model as its unit, and the paper analyses every reasoning setting. On the planned unit the overall gain holds at 0.038, and the gain on GDPval alone falls to 0.004 (&minus;0.009 to 0.016). We wrote the <a href="https://doi.org/10.17605/OSF.IO/VD34J">analysis plan</a> before collecting the data and deposited it afterwards.</p>
-
-<h2 id="bibtex">BibTeX</h2>
-<pre tabindex="0">@misc{zhu2026onecapability,
-  title  = {One Capability or Many? Structural and Predictive Tests of
-            Benchmark Validity Disagree About Economic Benchmarks for
-            Frontier {AI}},
-  author = {Zhu, Louis Yiven},
-  year   = {2026},
-  eprint = {2608.29420},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.LG}
-}</pre>
-
-<p class="data">Scores are from the public <a href="https://artificialanalysis.ai/leaderboards/models">Artificial Analysis</a> leaderboard, 6 July 2026. Artificial Analysis does not endorse this work.</p>
-
-<script>
-var f = document.getElementById('film');
-if (matchMedia('(prefers-reduced-motion: reduce)').matches) { f.autoplay = false; f.pause(); }
-if (f.dataset.tall && matchMedia('(max-width:600px)').matches) f.poster = f.dataset.tall;
-</script>
-</body>
+<body><p>This page has moved to <a href="https://louisyzhu.github.io/papers/one-capability/">https://louisyzhu.github.io/papers/one-capability/</a>.</p></body>
 </html>
