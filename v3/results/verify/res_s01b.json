@@ -1,0 +1,162 @@
+{
+ "G96 raw|k=1": {
+  "F_lib": 3.629897083297121,
+  "F_own": 3.6298970742743917,
+  "gap": 9.022729230423465e-09,
+  "chi2_gap": 8.571592768902292e-07,
+  "max_abs_grad_free": 0.00032471377616052454,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G96 raw|k=2": {
+  "F_lib": 1.9273133045877655,
+  "F_own": 1.9273133036147574,
+  "gap": 9.730081185210793e-10,
+  "chi2_gap": 9.243577125950253e-08,
+  "max_abs_grad_free": 0.00023276940949809827,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G96 raw|k=3": {
+  "F_lib": 1.0092315373575127,
+  "F_own": 1.0092315373377811,
+  "gap": 1.9731549727453057e-11,
+  "chi2_gap": 1.8744972241080404e-09,
+  "max_abs_grad_free": 4.19022249024754e-05,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G96 raw|k=4": {
+  "F_lib": 0.4235270715452173,
+  "F_own": 0.4235270703045946,
+  "gap": 1.2406227156702698e-09,
+  "chi2_gap": 1.1785915798867563e-07,
+  "max_abs_grad_free": 9.679456908378369e-05,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G96 raw|k=5": {
+  "F_lib": 0.17248294583067114,
+  "F_own": 0.17248294100582973,
+  "gap": 4.824841415285164e-09,
+  "chi2_gap": 4.5835993445209056e-07,
+  "max_abs_grad_free": 0.00027197446896106315,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G96 date-adjusted|k=1": {
+  "F_lib": 3.4045814087595296,
+  "F_own": 3.4045814071149207,
+  "gap": 1.6446088935140324e-09,
+  "chi2_gap": 1.5623784488383308e-07,
+  "max_abs_grad_free": 9.050626473174986e-05,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G96 date-adjusted|k=2": {
+  "F_lib": 1.5783392086995787,
+  "F_own": 1.5783392076737344,
+  "gap": 1.0258442983968052e-09,
+  "chi2_gap": 9.74552083476965e-08,
+  "max_abs_grad_free": 0.00012830151503783147,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G96 date-adjusted|k=3": {
+  "F_lib": 0.7714238514090805,
+  "F_own": 0.7714238513999023,
+  "gap": 9.178213744576169e-12,
+  "chi2_gap": 8.719303057347361e-10,
+  "max_abs_grad_free": 1.3252012824394314e-05,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G96 date-adjusted|k=4": {
+  "F_lib": 0.35076407802750453,
+  "F_own": 0.35076407321447234,
+  "gap": 4.813032195016831e-09,
+  "chi2_gap": 4.5723805852659893e-07,
+  "max_abs_grad_free": 0.00014146205679861924,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G96 date-adjusted|k=5": {
+  "F_lib": 0.1747103011765332,
+  "F_own": 0.17471030113738362,
+  "gap": 3.914957247275197e-11,
+  "chi2_gap": 3.719209384911437e-09,
+  "max_abs_grad_free": 5.632259111091939e-05,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G89 raw|k=1": {
+  "F_lib": 3.503035843182124,
+  "F_own": 3.5030358363616836,
+  "gap": 6.820440212607082e-09,
+  "chi2_gap": 6.001987387094232e-07,
+  "max_abs_grad_free": 0.0008020576929447603,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G89 raw|k=2": {
+  "F_lib": 1.7560032576412752,
+  "F_own": 1.7560032572612243,
+  "gap": 3.800508796558688e-10,
+  "chi2_gap": 3.3444477409716455e-08,
+  "max_abs_grad_free": 8.477023116918494e-05,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G89 raw|k=3": {
+  "F_lib": 0.9875124144976708,
+  "F_own": 0.9459589207495398,
+  "gap": 0.041553493748131,
+  "chi2_gap": 3.656707449835528,
+  "max_abs_grad_free": 0.0003430182850508728,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G89 raw|k=4": {
+  "F_lib": 0.36769152362375235,
+  "F_own": 0.3676915214413041,
+  "gap": 2.1824482221433072e-09,
+  "chi2_gap": 1.9205544354861104e-07,
+  "max_abs_grad_free": 0.0006270420995582056,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G89 raw|k=5": {
+  "F_lib": 0.18158643083972947,
+  "F_own": 0.18158642968750427,
+  "gap": 1.1522252041373804e-09,
+  "chi2_gap": 1.0139581796408947e-07,
+  "max_abs_grad_free": 0.0003167621731365747,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G89 date-adjusted|k=1": {
+  "F_lib": 3.3407575752571965,
+  "F_own": 3.3407575733744888,
+  "gap": 1.8827077674643533e-09,
+  "chi2_gap": 1.656782835368631e-07,
+  "max_abs_grad_free": 7.774193244648416e-05,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G89 date-adjusted|k=2": {
+  "F_lib": 1.4535456401226972,
+  "F_own": 1.4535456326102778,
+  "gap": 7.512419353261635e-09,
+  "chi2_gap": 6.610929030870238e-07,
+  "max_abs_grad_free": 0.00019076732920262932,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G89 date-adjusted|k=3": {
+  "F_lib": 0.7123555758162734,
+  "F_own": 0.7123555755492195,
+  "gap": 2.6705393452175485e-10,
+  "chi2_gap": 2.3500746237914427e-08,
+  "max_abs_grad_free": 5.460199406676177e-05,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G89 date-adjusted|k=4": {
+  "F_lib": 0.32851004487496427,
+  "F_own": 0.3285100444152489,
+  "gap": 4.5971537687705677e-10,
+  "chi2_gap": 4.0454953165180996e-08,
+  "max_abs_grad_free": 0.00019607080574111097,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "G89 date-adjusted|k=5": {
+  "F_lib": 0.1920534164016754,
+  "F_own": 0.1920534155994451,
+  "gap": 8.022302822041638e-10,
+  "chi2_gap": 7.059626483396642e-08,
+  "max_abs_grad_free": 0.00020086481592836627,
+  "lib_msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ }
+}

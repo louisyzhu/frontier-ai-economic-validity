@@ -1,0 +1,20 @@
+\section{Planned checks and results carried over}
+\label{app:r5r6}
+
+This appendix supports Sections~\ref{sec:hyp} and~\ref{sec:limitations}. The plan named six robustness checks. R1 and R2 are part of the main analysis, because we repeat the structural results with one row per model (Appendix~\ref{app:planunit}) and compare the reported scale with ranks throughout. The logit transformation, which the plan named as well, is one of our four scales. R3, an analysis of missing data, and R4, a replication of an earlier single-factor result, were not run. This appendix reports R5 and R6.
+
+\paragraph{R5, reasoning settings.} This check asks whether a reasoning setting moves a model along the first dimension only. On the \V{n.dense} configurations with nine benchmarks, \V{eff.pairs} models from \V{eff.devs} developers appear both with and without reasoning. For each of them, we take the difference between its two rows on every standardised benchmark. Table~\ref{tab:effort} gives the mean differences. If reasoning changed only the first dimension, these differences would be proportional to the loadings on a single factor. They are close to this pattern. The cosine between the two sets of values is \V{eff.cos} ($\V{eff.cos.ci.base}$ over models). For a single model, however, only \V{eff.along.mean.pct}\% of the squared change lies along the loadings on average. The change is largest on IFBench and HLE and smallest on \tautwo{} and Terminal-Bench Hard. This comparison has two limits. The two rows of a pair may differ in more than the setting, because the operator's labels do not guarantee the same version of the model. In addition, only \V{eff.sparse.pairs.min} to \V{eff.sparse.pairs.max} pairs have scores on the three economic benchmarks that this table lacks, which is too few to analyse.
+
+\begin{table}[!htb]
+\caption{\textbf{Reasoning raises scores on all nine benchmarks, and most on IFBench and HLE.} Mean difference between the configuration with reasoning and the one without, in standard deviations of each benchmark. The 95\% intervals resample models or developers (2{,}000 draws). The last column gives the loading on the single factor of the nine benchmarks.}
+\label{tab:effort}
+\centering
+\footnotesize
+\fit{tables/effort}
+\end{table}
+
+\paragraph{R6, the place of Terminal-Bench Hard.} The plan counted Terminal-Bench Hard as economic, and the test of H4 in the main text follows it. On the \V{n.g96} configurations, the gain of the one-factor score over the average is $\V{d.g96.ridge.mean-f1.econ5}$ for these five benchmarks together ($\V{bb.g96.ridge.mean-f1.econ5.ci.cfg}$) and $\V{d.g96.ridge.mean-f1.econ}$ for the economic four ($\V{bb.g96.ridge.mean-f1.econ.ci.cfg}$). For three factor scores, the gains are $\V{d.g96.ridge.mean-k3.econ5}$ ($\V{bb.g96.ridge.mean-k3.econ5.ci.cfg}$) and $\V{d.g96.ridge.mean-k3.econ}$ ($\V{bb.g96.ridge.mean-k3.econ.ci.cfg}$). The place of this benchmark thus makes little difference to prediction. Its effect on the block statistic is given in Table~\ref{tab:scaleblock}.
+
+\paragraph{Results that we did not recompute.}
+\phantomsection\label{app:carried}
+Three results of our first analysis appear here with their original values, and no conclusion of the paper depends on them. First, the plan stated H2(i) for a logistic curve in release date. This curve gave an $\Rsq$ of \V{carried.logistic.r2} for the first of three factor scores. Section~\ref{sec:h1} reports a straight line for the one-factor score. Second, the plan asked for an adjustment for training compute. Compute is published for only \V{carried.sub.n} of the configurations \citep{epoch2026}. On these, the share of the first factor falls by \V{carried.sub.drop.date} points after date adjustment alone and by \V{carried.sub.drop.both} points after an adjustment for both date and compute. Third, we grouped the configurations by their factor scores in the wider table. By the silhouette criterion \citep{rousseeuw1987}, two groups fitted best under each of three methods, with values from \V{carried.sil.gmm.k2} to \V{carried.sil.agg.k2}.

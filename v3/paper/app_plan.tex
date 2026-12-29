@@ -1,0 +1,65 @@
+\section{The plan and the departures from it}
+\label{app:deviations}
+
+This appendix supports Sections~\ref{sec:hyp}, \ref{sec:dominance} and~\ref{sec:econ}. Table~\ref{tab:departures} compares each rule of the plan with what we did, and Table~\ref{tab:status} gives the verdict on every hypothesis. \planDeposit{}Appendix~\ref{app:provenance} gives the timeline.
+
+{\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.15\textwidth}>{\raggedright\arraybackslash}p{0.33\textwidth}>{\raggedright\arraybackslash}p{0.45\textwidth}@{}}
+\caption{\textbf{The plan of 6 July 2026 and what this version does.}}\label{tab:departures}\\
+\toprule
+Item & Plan & This version \\
+\midrule
+\endfirsthead
+\toprule
+Item & Plan & This version \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Unit of analysis & One row per model at its best configuration. All configurations serve as a robustness check. & H4 uses \V{pu.n} models. The structure is studied on the \V{n.g96} configurations and repeated on models. Intervals resample configurations, models and developers. \\
+\addlinespace
+Number of factors & Parallel analysis decides. A scree plot and the BIC are reported for comparison. & Parallel analysis decides H1 to H4. Five other rules are reported for comparison. An earlier version of this study tested H4 with three factors, a number that no rule selects. \\
+\addlinespace
+Share of the first factor (H1, H2ii) & The first factor's share of the common variance. & The share when three factors are fitted, because it is 100\% with one factor. We also report it for two to five factors and for the direction of the largest common variance (Appendix~\ref{app:factorcount}). \\
+\addlinespace
+Adjustment (H2) & Release date and training compute. & Release date only. Compute is published for \V{carried.sub.n} configurations, and Appendix~\ref{app:carried} gives that check. \\
+\addlinespace
+Comparison for H4 & A single index, and a baseline that knows only the release date. & The single index, which is harder to beat. \\
+\addlinespace
+Learner for H4 & Not fixed. & Ridge regression is the main learner. Elastic net, random forest and gradient boosting are also reported. \\
+\addlinespace
+Bootstrap & 1{,}000 draws of models. & 200{,}000 draws for held-out errors, and 2{,}000 where each draw refits a factor model. Every draw resamples whole units. \\
+\addlinespace
+Economic benchmarks & Five, including Terminal-Bench Hard. & Five for H4. The structure is studied for four and repeated with the fifth. \\
+\addlinespace
+Inclusion rule and sample size & At least 60 models per benchmark and eight benchmarks per model, to be confirmed on counts of coverage. A target of 180 to 220 models. & Both thresholds were confirmed unchanged. Only \V{n.g96} configurations and \V{pu.n} models have all twelve scores, which is fewer than planned. \\
+\addlinespace
+Robustness checks & R1 unit of analysis, R2 factor analysis of ranks, R3 missing data, R4 replication of an earlier single-factor result, R5 reasoning settings, R6 grouping of Terminal-Bench Hard. & R1, R2, R5 and R6 were run. R3 and R4 were not run. \\
+\addlinespace
+Other sensitivity analyses & A logit transformation of the fractions. A weighting of the Elo rating by its error. & Logits are one of our four scales. We did not weight the Elo rating, because its error accounts for only \V{u3.noise.g96}\% of its variance. \\
+\addlinespace
+Scope & No hypotheses added after the results. No confirmatory factor analysis, no item response models and no analysis of saturation. & No hypothesis was added, and all analyses beyond H1 to H4 are labelled post hoc. The effect of saturated and of very hard benchmarks, which the plan had left out, has become the subject of the paper. \\
+\end{longtable}
+}
+
+\input{tab_status}
+
+One threshold of the plan rests on a mistake. We chose the fifteen points of H2(ii) because we understood that \citet{kearns2026} had lowered the share of a dominant factor from 72\% to 41\% by correcting for model size. In fact, the logit transformation alone has this effect in that study. We have kept the threshold because it was fixed in advance.
+
+\section{The order of the post hoc analyses}
+\label{app:posthocplan}
+
+This appendix supports Section~\ref{sec:hyp}. All analyses beyond the four hypotheses and the planned robustness checks are post hoc. They came in five steps, and we describe them in order so that a reader can judge how much each depended on results that we had already seen. The curve, which is the subject of this paper, was found in the second step.
+
+\paragraph{First step: a written plan for an audit.} After reviews of the first version, we wrote down a list of further analyses with their definitions and stored it under the SHA-256 hash \texttt{\V{plan.hash.a}}\allowbreak\texttt{\V{plan.hash.b}} before we ran any of them. The list covers three kinds of analysis. The first concerns the structure of the scores, namely further rules for the number of factors, the block statistic and a grouping of the benchmarks from the data. The second concerns prediction, namely folds that keep the configurations of one model or of one developer together, a set of variants of the test, and tree learners with less capacity. The third concerns how far both can be trusted, namely intervals at three units, simulations of every test, a comparison of the \V{n.g96} configurations with the others, and the planned checks R5 and R6. Writing the list first fixed the definitions. It did not make these analyses confirmatory, because we already knew the results of the first version.
+
+We departed from this list in five places. First, it told us to discard a result when a training fold gave a boundary solution. Such solutions were common with several factors, so we kept all values and report how often they occur (Appendix~\ref{app:heywood}). Second, we computed ridge regression in closed form, which agrees with the search of the archived code to within \V{check.ridge.closedform}. Third, we used our own implementation of maximum-likelihood factor analysis where many fits were needed. Its discrepancy differs from that of the package by at most \V{check.ml.agree}. Fourth, we fitted the tree learners to four of ten planned forms of the predictors. Fifth, we raised the number of bootstrap draws for held-out errors from 2{,}000 to 200{,}000, because 2{,}000 draws can move a limit across zero.
+
+\paragraph{Second step: the change of scale.} The central question of this paper arose during the audit and was not on the list. The tree learners predicted worse from three-factor scores than from the average. While we looked for the reason (Appendix~\ref{app:trees}), we asked whether the gains of the linear learners reflected a curve between benchmarks. The change of scale, the block statistic on each scale, the one-ability simulations and a prediction from a curve followed, each prompted by the one before. A reader should treat this step as the outcome of a search.
+
+\paragraph{Third step: the further score tables.} The five further tables were our check on this search. We wrote down the prediction before we computed the statistic that it names (Appendix~\ref{app:replication}). Tests of the differences between scales, the measure of the curve and the simulations with release dates came afterwards.
+
+\paragraph{Fourth step: questions about the draft.} A critical reading of the draft raised further questions, and we answered them with new analyses. We left out each benchmark in turn, applied more rules to the further tables, enlarged and varied the one-ability simulations, corrected the table with one row per model, simulated two abilities, and searched for every solution of the two-factor rotation. Two of these analyses changed our conclusions. The corrected rows changed the verdict on H4 for normal scores (Appendix~\ref{app:planunit}). The simulations with two abilities showed that the curve is no evidence for a single ability, which an earlier draft had implied.
+
+\paragraph{Fifth step: questions about the complete draft.} A second reading, now of a complete draft, led to four changes. First, the draft had used normal scores as the main alternative to the reported scale. We replaced them by ranks, which the plan had named as robustness check R2, and we kept normal scores and logits as further checks. All results on the reported scale stayed the same. Second, the draft had one criterion for a second dimension, the size of its eigenvalue on the reported scale and on normal scores. We added the comparison of the weights, tested both checks on simulated tables with a known number of abilities, and compared the statistic with more sensitive ones (Appendix~\ref{app:onedim}). The verdict for the HELM scores changed as a result, because their second dimension passes the check on size and fails the check on weights. Third, we listed the residual correlations that one factor leaves on ranks. Fourth, we repeated the analysis of \citet{burnell2023} on ranks, after we had seen which tasks have large weights on the second dimension of the HELM scores. A last reading led to further small analyses. Some concern the score tables. They ask whether a failure of the first check only reflects a rotation of two dimensions, how often both checks pass in the one-ability simulations of each table, what stands behind the two established dimensions, how the verdicts depend on the number of models, and whether the result for the reasoning factor depends on a pair of models (Appendix~\ref{app:replication}). Others concern the simulations. They ask whether related benchmarks can pass the checks or explain the misfit on ranks, how badly one factor fits tables from the process with one ability that we had fitted to the leaderboard, and whether easier versions of hard benchmarks would reveal a second ability (Appendix~\ref{app:onedim}). Two more repeat the test of H4 with other folds (Appendix~\ref{app:prediction}) and compute the share of the first factor in a way that does not depend on a technical setting (Appendix~\ref{app:factorcount}).

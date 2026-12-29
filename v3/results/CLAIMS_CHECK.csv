@@ -1,0 +1,100 @@
+where,claim,holds,source
+5.1,the first dimension holds 79% to 84% of the variance on every scale,True,u5_transforms_rules.csv
+"5.1, 5.6, H","parallel analysis keeps one factor on every scale, with and without date adjustment",True,u5_transforms_rules.csv
+5.1,the first factor's share is lowest on the reported scale,True,u5_transforms_rules.csv
+5.1,the minimum average partial keeps two on the reported scale and one on every other scale,True,u5_transforms_rules.csv
+5.1,"the BIC keeps four on the reported scale and on logits, two on ranks and on normal scores",True,u5_transforms_rules.csv
+H,"BIC, AIC, held-out likelihood and exact fit keep more than one factor on every scale",True,u5_transforms_rules.csv
+H,"one factor is rejected in every row (chi-square above 72.15, the 5% point on 54 df)",True,u5_transforms_rules.csv
+H,"H1 holds for two to five factors, unadjusted and date-adjusted",True,v2_k_models_multistart.csv
+"H, table I",date adjustment weakens the first dimension and strengthens the second on every scale,True,u5_transforms_rules.csv
+"1, 5.1",on every scale one factor fits the data worse than any of the one-ability simulations,True,u15_reference.csv
+5.3,the second eigenvalue is above its limit on the reported scale,True,u15_reference.csv
+5.4,the second eigenvalue is not above its limit on normal scores,True,u15_reference.csv
+"5.3, 5.4",the fitted process with one ability gives a second eigenvalue above the limit on the reported scale in 90% of its tables,True,u23_fitted_abilities.csv
+abstract,the curve is about three quarters of the second dimension as reported and less than a tenth on ranks,True,u12_parabola_scales.csv
+5.2,the falls of the curve on ranks and normal scores have intervals below zero over configurations and developers,True,u12_parabola_bootstrap.csv
+5.2,without CritPt the curve is still above its limit,True,u14_battery.csv
+5.2,without any one of the other benchmarks the curve explains 68% to 85%,True,u14_battery.csv
+I,"the second eigenvalue is no longer above its limit without CritPt, IFBench or the ten strongest configurations, and above it in all other cases",True,u14_battery.csv
+"1, 5.2, I",GPQA Diamond and CritPt are on different factors at the only minimum on the reported scale,True,u21_rotation.csv
+"1, 5.2, I",they share a factor at every minimum on ranks and on logits,True,u21_rotation.csv
+I,"over configurations the second eigenvalue and its relation to skewness fall on every other scale, and T rises",True,u10_structure_difference.csv
+I,"over developers three of these intervals include zero, the eigenvalue and the curve share on logits and the place of the four on normal scores",True,u10_structure_difference.csv
+5.6,after date adjustment the economic four are outside the top 5% of blocks on all four scales,True,u5_block.csv
+5.6,"with the fifth benchmark they are inside the top 5% on ranks only, after date adjustment",True,u5_block.csv
+K,the economic four overlap more on every other scale than on the reported one,True,u5_block.csv
+"5.6, K",the economic four never form a group of their own in any resample on any scale,True,u5_clusters.csv; v7_clusters.csv
+K,"on every other scale each pair with GDPval has a larger residual than each pair without it, with and without date adjustment",True,u5_block_pairs.csv
+"5.6, K",parallel analysis keeps a second factor in no simulated table with an economic factor of a fifth,True,v8_sim_rates.csv
+K,with three factors forced the loading rule of H3 is met in half or more of the tables of every setting,True,v8_sim_rates.csv
+"5.1, L",H4 is met on the reported scale for both linear learners,True,u17_plan_unit_rule.csv
+"5.1, L",H4 is met for neither tree learner,True,u20_trees_repaired.csv
+"table D, 5.6","the rule of H4 fails on logits and ranks, and on normal scores it holds over base models and fails over developers",True,u17_plan_unit_rule.csv
+5.6,only one benchmark gains individually on logits and on ranks,True,u17_plan_unit_rule.csv
+"abstract, 1, 5.6, 7",more than half of the gain disappears on every other scale,True,u17_plan_unit.csv
+5.6,the interval of each fall lies above zero,True,u17_plan_unit_fall.csv
+5.6,"all eleven scores beat the average on every scale, for the economic five and for the other eight",True,u17_plan_unit.csv
+I,after date adjustment the rule of H4 is also met on ranks over base models,True,u17_plan_unit_rule.csv
+L,for unadjusted scores all eleven beat the average in every case but the economic four on normal scores for 96 configurations,True,bigB_all.csv; u17_plan_unit.csv
+L,after date adjustment five of twelve intervals include zero,True,bigB_all.csv; u17_plan_unit.csv
+"5.6, L",without economic benchmarks and Terminal-Bench Hard among the predictors the one-factor score is worse in all 20 variants,True,v9_spec_grid.csv
+L,in the variants that keep them it is better in all,True,v9_spec_grid.csv
+L,two or more factors beat the average in every variant,True,v9_spec_grid.csv
+L,"both tree learners do worse with three factor scores in pattern form, not clearly so in regression form",True,v1_contrasts_trees.csv; u4_metrics_trees_extra.csv
+L,one factor never gives a boundary solution in a training fold,True,heywood_audit.csv
+L,no simulated table with one dimension meets the rule of H4 or reaches the observed gain,True,u7_summary.csv
+"5.4, M",parallel analysis keeps two factors in HELM on the reported scale and one on ranks and normal scores,True,u14_rules.csv
+M,"it keeps three, two and two in all columns of Desai et al. and one everywhere in the other tables",True,u14_rules.csv
+"5.4, M","the prediction holds in full for Epoch AI, in part for the wider table and HELM, and not for the other two",True,u8_replication.csv; u18_rule.csv
+M,ten thousand simulated tables change no verdict,True,u18_rule.csv
+M,the curve helps on the reported scale in the three tables where this was predicted,True,u9_bent_replication.csv
+M,on normal scores it helps in the wider table and in the Open LLM Leaderboard v2 only,True,u9_bent_replication.csv
+I,"the curve in the average beats three factors for the other eight, not clearly without CritPt, and loses for the economic four",True,u14_bent_targets.csv
+J,without IFBench and tau2-Bench one factor is still rejected on normal scores and the BIC keeps two,True,u14_remainder.csv
+P,all counts of the second implementation agree,True,verify_compare.py
+F,all unadjusted correlations between benchmarks are positive,True,u5_levels.csv
+"abstract, 1, 5.4, 7",only the Open LLM Leaderboard v2 and Desai et al. pass both checks,True,u25_statistics.csv; u25_main_table.csv
+M,normal scores give the same verdicts as ranks,True,u25_statistics.csv; u25_main_table.csv
+5.4,HELM passes the second check and fails the first,True,u25_statistics.csv; u25_main_table.csv
+5.4,in the three current tables the second eigenvalue on ranks is within the range of one ability and the weights differ,True,u25_statistics.csv; u25_main_table.csv
+"5.4, 6.1, M","one factor fits worse than its limit in every table on the reported scale, on ranks and on normal scores",True,u25_statistics.csv; u25_main_table.csv
+6.2,no congruence with ranks lies close to 0.85,True,u25_statistics.csv; u25_main_table.csv
+"5.4, M",the curve share on the reported scale is above a half in the four tables that fail and below a fifth in the two that pass,True,u25_statistics.csv; u25_main_table.csv
+M,the capability tests of Desai et al. pass the first check and fail the second on the reported scale,True,u25_statistics.csv; u25_main_table.csv
+"5.3, J",all four values of the second dimension lie within the central 90% of the fitted process with one ability,True,u27_checks.csv
+"5.3, J",all five values lie within the central 90% of the fitted process with two abilities at 0.9,True,u27_checks.csv
+"5.3, J","one ability does not reproduce the misfit on ranks, in the simple simulation or in the fitted process",True,u27_checks.csv
+"5.4, J","nearly all tables with fixed settings pass both checks when r is 0.7 or lower, and few fitted ones pass at any r",True,u27_passes.csv
+"6.1, J",the misfit finds a second ability far more often than the checks in every setting with r of 0.9 or 0.8 and in every fitted one,True,u27_passes.csv
+"5.1, D, H",on every scale the interval of the fall in H2(ii) includes zero,True,u24_share_fall.csv
+5.2,"CritPt has the largest weight on the reported scale, and IFBench and tau2-Bench have the largest on ranks",True,u25_weights.csv
+"5.2, I","on ranks the largest residual belongs to IFBench and tau2-Bench, and in the Epoch AI table to the two FrontierMath tiers",True,u26_pairs.csv
+I,on the reported scale the three largest residuals of each current table join two hard or two easy benchmarks if positive and an easy and a hard one if negative,True,u26_pairs.csv
+"5.6, K",no share above a tenth is compatible with the block statistic on any of three scales,True,u6_block_summary.csv; u6b_block_summary.csv; u28_block_ranks.csv
+K,at a share of 15% fewer than 5% of the tables have a T as low as the observed one in every case,True,u6_block_summary.csv; u6b_block_summary.csv; u28_block_ranks.csv
+"5.6, K",over developers the largest upper limit corresponds to a fifth and belongs to date-adjusted ranks,True,u28_developer_limit.csv; u21_developer_limit.csv
+5.5,"eight tasks load at 0.6 or more, on seven of them more than half of the models are in the lowest quarter, and on none of the other nineteen",True,u29_loadings.csv
+"abstract, 1, 5.5","on ranks GSM8K, MATH and MMLU load on comprehension and not on the reasoning factor",True,u29_loadings.csv
+"5.5, M","without any single model the reasoning factor on ranks stays unlike that of the reported scale, and GSM8K and MATH stay off it",True,u29_leave_one_out.csv
+"1, 5.5, M",our three factors on the reported scale agree with the printed loadings,True,u29_congruence.csv
+5.4,the fitted process with one ability exceeds the limit on the reported scale in its median and stays below it on ranks up to its 95th percentile,True,u27_checks.csv; u25_main_table.csv
+5.6,"the plan's group of five is inside the top 5% of blocks on ranks and outside it on the other scales, with and without date adjustment",True,u5_block.csv
+"5.6, F",with one row per model the economic four are outside the top 5% of blocks on ranks,True,u16_plan.csv
+"6.2, M","the interval of the congruence with ranks lies below 0.85 for both tables of our leaderboard, includes it for Epoch AI and HELM, and lies above it for the two tables that pass",True,u25_same_dimension.csv
+M,the reported second dimension is not contained in the second and third dimensions on ranks in the four tables that fail the first check,True,u30_second_and_third.csv
+"5.5, M",without any pair of models the reasoning factor on ranks stays unlike that of the reported scale,True,u31_leave_two_out.csv
+"5.4, M","both checks pass in at most 5% of the one-ability simulations of every table, and every such simulation of the Open LLM Leaderboard v2 passes the first check",True,u31_false_alarms.csv
+5.4,"the second dimension of the capability tests of Desai et al. fails the second check, on the reported scale",True,u25_statistics.csv
+"5.4, J","one closely related pair of benchmarks lets about half of the tables with one ability pass both checks, and a pair as related as in our data does not",True,u32_related_pairs.csv
+"5.4, M","the second dimension of the Open LLM Leaderboard v2 correlates with the chat template, exceeds its limit on both scales for the entries with the template and stays below it for those without",True,u33_chat_template.csv
+"5.4, M",the share of random draws of the Open LLM Leaderboard v2 that pass both checks rises with the number of models and is below one half for 96,True,u33_number_of_models.csv
+"5.6, L","the verdict on H4 is the same in every division into folds on the reported scale (met), on ranks and on logits (not met)",True,u34_h4_seeds.csv
+"5.3, J","on ranks the BIC keeps two factors in the data, rarely with one ability and usually with two abilities or with many related pairs",True,u35_sources_of_misfit.csv
+"1, J","on ranks and on normal scores one factor fits the data worse than any table from the fitted process with one ability, and on the reported scale a few tables reach the data",True,u36_fit_of_one_factor.csv
+M,"the second dimension of Desai et al. stays the same and established without the columns that repeat others. Without the refusal benchmarks both checks pass because of the bias score of BBQ and two of its parts, and they fail without the totals",True,u37_repeated_columns.csv
+"6, J","easier versions of hard benchmarks show a shared ability on ranks, rarely mislead with one ability, and go with the easy benchmarks on the reported scale",True,u38_easier_versions.csv
+"5.1, H","as the direction of the largest common variance, the first factor holds more than half of the common variance everywhere, its share does not depend on the bound, and the fall is about five points on the reported scale and far below fifteen on every scale",True,u39_largest_common_variance.csv
+5.1,"the threshold of H2(ii) lies between the fall for configurations and the fall for models, and all their intervals include zero",True,"u24_share_fall.csv, u16_plan.csv"
+H,"at the choice of the BIC, one factor belongs mainly to CritPt and HLE has the next largest loading on it, and the economic four, Terminal-Bench Hard and AA-Omniscience are the benchmarks whose largest loading is on one other factor, for unadjusted and for date-adjusted scores",True,v2_loadings.csv
+Q,"after date adjustment, three factor scores gain for the economic four together, with an interval above zero, and only two of the four gain individually (intervals over configurations)",True,v9_bigB_intervals_dateadj.csv

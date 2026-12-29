@@ -1,0 +1,108 @@
+\section{The curve on four scales}
+\label{app:curve}
+\label{app:scale}
+
+This appendix supports Sections~\ref{sec:scales} and~\ref{sec:shape}. The curve share is large on the reported scale, uncertain on logits and small on ranks and normal scores, and it depends on CritPt and on release date. The appendix defines the four scales and the measure of the curve and gives the results behind these statements.
+
+\paragraph{The four scales.} The main text compares the reported scale with ranks, and we use normal scores and logits as a further check. Let $x_{ij}$ be the reported score of configuration $i$ on benchmark $j$, and let $r_{ij}$ be its rank among the $n$ configurations. Tied scores share their mean rank. Ranks use $r_{ij}$, normal scores use $\Phi^{-1}((r_{ij} - 0.5)/n)$, and logits use $\log(p/(1-p))$ with the fraction $p = x_{ij}$ limited to the interval from 0.005 to 0.995. This limit gives \V{logit.ties.added} configurations with a very low score on CritPt the same value as the \V{lev.critpt.zeros} that score zero. We leave GDPval and AA-Omniscience, whose scores are not fractions, on their reported scale. Item response models, which describe how ability changes the chance of a correct answer, are linear in the logit for a single question and only approximately so for a benchmark with easy and hard questions. On normal scores, eleven benchmarks have a skewness of at most \V{skewnrm.other.max} in absolute value. CritPt keeps a skewness of \V{skewnrm.critpt}, because \V{lev.critpt.zeros} configurations share the score of zero. Logits change the shape of the distributions less reliably. On logits, CritPt has a skewness of \V{skewlogit.critpt}, and SciCode has \V{skewlogit.scicode} because of a few low scores.
+
+\paragraph{Date-adjusted scores.} Table~\ref{tab:scaleadj} gives the results for date-adjusted scores. The first dimension becomes weaker and the second stronger on every scale, because part of the common trend has been removed. The comparison between scales still leads to the same conclusions. Two results differ from those for unadjusted scores. The curve share is smaller on every scale, and the rule of H4 is also met on ranks when models are resampled.
+
+\begin{table}[!htb]
+\caption{\textbf{Date adjustment lowers the curve share and leaves the other comparisons between scales in place.} Date-adjusted scores of the \V{n.g96} configurations. The first six columns are those of Table~\ref{tab:scale}. The place of the economic four is the rank of their block statistic among \V{blocks.four} blocks. The last columns give the plan's test of H4 on \V{pu.n} models, with intervals over models.}
+\label{tab:scaleadj}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5.5pt}
+\fit{tables/scale_adj}
+\end{table}
+
+\paragraph{The measure of the curve.} Let $a_{i}$ and $b_{i}$ be the positions of configuration $i$ on the first and the second dimension. We regress $b_{i}$ on $a_{i}$ and $a_{i}^{2}$ and report the $\Rsq$. Since $a_{i}$ and $b_{i}$ are uncorrelated, the whole $\Rsq$ comes from the squared term. A parabola is the simplest curve with a bend, and the true curve may have another shape. A polynomial of degree four explains more, namely \V{par.quartic.rep}\% on the reported scale and \V{par.quartic.nrm}\% on normal scores.
+
+Table~\ref{tab:curve} gives the result on each scale, and three points in it qualify the main text. First, logits do not remove the curve reliably. The parabola explains \V{par.g96.logit.raw}\% on the \V{n.g96} configurations, \V{pu.par.logit}\% on the \V{pu.n} models and \V{par.d409.logit.raw}\% on the \V{n.dense} configurations with nine benchmarks. The curve share is small only on scales that give every benchmark nearly the same distribution. Second, date adjustment lowers the curve share on the reported scale to \V{cal.rep.adj.parabola}\% when both dimensions are computed from adjusted scores. One reason is that the adjustment also changes the first dimension, since it lowers the position of newer models and raises that of older ones. A parabola in the unadjusted first dimension still explains \V{cal.rep.adj.parabolaunadj}\% of the adjusted second one. Third, one ability with a trend over time also leaves a curve in date-adjusted scores (Appendix~\ref{app:onedim}). In such simulated tables, the two values have medians of \V{cal.rep.adj.parabola.p50}\% and \V{cal.rep.adj.parabolaunadj.p50}\%.
+
+\begin{table}[!htb]
+\caption{\textbf{The curve share is large on the reported scale, uncertain on logits, and small on ranks and normal scores.} Curve shares in per cent, with 95\% intervals that resample configurations or developers. Columns headed one ability give the median and the central 90\% of the one-ability simulations.}
+\label{tab:curve}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/curve}
+\end{table}
+
+\paragraph{Leaving out benchmarks and models.} On the reported scale, CritPt is the only benchmark whose removal lowers the curve share much (Table~\ref{tab:loo}). Without CritPt it falls to \V{loo.critpt.rep.par}\%, and without any other benchmark except IFBench it stays between \V{loo.other.min}\% and \V{loo.other.max}\%. Without IFBench it rises to \V{loo.ifbench.rep.par}\%. The small curve share that remains on ranks, by contrast, depends on IFBench. It falls from \V{par.g96.rank.raw}\% to \V{loo.ifbench.rank.par}\% without this benchmark. If we leave out the ten strongest or the ten weakest configurations, the curve still explains about two thirds of the second dimension on the reported scale. The size of the second dimension is less stable. Its eigenvalue is no longer above the limit of the one-ability simulations if we leave out CritPt, IFBench or the ten strongest configurations.
+
+\begin{table}[!htb]
+\caption{\textbf{On the reported scale, only the removal of CritPt lowers the curve share much.} Each row leaves out one benchmark or ten configurations. Benchmarks are in the order of their skewness. The column headed one ability gives the median and the central 90\% of 1{,}000 one-ability simulations for that row, and the limit is their 95th percentile.}
+\label{tab:loo}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\fit{tables/loo}
+\end{table}
+
+\paragraph{Weights and skewness.} Table~\ref{tab:scaleshape} orders the benchmarks by skewness and gives their weights on the second dimension on three scales. The second dimension of the reported scores is close to an order of the benchmarks by difficulty. For the ten benchmarks that report a fraction of solved tasks, its weights and the mean scores correlate at \V{axis.mean.r} in absolute value. Ranks and normal scores give a different picture and agree with each other. On both, the largest weights belong to IFBench and \tautwo. The last columns of the table show that the scale also changes the one-factor score. On the reported scale, \V{wt.g96.rep.raw.agentic.pct}\% of its weight falls on Terminal-Bench Hard, Terminal-Bench v2.1 and GDPval, whose scores are nearly symmetric. On ranks, \V{wt.g96.rank.raw.agentic.pct}\% does.
+
+\begin{table}[!htb]
+\caption{\textbf{Skewness, weights on the second dimension, and weights in the one-factor score.} Unadjusted scores of the \V{n.g96} configurations. The third and fourth columns give the share of configurations whose score lies within a tenth of the observed range from its top or its bottom. The last three columns give each benchmark's share of the summed absolute weights. Economic benchmarks are in bold.}
+\label{tab:scaleshape}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/scale_shape}
+\end{table}
+
+\begin{table}[!htb]
+\caption{\textbf{Every minimum of the rotation criterion with two factors.} The lowest minimum of each scale comes first.}
+\label{tab:rotation}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/rotation}
+\end{table}
+
+\paragraph{The example in the introduction.} Section~\ref{sec:intro} compares GPQA Diamond and CritPt. Over the \V{n.g96} configurations, their ranks correlate at \V{cor.gpqa-critpt.spearman} and their reported scores at \V{cor.gpqa-critpt.pearson}. To find the highest correlation that these two sets of scores allow, we pair the largest score on one benchmark with the largest on the other, the second largest with the second largest, and so on. The pairs correlate at \V{att.max}, and no other pairing gives a higher value. The observed correlation is thus \V{att.share}\% of what is attainable. It is low because the two distributions differ in shape, and it says little about whether the benchmarks measure different abilities.
+
+\paragraph{Two-factor solutions.} The example also rests on the two-factor solutions in Table~\ref{tab:scaleloadings}. A rotation chooses the loadings by minimising a criterion, and this criterion can have more than one minimum. All minima fit the data equally well. We therefore searched for every minimum (Table~\ref{tab:rotation}). On the reported scale there is only one, and it places GPQA Diamond and CritPt on different factors. On ranks and on logits, the two benchmarks share a factor at every minimum, with and without date adjustment. On normal scores the answer is mixed. The lowest minimum places all twelve benchmarks on one factor, but a slightly higher one separates the two, and so does the only minimum after date adjustment. Since the data cannot choose between these solutions, we use the loadings only as an illustration.
+
+\begin{table}[!htb]
+\caption{\textbf{Two-factor solutions on four scales.} Rotated loadings at the lowest minimum of the criterion, unadjusted scores of the \V{n.g96} configurations. Factor A is the one on which GPQA Diamond has its larger loading. Loadings are normalised before rotation, as the software does by default. Economic benchmarks are in bold, and an asterisk marks a boundary solution.}
+\label{tab:scaleloadings}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/scale_loadings}
+\end{table}
+
+\paragraph{What remains on ranks.} After one factor is removed, the pairs of benchmarks that stay related differ between the two scales (Table~\ref{tab:pairs}). On the reported scale, the largest positive residuals join two hard benchmarks or two easy ones, and the largest negative ones join an easy and a hard benchmark, as a curve would leave them. On ranks, the largest residuals are smaller, and in the table from Epoch AI the largest belongs to two parts of the same benchmark. In all three tables, many more pairs exceed their limit than chance would produce. One factor is therefore rejected because many small residuals add up.
+
+\begin{table}[!htb]
+\caption{\textbf{On ranks, one factor leaves many small correlations between pairs of benchmarks.} A pair is counted if its residual correlation is larger in absolute value than that of the same pair in 95\% of 2{,}000 simulated tables with one ability and the observed scores. The column headed By chance gives the number expected if one ability were present. Residuals come from a least-squares fit of one factor.}
+\label{tab:pairs}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/pairs}
+\end{table}
+
+\begin{table}[!htb]
+\caption{\textbf{One number that may follow a curve predicts CritPt far better than a straight line does.} Reported scale, \V{n.g96} configurations. The last two columns compare the curve with the straight line and three factor scores with the curve. A positive value favours the second form.}
+\label{tab:bent}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/bent}
+\end{table}
+
+\paragraph{Prediction from a curve.} The curve also matters for prediction. To show this, we predict each benchmark from the average of the other eleven in two ways, along a straight line and along an increasing curve that we fit by isotonic regression. Table~\ref{tab:bent} compares the two. For CritPt, the held-out $\Rsq$ rises from \V{bent1.rep.critpt.line} to \V{bent1.rep.critpt.bent}. For the eight benchmarks outside the economic four, the curve in one number predicts better than a linear model with three factor scores ($\V{bt.k3-bent.non}$, $\V{bt.k3-bent.non.ci.cfg}$). CritPt supplies \V{bt.critpt.share}\% of this gain, and without it the two do not differ clearly ($\V{bt.k3-bent.seven}$, $\V{bt.k3-bent.seven.ci.cfg}$). For the economic four, by contrast, three factor scores predict better ($\V{bt.bent-k3.econ}$, $\V{bt.bent-k3.econ.ci.cfg}$). Further factors can thus improve a prediction because they approximate a curve, although this does not explain every gain.
+
+\paragraph{Differences between scales.} If a result holds on one scale and fails on another, the two scales need not differ significantly. We therefore estimated the differences themselves, with the same rows drawn for both scales in each bootstrap sample (Table~\ref{tab:scalediff}). When configurations are resampled, the second eigenvalue, the curve share, the correlation of the weights with skewness and the gain of the one-factor score all fall on every other scale, and the block statistic rises. When developers are resampled, three of these intervals include zero, namely those of the second eigenvalue and of the curve share on logits and that of the place of the economic four on normal scores.
+
+\begin{table}[!htb]
+\caption{\textbf{Most differences from the reported scale are established.} Each cell gives the value on the other scale minus the value on the reported scale, the 95\% interval over configurations and, below it, the interval over developers. The last rows use one row per model as the plan did. Percentile intervals of eigenvalues and correlations are biased in resamples, so an estimate can lie near one end of its interval.}
+\label{tab:scalediff}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/scale_diff}
+\end{table}

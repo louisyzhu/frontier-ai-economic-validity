@@ -6,17 +6,20 @@ This file covers the DATA.
 
 DERIVED DATA: Creative Commons Attribution 4.0 International (CC BY 4.0)
 ------------------------------------------------------------------------
-Every table produced by this project's own analysis -- all of data/processed/ and
-data/raw/aa_models_raw_parsed.csv -- is released by Louis Yiven Zhu under CC BY 4.0.
+Every table produced by this project's own analysis is released by Louis Yiven Zhu under
+CC BY 4.0. This covers all of data/processed/, data/raw/aa_models_raw_parsed.csv and the
+result tables of version 3 in v3/results/. It does not cover v3/results/replication/, which
+holds tables of other authors (items 3 and 4 below).
 Full text: https://creativecommons.org/licenses/by/4.0/legalcode
 
 To reuse: cite the paper and this repository.
 
 REDISTRIBUTED SOURCE SNAPSHOTS
 ------------------------------
-data/raw/ also contains two verbatim third-party snapshots, redistributed here so the
-analysis is reproducible from a fixed dataset. They are NOT covered by the CC BY 4.0
-grant above; each keeps its own upstream terms.
+data/raw/ contains two verbatim third-party snapshots, and v3/results/replication/ contains
+tables of two further sources. They are redistributed here so the analysis is reproducible
+from a fixed dataset. They are NOT covered by the CC BY 4.0 grant above; each keeps its own
+upstream terms.
 
 1. data/raw/epoch_notable_ai_models_snapshot.csv
    Source:  Epoch AI, "Notable AI Models" -- https://epoch.ai/data/notable_ai_models.csv
@@ -35,4 +38,18 @@ grant above; each keeps its own upstream terms.
             beyond verifying these results should obtain it from Artificial Analysis
             directly and observe their terms.
 
-Neither upstream source endorses this work or its conclusions.
+3. v3/results/replication/epoch_eci.csv
+   Source:  Epoch AI, benchmark table behind the Epoch Capabilities Index --
+            https://epoch.ai/data/eci_benchmarks.csv
+   Licence: CC BY 4.0 (upstream). Downloaded on 28 December 2026.
+
+4. v3/results/replication/desai_model_scores.csv, desai_benchmarks.csv and desai_README.md
+   Source:  Desai et al. (2026), "What AI Benchmarks Actually Measure" --
+            https://huggingface.co/datasets/madesai/what-ai-benchmarks-actually-measure
+   Licence: CC BY 4.0 (upstream). Downloaded on 28 December 2026. The model scores are
+            converted from the parquet file.
+
+v3/results/replication/SOURCES.md gives the SHA-256 of each copy and names two further tables
+that are not redistributed, because their sources state no licence.
+
+None of these sources endorses this work or its conclusions.

@@ -1,0 +1,139 @@
+rows,quantity,value,ci_lo,ci_hi,unit,status
+G89,"H1 share at three factors, raw",84.77085528645635,,,,unplanned
+G89,"factors by parallel analysis, raw",1.0,,,,unplanned
+G89,"first eigenvalue share, raw",80.14874714491516,,,,unplanned
+G89,"H1 share at three factors, dateadj",66.13107690253639,,,,unplanned
+G89,"factors by parallel analysis, dateadj",1.0,,,,unplanned
+G89,"first eigenvalue share, dateadj",71.02997337759867,,,,unplanned
+G89,"H2(ii) drop, lowest discrepancy",18.63977838391996,,,,unplanned
+G89,"H2(ii) drop, single start",24.10271522084639,-1.0232588884881846,31.97697469606966,configuration,unplanned
+G89,"H2(ii) drop, single start",24.10271522084639,-2.668988906009129,35.38569032489428,developer,unplanned
+G89,H2(i) R2 of the one-factor score on release date,0.46103584339762127,,,,unplanned
+G89,"parabola share, reported",77.69033356947126,,,,unplanned
+G89,"second eigenvalue, reported",0.9085248409238333,,,,unplanned
+G89,"rank of the economic four of 495, reported, raw",230.0,,,,unplanned
+G89,"rank of the economic four of 495, reported, dateadj",236.0,,,,unplanned
+G89,"parabola share, logit",67.82291775603234,,,,unplanned
+G89,"second eigenvalue, logit",0.5731742482007437,,,,unplanned
+G89,"rank of the economic four of 495, logit, raw",53.0,,,,unplanned
+G89,"rank of the economic four of 495, logit, dateadj",68.0,,,,unplanned
+G89,"parabola share, rank",5.058784983097175,,,,unplanned
+G89,"second eigenvalue, rank",0.5074118675209678,,,,unplanned
+G89,"rank of the economic four of 495, rank, raw",40.0,,,,unplanned
+G89,"rank of the economic four of 495, rank, dateadj",63.0,,,,unplanned
+G89,"parabola share, normal",10.097387114067791,,,,unplanned
+G89,"second eigenvalue, normal",0.5554354181491988,,,,unplanned
+G89,"rank of the economic four of 495, normal, raw",19.0,,,,unplanned
+G89,"rank of the economic four of 495, normal, dateadj",43.0,,,,unplanned
+G89,"H4 pooled five, reported, ridge",0.021777635585145227,0.012501544482074679,0.03198627540841698,base_model,unplanned
+G89,"H4 members above zero of five, reported, ridge",3.0,,,base_model,unplanned
+G89,"H4 pooled five, reported, ridge",0.021777635585145227,0.011612090980634093,0.03182090427726507,developer,unplanned
+G89,"H4 members above zero of five, reported, ridge",3.0,,,developer,unplanned
+G89,"H4 pooled five, reported, elasticnet",0.021835734420698315,0.012487710174173116,0.032134685851633545,base_model,unplanned
+G89,"H4 members above zero of five, reported, elasticnet",3.0,,,base_model,unplanned
+G89,"H4 pooled five, reported, elasticnet",0.021835734420698315,0.011691330024041236,0.031957347132265564,developer,unplanned
+G89,"H4 members above zero of five, reported, elasticnet",3.0,,,developer,unplanned
+G89,"H4 pooled five, logit, ridge",0.0010517248775404973,-0.0068334076669998465,0.007855637441389262,base_model,unplanned
+G89,"H4 members above zero of five, logit, ridge",0.0,,,base_model,unplanned
+G89,"H4 pooled five, logit, ridge",0.0010517248775404973,-0.008423785259947181,0.009192037489265203,developer,unplanned
+G89,"H4 members above zero of five, logit, ridge",0.0,,,developer,unplanned
+G89,"H4 pooled five, rank, ridge",0.0028964192257175197,-0.002034999954048544,0.007694359321612864,base_model,unplanned
+G89,"H4 members above zero of five, rank, ridge",1.0,,,base_model,unplanned
+G89,"H4 pooled five, rank, ridge",0.0028964192257175197,-0.00045456220032065166,0.008036018232814968,developer,unplanned
+G89,"H4 members above zero of five, rank, ridge",1.0,,,developer,unplanned
+G89,"H4 pooled five, normal, ridge",0.0074233159131140815,-0.0004759634030051529,0.015510124526917933,base_model,unplanned
+G89,"H4 members above zero of five, normal, ridge",2.0,,,base_model,unplanned
+G89,"H4 pooled five, normal, ridge",0.0074233159131140815,-0.002966446679783985,0.017694596340879793,developer,unplanned
+G89,"H4 members above zero of five, normal, ridge",2.0,,,developer,unplanned
+G86,"H1 share at three factors, raw",82.97137370068258,,,,unplanned
+G86,"factors by parallel analysis, raw",1.0,,,,unplanned
+G86,"first eigenvalue share, raw",80.88639178097462,,,,unplanned
+G86,"H1 share at three factors, dateadj",64.60026510482236,,,,unplanned
+G86,"factors by parallel analysis, dateadj",1.0,,,,unplanned
+G86,"first eigenvalue share, dateadj",71.91571594071276,,,,unplanned
+G86,"H2(ii) drop, lowest discrepancy",18.37110859586022,,,,unplanned
+G86,"H2(ii) drop, single start",18.371097316170538,0.2204999952971945,28.858762398487794,configuration,unplanned
+G86,"H2(ii) drop, single start",18.371097316170538,-1.735013648116196,34.73551316055687,developer,unplanned
+G86,H2(i) R2 of the one-factor score on release date,0.46431774333002107,,,,unplanned
+G86,"parabola share, reported",77.57658796315278,,,,unplanned
+G86,"second eigenvalue, reported",0.870434665095301,,,,unplanned
+G86,"rank of the economic four of 495, reported, raw",218.0,,,,unplanned
+G86,"rank of the economic four of 495, reported, dateadj",221.0,,,,unplanned
+G86,"parabola share, logit",62.58477259583478,,,,unplanned
+G86,"second eigenvalue, logit",0.5662973248163712,,,,unplanned
+G86,"rank of the economic four of 495, logit, raw",66.0,,,,unplanned
+G86,"rank of the economic four of 495, logit, dateadj",73.0,,,,unplanned
+G86,"parabola share, rank",4.609228817916334,,,,unplanned
+G86,"second eigenvalue, rank",0.49586105890650967,,,,unplanned
+G86,"rank of the economic four of 495, rank, raw",56.0,,,,unplanned
+G86,"rank of the economic four of 495, rank, dateadj",66.0,,,,unplanned
+G86,"parabola share, normal",9.93086718894929,,,,unplanned
+G86,"second eigenvalue, normal",0.5485209702557099,,,,unplanned
+G86,"rank of the economic four of 495, normal, raw",23.0,,,,unplanned
+G86,"rank of the economic four of 495, normal, dateadj",38.0,,,,unplanned
+G86,"H4 pooled five, reported, ridge",0.023052070226279826,0.012358988495543599,0.03502823635935783,base_model,unplanned
+G86,"H4 members above zero of five, reported, ridge",3.0,,,base_model,unplanned
+G86,"H4 pooled five, reported, ridge",0.023052070226279826,0.012086485396139324,0.03467213818803429,developer,unplanned
+G86,"H4 members above zero of five, reported, ridge",3.0,,,developer,unplanned
+G86,"H4 pooled five, reported, elasticnet",0.023159251374638447,0.012791198515333235,0.03463627230376005,base_model,unplanned
+G86,"H4 members above zero of five, reported, elasticnet",3.0,,,base_model,unplanned
+G86,"H4 pooled five, reported, elasticnet",0.023159251374638447,0.012344226147979498,0.03396045258268714,developer,unplanned
+G86,"H4 members above zero of five, reported, elasticnet",3.0,,,developer,unplanned
+G86,"H4 pooled five, logit, ridge",0.003700091695768639,-0.0034651958674658087,0.010529887676239013,base_model,unplanned
+G86,"H4 members above zero of five, logit, ridge",1.0,,,base_model,unplanned
+G86,"H4 pooled five, logit, ridge",0.003700091695768639,-0.004305400582961738,0.010733105428516857,developer,unplanned
+G86,"H4 members above zero of five, logit, ridge",1.0,,,developer,unplanned
+G86,"H4 pooled five, rank, ridge",0.006466260457357328,0.0014684880297863856,0.012566549447365105,base_model,unplanned
+G86,"H4 members above zero of five, rank, ridge",1.0,,,base_model,unplanned
+G86,"H4 pooled five, rank, ridge",0.006466260457357328,0.0022522894490975887,0.011224188026972115,developer,unplanned
+G86,"H4 members above zero of five, rank, ridge",1.0,,,developer,unplanned
+G86,"H4 pooled five, normal, ridge",0.010855696186234108,0.002447378815850243,0.020001374417915937,base_model,unplanned
+G86,"H4 members above zero of five, normal, ridge",3.0,,,base_model,unplanned
+G86,"H4 pooled five, normal, ridge",0.010855696186234108,-0.0003630611892731394,0.021432106243446467,developer,unplanned
+G86,"H4 members above zero of five, normal, ridge",3.0,,,developer,unplanned
+Gc,"H1 share at three factors, raw",82.2849862545857,,,,unplanned
+Gc,"factors by parallel analysis, raw",1.0,,,,unplanned
+Gc,"first eigenvalue share, raw",80.60362824727419,,,,unplanned
+Gc,"H1 share at three factors, dateadj",63.72584370923752,,,,unplanned
+Gc,"factors by parallel analysis, dateadj",1.0,,,,unplanned
+Gc,"first eigenvalue share, dateadj",71.68896389768227,,,,unplanned
+Gc,"H2(ii) drop, lowest discrepancy",18.55914254534818,,,,unplanned
+Gc,"H2(ii) drop, single start",18.559175607020116,-1.3192772445439394,28.81677185980132,configuration,unplanned
+Gc,"H2(ii) drop, single start",18.559175607020116,-2.024684967625257,34.86205025946237,developer,unplanned
+Gc,H2(i) R2 of the one-factor score on release date,0.4615284671629398,,,,unplanned
+Gc,"parabola share, reported",77.3951331275582,,,,unplanned
+Gc,"second eigenvalue, reported",0.8670458279646398,,,,unplanned
+Gc,"rank of the economic four of 495, reported, raw",215.0,,,,unplanned
+Gc,"rank of the economic four of 495, reported, dateadj",213.0,,,,unplanned
+Gc,"parabola share, logit",59.991623343564115,,,,unplanned
+Gc,"second eigenvalue, logit",0.5760482577723389,,,,unplanned
+Gc,"rank of the economic four of 495, logit, raw",64.0,,,,unplanned
+Gc,"rank of the economic four of 495, logit, dateadj",72.0,,,,unplanned
+Gc,"parabola share, rank",3.450837095325243,,,,unplanned
+Gc,"second eigenvalue, rank",0.49363628916472424,,,,unplanned
+Gc,"rank of the economic four of 495, rank, raw",55.0,,,,unplanned
+Gc,"rank of the economic four of 495, rank, dateadj",62.0,,,,unplanned
+Gc,"parabola share, normal",8.07414836886542,,,,unplanned
+Gc,"second eigenvalue, normal",0.540450791507511,,,,unplanned
+Gc,"rank of the economic four of 495, normal, raw",24.0,,,,unplanned
+Gc,"rank of the economic four of 495, normal, dateadj",33.0,,,,unplanned
+Gc,"H4 pooled five, reported, ridge",0.024293759896283237,0.013135751942172647,0.036972152441740035,base_model,unplanned
+Gc,"H4 members above zero of five, reported, ridge",3.0,,,base_model,unplanned
+Gc,"H4 pooled five, reported, ridge",0.024293759896283237,0.01184057358186692,0.03654817845672369,developer,unplanned
+Gc,"H4 members above zero of five, reported, ridge",3.0,,,developer,unplanned
+Gc,"H4 pooled five, reported, elasticnet",0.023953833760310083,0.013171356474049389,0.03614771524444222,base_model,unplanned
+Gc,"H4 members above zero of five, reported, elasticnet",3.0,,,base_model,unplanned
+Gc,"H4 pooled five, reported, elasticnet",0.023953833760310083,0.011614921246655285,0.03543307548388839,developer,unplanned
+Gc,"H4 members above zero of five, reported, elasticnet",3.0,,,developer,unplanned
+Gc,"H4 pooled five, logit, ridge",0.004035039585381797,-0.003228583530290052,0.010797973466105759,base_model,unplanned
+Gc,"H4 members above zero of five, logit, ridge",1.0,,,base_model,unplanned
+Gc,"H4 pooled five, logit, ridge",0.004035039585381797,-0.005201555963139981,0.010864023631438612,developer,unplanned
+Gc,"H4 members above zero of five, logit, ridge",1.0,,,developer,unplanned
+Gc,"H4 pooled five, rank, ridge",0.0070191122444871416,0.0018939016794320197,0.01291890563443303,base_model,unplanned
+Gc,"H4 members above zero of five, rank, ridge",1.0,,,base_model,unplanned
+Gc,"H4 pooled five, rank, ridge",0.0070191122444871416,0.0004904162036837078,0.014338397700339553,developer,unplanned
+Gc,"H4 members above zero of five, rank, ridge",1.0,,,developer,unplanned
+Gc,"H4 pooled five, normal, ridge",0.010484403961514016,0.0017870705138193445,0.019710644707083697,base_model,unplanned
+Gc,"H4 members above zero of five, normal, ridge",3.0,,,base_model,unplanned
+Gc,"H4 pooled five, normal, ridge",0.010484403961514016,-0.0016312375373672694,0.022738904086872933,developer,unplanned
+Gc,"H4 members above zero of five, normal, ridge",3.0,,,developer,unplanned

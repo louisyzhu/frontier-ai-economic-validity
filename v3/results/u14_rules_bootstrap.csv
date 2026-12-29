@@ -1,0 +1,13 @@
+dataset,scale,B,share_two_or_more,share_three_or_more,mean_count,share_of_draws_with_more_on_reported,share_of_draws_with_fewer_on_reported,status
+"Desai et al., all columns",reported,1000,1.0,0.83,3.021,,,unplanned
+"Desai et al., all columns",rank,1000,1.0,0.608,2.732,,,unplanned
+"Desai et al., all columns",normal,1000,1.0,0.655,2.825,,,unplanned
+"Desai et al., all columns",reported minus normal,1000,,,0.196,0.268,0.081,unplanned
+"HELM (Burnell et al.), complete tasks",reported,1000,0.988,0.135,2.123,,,unplanned
+"HELM (Burnell et al.), complete tasks",rank,1000,0.525,0.015,1.54,,,unplanned
+"HELM (Burnell et al.), complete tasks",normal,1000,0.485,0.001,1.486,,,unplanned
+"HELM (Burnell et al.), complete tasks",reported minus normal,1000,,,0.637,0.617,0.002,unplanned
+"HELM (Burnell et al.), all 27 tasks",reported,1000,0.988,0.135,2.123,,,unplanned
+"HELM (Burnell et al.), all 27 tasks",rank,1000,0.525,0.015,1.54,,,unplanned
+"HELM (Burnell et al.), all 27 tasks",normal,1000,0.485,0.001,1.486,,,unplanned
+"HELM (Burnell et al.), all 27 tasks",reported minus normal,1000,,,0.637,0.617,0.002,unplanned

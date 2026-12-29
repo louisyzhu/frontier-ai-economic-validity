@@ -1,0 +1,109 @@
+\section{The further score tables and the reasoning factor}
+\label{app:replication}
+
+This appendix supports Sections~\ref{sec:checks} and~\ref{sec:helm}. It describes five further score tables, gives the checks in detail, records what we predicted for these tables before we analysed them, and reports the analysis of the reasoning factor of \citet{burnell2023}.
+
+\paragraph{The tables.} The five tables come from four sources besides our own.
+\begin{itemize}[leftmargin=1.4em, itemsep=1pt, topsep=2pt, parsep=0pt]
+\item \emph{The wider table of our leaderboard} holds the \V{rep.aa409.n} configurations of our snapshot that have a score on each of the nine benchmarks with the best coverage. It contains the \V{n.g96} configurations of the main analysis.
+\item \emph{Epoch AI} publishes the benchmark table behind its capabilities index \citep{epoch2026eci}. A fixed rule reduces it to \V{rep.epoch.n} models with scores on all of ten benchmarks.
+\item \emph{HELM} stands for the \V{rep.helm.p} tasks and \V{rep.helm.n} models that \citet{burnell2023} analysed. We took the scores from their repository.
+\item \emph{The Open LLM Leaderboard v2} \citep{fourrier2024openllm} has \V{rep.oll2.n} models with scores on six benchmarks.
+\item \emph{\citet{desai2026benchmarks}} released scores for 53 models. The main analysis uses all \V{rep.desaiall.p} complete columns, and a narrower one uses the \V{rep.desaicap.p} capability tests among them.
+\end{itemize}
+We orient each benchmark so that it correlates positively with the first dimension.
+
+\paragraph{The first check in detail.} The first check compares the weights on the second dimension of the reported scores with those on ranks (Table~\ref{tab:repsame}). Its verdict is clear in four of the six tables. For both tables of our leaderboard, the interval of the congruence lies below 0.85, and for the Open LLM Leaderboard v2 and all columns of \citet{desai2026benchmarks} it lies above. For Epoch AI and HELM, however, the interval includes 0.85, so their verdicts are less certain. The choice of ranks does not decide the verdict on our leaderboard. If logits replace ranks, it passes the first check with a congruence of \V{tb.aa96.logit.cong} and fails the second, because its second eigenvalue on logits is \V{tb.aa96.logit.eig2} and the limit is \V{tb.aa96.logit.eig2.p95}.
+
+A low congruence could also have a technical reason. If the second and the third eigenvalue on ranks lie close together, these two dimensions can rotate into each other, and a comparison of single dimensions becomes unstable. We therefore also ask how much of the reported second dimension lies in the plane of the second and third dimensions on ranks. The length of its projection on this plane is one if the dimension lies entirely within it. This length is between \V{sub.fail.min} and \V{sub.fail.max} in the four tables that fail the first check and at least \V{sub.pass.min} in the two that pass it. A rotation therefore does not explain the failures.
+
+How much the first check adds depends on the table. In the one-ability simulations of the seven analyses, both checks pass in \V{fa.min}\% to \V{fa.max}\% of the tables. The highest rate belongs to the Open LLM Leaderboard v2. There, ranks change the scores so little that every simulated table passes the first check, and the verdict rests on the second check alone.
+
+\begin{table}[!htb]
+\caption{\textbf{In the tables that fail the first check, the reported second dimension is not hidden among the next dimensions on ranks.} Congruence of the weights on the second dimension with those on the reported scale, with 95\% intervals from 2{,}000 bootstrap draws of models. The last column gives the length of the projection of the reported second dimension on the plane of the second and third dimensions on ranks.}
+\label{tab:repsame}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/replication_same}
+\end{table}
+
+\paragraph{The second check in detail.} Table~\ref{tab:repchecks} adds the medians and ranges of the simulations and normal scores to Table~\ref{tab:checks}. Normal scores lead to the same verdicts as ranks. Epoch AI comes closest to its limits, since \V{tb.epoch.rep.eig2.pge}\% and \V{tb.epoch.rank.eig2.pge}\% of the simulated tables have a second eigenvalue at least as large on the two scales. This agrees with \citet{burnham2025claudiness}, who found a second component of borderline size in the logits of a wider selection of these data. The narrower set of capability tests from \citet{desai2026benchmarks} passes the first check but not the second, because its second eigenvalue lies within the range of one ability on the reported scale. Table~\ref{tab:repmisfit} gives the curve share and the misfit of one factor. The misfit exceeds its limit in every table and on every scale. The curve share separates the tables in the same way as the checks do. It is high on the reported scale in the three current tables and in the HELM scores, and low in the two others.
+
+\begin{table}[!htb]
+\caption{\textbf{The second eigenvalue in each table and in its one-ability simulations.} Simulated values are the median and the central 90\% of 10{,}000 tables.}
+\label{tab:repchecks}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/replication_checks}
+\end{table}
+
+\begin{table}[!htb]
+\caption{\textbf{One factor fits worse than one ability would lead us to expect in every table.} The curve share is given with the median and the central 90\% of 10{,}000 simulated tables with one ability. The misfit is the mean absolute residual correlation after one factor is removed, and its limit is the 95th percentile over the same simulations.}
+\label{tab:repmisfit}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/replication_misfit}
+\end{table}
+
+\paragraph{What the two established dimensions contrast.} In the Open LLM Leaderboard v2, the largest weights belong to IFEval, a test of instruction following ($\V{wtd.oll2.ifeval.rep}$), and MuSR, a test of multistep reasoning ($\V{wtd.oll2.musr.rep}$). In the scores of \citet{desai2026benchmarks}, the seven largest weights belong to benchmarks of refusal. Five reward a model for refusing unsafe requests, with weights of \V{wtd.desai.ref.min} to \V{wtd.desai.ref.max}, and two reward it for answering safe requests, with weights of \V{wtd.desai.ans.min} and \V{wtd.desai.ans.max} in the opposite direction. No other weight exceeds \V{wtd.desai.rest.max}. The authors compare item response models for pairs of benchmarks. They report that a benchmark of refusal and one of over-refusal need separate traits more than any other pair of concepts does. The aggregate scores and the single items thus point to the same dimension.
+
+The first of these dimensions is related to how the models were run. The leaderboard states for every entry whether the model was run with its chat template. This setting correlates at \V{ct.r.rep} with the position on the second dimension of the reported scores and at \V{ct.r.rank} on ranks. \citet{hardy2026cartography} report from single items that the template raises a factor specific to IFEval and lowers one specific to MuSR. If we analyse the \V{ct.with.n} entries with the template alone, the second dimension passes the second check narrowly, with an eigenvalue of \V{ct.with.rep.eig2} and a limit of \V{ct.with.rep.lim} on the reported scale. The \V{ct.without.n} entries without it fail (\V{ct.without.rep.eig2} and \V{ct.without.rep.lim}).
+
+\paragraph{Columns that repeat others.} Three of the \V{rep.desaiall.p} columns of \citet{desai2026benchmarks} are totals or averages that stand beside two of their own parts. They do not decide the verdict. If we leave them out, the second dimension is the same (congruence \V{rc.tot.same}) and remains established. However, such columns could decide it in another table. If we leave out the seven benchmarks of refusal, both checks still pass, and the three largest weights then belong to the bias score of BBQ, a benchmark of social bias, and two of its own parts. Without the three totals, this smaller table fails the first check (congruence \V{rc.noreftot.cong}). An established dimension can thus consist of columns that repeat each other, which is a further reason to look at its weights.
+
+\paragraph{The number of models.} The verdicts are easier to reach in larger tables. When we draw models at random from the Open LLM Leaderboard v2 and judge each draw with limits of its own, both checks pass in \V{nm.n50.both}\% of the draws of 50 models, \V{nm.n96.both}\% of 96, \V{nm.n200.both}\% of 200, \V{nm.n400.both}\% of 400 and \V{nm.n1000.both}\% of 1{,}000. A second dimension of this size would therefore usually go unnoticed in a table as small as ours.
+
+\paragraph{The reasoning factor of \citet{burnell2023}.} The authors fitted three factors by maximum likelihood, used an oblimin rotation and read the factors as comprehension, language modelling and reasoning. A Bayesian factor analysis of the same scores also gave them three factors. We applied the first method to the scores in their repository. On the reported scale, our loadings agree with those that they printed, with a congruence of \V{h3.cong.printed.reas} for every factor. On ranks, the congruence with the reported scale is \V{h3.cong.rank.comp} for comprehension, \V{h3.cong.rank.lang} for language modelling and \V{h3.cong.rank.reas} for reasoning. On normal scores the three values are \V{h3.cong.nrm.comp}, \V{h3.cong.nrm.lang} and \V{h3.cong.nrm.reas}. What remains of the third factor on ranks joins one of the synthetic reasoning tasks with CivilComments, TruthfulQA and CNN/DailyMail and sets them against BLiMP. We see no common content in this group.
+
+With 29 models and 27 tasks, a solution with three factors is fragile. We cannot resample the models, because a resample holds fewer distinct models than tasks. We therefore left out each model in turn and repeated both fits. The congruence of the reasoning factor between the reported scale and ranks then lies between \V{h3.loo.cong.min} and \V{h3.loo.cong.max}. The loading of GSM8K on this factor stays between \V{h3.loo.gsm8krep.min} and \V{h3.loo.gsm8krep.max} on the reported scale and between \V{h3.loo.gsm8k.min} and \V{h3.loo.gsm8k.max} on ranks. For MATH, the two ranges are \V{h3.loo.mathrep.min} to \V{h3.loo.mathrep.max} and \V{h3.loo.math.min} to \V{h3.loo.math.max}. No single model is thus responsible for the change.
+
+Two models could be responsible together, however. According to the authors, InstructGPT davinci-002 and davinci-003 are far ahead of all other models on this factor. We therefore also left out each of the \V{h3.l2.n} pairs of models. The congruence is then at most \V{h3.l2.cong.max}. Without these two models it is \V{h3.l2.top.cong}, and GSM8K loads on the factor at \V{h3.l2.top.gsm8k.rep} on the reported scale and at \V{h3.l2.top.gsm8k.rank} on ranks. The two models therefore do not explain the change either.
+
+The loadings on the reasoning factor follow difficulty (Table~\ref{tab:helmfull}). Over the 27 tasks, they correlate at \V{h3.lowcorr} with the share of models that score in the lowest quarter of the observed range, and on ranks this correlation is \V{h3.lowcorr.rank}. To see whether difficulty alone could create the factor, we fitted one factor and two factors to the normal scores and simulated \V{h3.sim.n} tables from each. These tables keep the observed scores and contain no reasoning factor. We then fitted three factors to each table and looked for the factor that most resembles the reasoning factor. Its median congruence is \V{h3.sim.one.p50} with one simulated factor and \V{h3.sim.two.p50} with two. It reaches 0.85 in \V{h3.sim.one.s85}\% and \V{h3.sim.two.s85}\% of the tables and 0.95 in at most \V{h3.sim.two.s95}\%. Difficulty can thus produce a similar factor, but it does so in a minority of the tables. We conclude that the separation of reasoning from comprehension depends on the scale, and we do not conclude that difficulty created it.
+
+\begin{table}[!htb]
+\caption{\textbf{The three factors of \citet{burnell2023} on three scales.} Loadings of a model with three factors, fitted by maximum likelihood with an oblimin rotation to 29 models and 27 tasks. The tasks are in the order of their loading on the reasoning factor of the reported scale. The last column gives the share of models that score in the lowest quarter of the observed range.}
+\label{tab:helmfull}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/helm_full}
+\end{table}
+
+\paragraph{The number of factors.} Table~\ref{tab:repcounts} applies three rules to each table on three scales. Parallel analysis keeps one factor in the three tables from current leaderboards and in the Open LLM Leaderboard v2, whatever the scale. In the two other tables, however, its answer depends on the scale. It keeps three factors in all columns of \citet{desai2026benchmarks} on the reported scale and two on ranks and normal scores. In the HELM scores, it keeps two on the reported scale and one on ranks and normal scores. The result for HELM is similar if we resample the models. Two or more factors remain in \V{rule.helm.rep.pa.two}\% of the resamples on the reported scale and in \V{rule.helm.nrm.pa.two}\% on normal scores. The other two rules disagree with parallel analysis in most tables.
+
+\begin{table}[!htb]
+\caption{\textbf{In two tables, the count of parallel analysis changes with the scale.} Each cell gives the number of factors on the reported scale, on ranks and on normal scores, in this order. The BIC is given for tables with at least five times as many models as benchmarks.}
+\label{tab:repcounts}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/replication_counts}
+\end{table}
+
+\paragraph{What we wrote down, and when.} Before we computed any statistic on these tables, we stored the prediction, the choice of tables, the statistics and the decision rule in a file. The file is part of the \repo{}, and its final version has the SHA-256 hash \texttt{\V{rep.hash.a}}\allowbreak\texttt{\V{rep.hash.b}}. We changed it four times, and each change is dated. The first two changes added the tables from Epoch AI and HELM. The third fixed the direction of every benchmark and added a narrower analysis of the scores of \citet{desai2026benchmarks}. We made it after we had read the column names of all tables. The fourth added a second prediction, about the curved average, after we had seen the results of the first. Three of the tables were not entirely new to us. We had used the wider table of our own leaderboard for the planned check R5, we had read the factor loadings that \citet{burnell2023} report for the HELM scores, and we had seen the first twenty rows of the table from Epoch AI.
+
+\paragraph{The prediction and its rule.} We predicted that the weights on the second dimension would follow the skewness of the benchmarks, as they do in our leaderboard. The rule has three parts. First, the correlation between weights and skewness on the reported scale must have a $p$-value of at most 0.05, which we obtain by permuting skewness over the benchmarks. Second, this correlation must be weaker on normal scores. Third, it must lie within the central 90\% of the one-ability simulations for that table, or above their 5th percentile if this range ends near one. The prediction holds in full if all three parts are met. It holds in part if only the third fails, and it does not hold if the first or the second fails.
+
+\paragraph{Results for the prediction.} Figure~\ref{fig:tables} and Table~\ref{tab:replication} show the outcome. The prediction holds in full for Epoch AI and in part for two other tables, which miss the third part for opposite reasons. In the wider table of our leaderboard, the correlation of \V{rep.aa409.a} lies just below a narrow simulated range, from \V{rr.aa409.rep.skew.p05} to \V{rr.aa409.rep.skew.p95}. In the HELM scores, the correlation of \V{rep.helm.a} lies above the simulated range, from \V{rr.helm.rep.skew.p05} to \V{rr.helm.rep.skew.p95}. The second dimension of HELM thus follows skewness even more closely than one ability would make it do. The prediction does not hold for the Open LLM Leaderboard v2 or for either analysis of the scores of \citet{desai2026benchmarks}. The failure on the Open LLM Leaderboard v2 is weak evidence, because a permutation test on six benchmarks has little power.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\textwidth]{figA4_tables.pdf}
+\caption{\FigTablesCaption}
+\label{fig:tables}
+\end{figure}
+
+\begin{table}[!htb]
+\caption{\textbf{The prediction holds in full for one further table, in part for two and not at all for two.} The columns headed by the second dimension give the absolute correlation between its weights and the skewness of the benchmarks, on the reported scale with its $p$-value, on normal scores, and in the one-ability simulations (median and central 90\%). The file named 1{,}000 simulated tables. We later drew 10{,}000, which changed no verdict.}
+\label{tab:replication}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/replication}
+\end{table}
+
+\paragraph{The second prediction.} Appendix~\ref{app:curve} shows that a curve in the average of the other benchmarks predicts some benchmarks better than a straight line does. We predicted that this curve would help on the reported scale in the three tables where the second dimension follows skewness, that it would not help in the other two, and that it would help nowhere on normal scores. The first part holds. The mean held-out $\Rsq$ rises by $\V{bent.aa409.rep.gain}$ in the wider table of our leaderboard, by $\V{bent.epoch.rep.gain}$ for Epoch AI and by $\V{bent.helm.rep.gain}$ for HELM. The second part holds for the scores of \citet{desai2026benchmarks}, with changes of $\V{bent.desaicap.rep.gain}$ and $\V{bent.desaiall.rep.gain}$. It fails for the Open LLM Leaderboard v2, where the curve adds $\V{bent.oll2.rep.gain}$. The third part fails for two tables. On normal scores the curve still helps a little in the wider table of our leaderboard ($\V{bent.aa409.nrm.gain}$) and in the Open LLM Leaderboard v2 ($\V{bent.oll2.nrm.gain}$). The intervals of both gains exclude zero.

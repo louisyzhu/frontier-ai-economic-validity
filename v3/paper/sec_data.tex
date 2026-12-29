@@ -1,0 +1,24 @@
+\section{Data and plan}
+\label{sec:data}
+
+\subsection{One snapshot of one leaderboard}
+\label{sec:snapshot}
+
+We study one snapshot of the Artificial Analysis leaderboard \citep{aa2026}, captured from the public page on 6 July 2026. This leaderboard suits our question for two reasons. First, a single independent operator runs all of the benchmarks, with one harness for each. Second, its columns combine academic tests with benchmarks of professional work. Each row is a \emph{configuration}, that is, one model with one setting for reasoning or effort. For example, GPT-5.5 (high) and GPT-5.5 (low) are two configurations of one model. The snapshot holds \V{n.parsed} configurations. We keep a benchmark when at least sixty configurations have a score on it, and a configuration when it has a score on at least eight of these benchmarks. We fixed this rule before we looked at any score. It leaves twelve primary benchmarks and \V{n.retained} configurations (Appendix~\ref{app:data}).
+
+Four of the twelve benchmarks are economic, in the sense that they score paid professional work or the use of tools over several steps. They are GDPval \citep{patwardhan2025gdpval} in the operator's own implementation with language models as judges, Terminal-Bench v2.1 \citep{merrill2026terminalbench}, \tauthree{} \citep{shi2026tauknowledge} and \tautwo{} \citep{barres2025tau2}. We call them the economic four. Of the other eight, GPQA Diamond, Humanity's Last Exam (HLE), CritPt and AA-Omniscience test academic knowledge and reasoning, SciCode and Terminal-Bench Hard test coding, AA-LCR tests the use of long documents, and IFBench tests whether a model follows instructions. The plan had also counted Terminal-Bench Hard as economic, whereas our first analysis counted it as a test of coding. We therefore study the structure of the four, repeat these tests with this fifth benchmark, and run the plan's test of prediction on all five.
+
+Because the operator has run the economic benchmarks on a minority of models, our sample is small and selected. Only \V{n.g96} configurations have a score on all twelve benchmarks. They belong to \V{pu.base96} models from \V{n.g96.dev} developers, and three developers supply \V{g96.top3.rows} of them. On average they are newer and stronger than the other \V{n.outside}, and our results need not hold for those. Since configurations from one developer can share data and design, we compute intervals by resampling configurations, models and developers. Unless we say otherwise, brackets give 95\% bootstrap intervals over configurations. For its hypotheses, the plan named a different unit, one row per model at its best configuration. Of the \V{pu.base96} models, \V{pu.n} have all twelve scores at that configuration, and we use these rows for the plan's test of prediction and to repeat the tests of structure (Appendix~\ref{app:planunit}).
+
+\subsection{Four hypotheses fixed in advance}
+\label{sec:hyp}
+
+Before the data were captured, we saved a plan with four hypotheses, whose terms Section~\ref{sec:methods} explains.
+\begin{itemize}[leftmargin=1.4em, itemsep=1pt, topsep=2pt, parsep=0pt]
+\item \textbf{H1 (dominance).} The first factor carries more than 50\% of the common variance, which is the variance that the benchmarks share with each other.
+\item \textbf{H2 (release date).} A strong first factor may reflect a trend over time, because newer models tend to be stronger. (i) The first factor therefore follows release date with an $\Rsq$ of at least 0.30, and more closely than other factors do. (ii) Removing a linear trend in date lowers the share in H1 by at least 15 points.
+\item \textbf{H3 (structure).} After this date adjustment, parallel analysis keeps a factor on which every economic benchmark has a loading of at least 0.40, and this loading exceeds its loadings on the other factors.
+\item \textbf{H4 (prediction).} Factor scores of the other benchmarks predict held-out economic benchmarks better than a single average does. The interval of the gain has to lie above zero for the economic benchmarks together and for most of them individually.
+\end{itemize}
+
+We call these hypotheses pre-specified and do not call the study pre-registered, because the evidence for their priority is limited. The plan was saved 59 minutes before we captured a page that had been public all along. Our evidence for this order is a file timestamp, and we deposited the plan in a public registry only later (Appendix~\ref{app:provenance}). The plan also named ranks and logits as checks on the scale. All other analyses are post hoc. In particular, the search for a curve and the simulations with the observed scores were prompted by results that we had already seen (Appendix~\ref{app:posthocplan}). For the five further score tables, however, we wrote down a prediction before we computed the statistics that it names (Section~\ref{sec:checks}).

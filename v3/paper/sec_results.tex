@@ -1,0 +1,105 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{One dimension dominates on every scale, but it is not enough}
+\label{sec:dominance}
+\label{sec:h1}
+
+The plan's first two hypotheses concern the first dimension, and most of what they predict holds (Table~\ref{tab:status}). The first factor holds \V{share.g96.raw.k3}\% of the common variance when we fit three factors, and more than half with any number of factors from two to five, so H1 is supported. It also follows release date with an $\Rsq$ of \V{date.f1.g96}, which supports H2(i). H2(ii) is not established. When we remove the trend in release date, the share of the first factor falls by \V{drop.g96} points for configurations and by \V{pu.drop} for models, the unit of the plan. The threshold of fifteen lies between these values, both intervals include zero, and both values depend on a technical setting (Appendix~\ref{app:factorcount}). By a measure free of this setting, the fall is only about five points. These verdicts are the same on every scale, and the first dimension always holds \V{sc.eig.raw.min}\% to \V{sc.eig.raw.max}\% of the total variance (Table~\ref{tab:scale}).
+
+However, one dimension is not enough. On every scale, a model with a single factor fits the leaderboard worse, by its $\chi^{2}$, than it fits any of \V{one.n} simulated tables with a single ability (Appendix~\ref{app:onedim}). The common rules disagree about how many more are needed, and two of them react to the scale. The BIC keeps four factors on the reported scale and two on ranks, and the minimum average partial keeps two and one. Parallel analysis, the plan's rule, keeps one factor on every scale, but beside such a strong first factor it would rarely find a second (Section~\ref{sec:econ}). We also cannot tell whether one ability or several related ones produce this dominance.
+
+\begin{table}[t]
+\caption{\textbf{The first dimension is about equally strong on every scale, and what lies beyond it is not.} Unadjusted scores of the \V{n.g96} configurations on twelve benchmarks. The factors are counted by parallel analysis (PA), the minimum average partial (MAP) and the BIC. The last three columns describe the second dimension. They give the part of its variance that a parabola in the first dimension explains, the correlation of its weights with the skewness of the scores, and their congruence with the weights on the reported scale.}
+\label{tab:scale}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5.5pt}
+\fit{tables/scale}
+\end{table}
+
+\subsection{On the reported scale, the second dimension is mostly a curve}
+\label{sec:shape}
+
+The second dimension is small, and on the reported scale most of it is a curve (Figure~\ref{fig:axis}a). It holds \V{tb.aa96.rep.eig2.pct}\% of the total variance, and a parabola in the first dimension explains \V{par.g96.rep.raw}\% of it ($\V{par.g96.rep.raw.ci.cfg}$). Such an arch is known from other fields, where it appears when one ordering is displayed on two dimensions \citep{diaconis2008horseshoes}. On ranks, the second dimension holds \V{tb.aa96.rank.eig2.pct}\% of the variance, and its curve share is \V{par.g96.rank.raw}\% (Figure~\ref{fig:axis}b), which is still more than the simplest simulation produces (Section~\ref{sec:onetwo}). The two curve shares clearly differ ($\V{par.g96.rank.raw.dif.ci.cfg}$ points, Table~\ref{tab:scalediff}). Normal scores give a similar picture (\V{par.g96.nrm.raw}\%). Logits do not, because they stretch the ends of the scale without giving every benchmark the same distribution. Their curve share is \V{par.g96.logit.raw}\% ($\V{par.g96.logit.raw.ci.cfg}$), and their second dimension still resembles that of the reported scale (Table~\ref{tab:scale}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_axis.pdf}
+\caption{\FigTwoCaption}
+\label{fig:axis}
+\end{figure}
+
+The scale also changes what the second dimension contrasts. On the reported scale, it sets the benchmarks on which these models score highest, namely GPQA Diamond, \tautwo, IFBench and AA-LCR, against CritPt, on which \V{lev.critpt.zeros} of the \V{n.g96} configurations score zero (Figure~\ref{fig:axis}c). The weights of the twelve benchmarks correlate with the skewness of their scores at \V{axis.g96.rep.raw}, and on ranks this correlation falls to \V{axis.g96.rank.raw}. CritPt has the largest weight on the reported scale (\V{wt2.critpt.rep}) and almost none on ranks (\V{wt2.critpt.rank}). The congruence between the two sets of weights is \V{tb.aa96.rank.cong}, which is well below the value of 0.85 that marks a similar dimension. A model with two factors changes in the same way, although normal scores give a mixed answer (Appendix~\ref{app:curve}).
+
+However, the curve share of \V{par.g96.rep.raw}\% is no constant of AI benchmarks. It falls to \V{loo.critpt.rep.par}\% without CritPt and to \V{par.g96.rep.adj}\% when we remove the trend in release date from every benchmark (Appendix~\ref{app:curve}). The strong curve is thus a property of published scores in which newer models tend to be stronger, and of a set of benchmarks that includes one near its floor. We also found it by searching one leaderboard after the planned analysis (Appendix~\ref{app:posthocplan}), which is why we later test the same pattern on other tables (Section~\ref{sec:checks}).
+
+On ranks, by contrast, what remains is spread over many small correlations. After one factor is removed, \V{pr.aa96.rank.own} of the \V{pr.aa96.rank.n} pairs of benchmarks have a larger residual correlation than 95\% of the simulated tables with one ability, whereas chance would give about \V{pr.aa96.rank.exp.w} such pairs. The largest residual correlation belongs to IFBench and \tautwo{} (\V{pr.aa96.rank.tauif}). The same analysis of a table from Epoch AI (Section~\ref{sec:checks}) points to two parts of one benchmark, the easier and the harder tiers of FrontierMath (\V{pr.epoch.rank.fm}). Many weakly related benchmarks would leave such a pattern, and so would a weak second ability. The scores cannot separate the two.
+
+\subsection{One ability can leave such a curve, and so can two}
+\label{sec:onetwo}
+
+\begin{table}[t]
+\caption{\textbf{One ability and two abilities both leave a second dimension like that of the leaderboard.} Simulated values are the median and the central 90\% of the tables. The first process rests on \V{one.n} tables and each of the others on \V{kp.n}. The misfit of one factor is the mean absolute residual correlation. Appendix~\ref{app:onedim} describes the processes and gives further settings.}
+\label{tab:traces}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5.5pt}
+\fit{tables/traces}
+\end{table}
+
+A single ability is enough to leave a strong curve (Table~\ref{tab:traces}). In the one-ability simulations, the median curve share is \V{one.rep.par.p50}\% on the reported scale, and the data lie at the limit of \V{one.rep.par.p95}\%. As a result, the BIC keeps two or more factors in \V{one.rep.bic.two}\% of these tables although only one ability is present, and on ranks in \V{one.rank.bic.two}\%.
+
+The second dimension of the data is larger than in these simulations, but this excess is no evidence for a second ability. Its eigenvalue is \V{one.rep.eig2.obs}, and the limit is \V{one.rep.eig2.p95}. The simulations assume, however, that a benchmark ranks weak and strong models equally reliably, which a benchmark near its floor or its ceiling cannot do. We therefore fitted a second process with one ability to the observed correlations. In this process, a benchmark separates the models less well when its scores are near zero or one. One ability then leaves an even larger second eigenvalue on the reported scale. It also leaves a small curve on ranks, as in the data. All four values that describe the second dimension of the leaderboard lie within the central 90\% of these tables.
+
+Two related abilities, however, can leave the same traces. In the last process of Table~\ref{tab:traces}, models acquire an advanced ability after a basic one, and the two correlate at 0.9. Every value of the leaderboard lies within the central 90\% of its tables. This process also reproduces the misfit of one factor on ranks, which a single ability does not. The misfit is thus a sign of something beyond a single ability, and so is the BIC, which keeps two factors on ranks. However, many weakly related benchmarks would leave both signs as well (Appendix~\ref{app:onedim}). A curved second dimension, by contrast, is no evidence for a second capability and no evidence against one.
+
+\subsection{Two checks establish a second dimension in two of six score tables}
+\label{sec:checks}
+\label{sec:replication}
+
+Since a curve alone can look like a second dimension, we propose two checks that need only the table of scores. The first asks whether the dimension is the same one on ranks. We repeat the analysis on ranks and require a congruence of at least 0.85 between the two sets of weights. The second asks whether the dimension is larger than one ability would leave. We simulate tables that have one ability and keep the observed scores, and we require that the second eigenvalue exceed its limit on the reported scale and on ranks. We ask for both scales because the fitted process with one ability exceeds the limit on the reported scale and stays below it on ranks (Table~\ref{tab:traces}). A second dimension that passes both checks is \emph{established}. Otherwise it is \emph{not established}.
+
+\begin{table}[t]
+\caption{\textbf{Two of six score tables pass both checks, and none of the three from current leaderboards does.} The limit is the 95th percentile of the second eigenvalue over 10{,}000 simulated tables that have one ability and the observed scores. Values that pass are in bold. The second table contains the rows of the first. All entries are post hoc (Appendix~\ref{app:replication}).}
+\label{tab:checks}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/checks}
+\end{table}
+
+The checks rarely mistake one ability for two, but they often miss a second one. We applied them to simulated tables whose number of abilities we know. With one ability, at most \V{kp.one.both.max}\% of the tables that resemble our leaderboard pass, and at most \V{fa.max}\% of those that resemble one of the other score tables that we study below (Appendix~\ref{app:replication}). With two abilities, \V{kp.simple.r090.both}\% pass if the abilities correlate at 0.9, \V{kp.simple.r080.both}\% if they correlate at 0.8 and \V{kp.simple.r070.both}\% if they correlate at 0.7. In the processes that we fitted to this leaderboard, at most \V{kp.fit2.both.max}\% pass at any correlation down to 0.7. On a leaderboard like this one, the checks will therefore usually fail whether or not a second ability exists. Such a failure means that the second dimension is no evidence for a second ability. It does not mean that there is none. Likewise, a dimension that passes need not be an ability. If one ability is joined by a closely related pair of benchmarks, about half of the tables pass (Appendix~\ref{app:onedim}).
+
+When we apply the checks to six score tables, none of the three from current leaderboards passes (Table~\ref{tab:checks}). These are the \V{n.g96} configurations studied above, a wider table of the same leaderboard that contains them, and an independent table from Epoch AI. In all three, the second dimension on ranks stays within its limit, though narrowly for Epoch AI, and its weights differ from those on the reported scale. The HELM scores that \citet{burnell2023} analysed fail as well. Their second dimension is larger than one ability would leave on both scales, but it is not the same dimension. This verdict is the least certain, because the congruence of \V{tb.helm.rank.cong} rests on \V{rep.helm.n} models and has an interval of $\V{tb.helm.rank.cong.ci}$. However, one factor fits all six tables worse than it fits 95\% of the simulated tables with one ability, so more may lie beyond the first dimension (Appendix~\ref{app:replication}).
+
+By contrast, two tables have an established second dimension, and its content is easy to recognise. In the Open LLM Leaderboard v2, it sets instruction following against multistep reasoning. In the scores of \citet{desai2026benchmarks}, it sets benchmarks that reward a model for refusing unsafe requests against benchmarks that reward it for answering safe ones. Studies of the answers to single items, which our checks do not use, report both contrasts \citep{hardy2026cartography,desai2026benchmarks}. Neither is clearly a capability, however. The first follows in part whether a model was run with its chat template, and the second fails the second check with the \V{rep.desaicap.p} capability tests alone. The number of models matters as well, since random draws of 96 from the \V{rep.oll2.n} models of the Open LLM Leaderboard v2 pass both checks in only \V{nm.n96.both}\% of cases (Appendix~\ref{app:replication}).
+
+The curve share separates the tables in the same way. As reported, it lies between \V{tb.epoch.rep.par}\% and \V{tb.helm.rep.par}\% in the four tables that fail and at \V{tb.oll2.rep.par}\% and \V{tb.desaiall.rep.par}\% in the two that pass. Before we analysed the five further tables, we had predicted that the weights would follow skewness in all of them, as in our leaderboard. This prediction holds in full for Epoch AI, in part for the wider table and for HELM, and not for the two that pass (Appendix~\ref{app:replication}).
+
+\subsection{A published reasoning factor breaks up on ranks}
+\label{sec:helm}
+
+The scale also decides whether reasoning appears as a separate factor in the study of \citet{burnell2023}. The authors fitted three factors to the scores of \V{rep.helm.n} models on \V{rep.helm.p} tasks from HELM \citep{liang2022helm} and read them as comprehension, language modelling and reasoning. With the same method, maximum likelihood and an oblique rotation, we obtain the loadings that they printed (congruence \V{h3.cong.printed.reas}). On ranks, the factors for comprehension and language modelling remain similar (\V{h3.cong.rank.comp} and \V{h3.cong.rank.lang}), but the reasoning factor does not (\V{h3.cong.rank.reas}). The two mathematical tasks leave it (Table~\ref{tab:helm}). GSM8K loads on it at \V{h3.gsm8k.rep.reas} on the reported scale and at \V{h3.gsm8k.rank.reas} on ranks, where it follows comprehension. MATH and MMLU move in the same way. Even the number of factors changes, since the plan's rule keeps \V{rule.helm.rep.pa.w} in the reported scores and \V{rule.helm.rank.pa.w} on ranks (Appendix~\ref{app:replication}). No model or pair of models is responsible, since this congruence is at most \V{h3.l2.cong.max} when any two models are left out.
+
+\begin{table}[t]
+\caption{\textbf{On ranks, mathematical tasks leave the reasoning factor of \citet{burnell2023} and join comprehension.} Loadings in a model with three factors for the \V{rep.helm.n} models and \V{rep.helm.p} tasks that the authors analysed. The table lists the tasks with a loading of at least 0.6 on the reasoning factor, and Table~\ref{tab:helmfull} lists all tasks. The last column gives the share of models in the lowest quarter of the observed range.}
+\label{tab:helm}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\fit{tables/helm}
+\end{table}
+
+Again, the change follows the difficulty of the tasks. On seven of the eight tasks in Table~\ref{tab:helm}, more than half of the models score in the lowest quarter of the observed range, and this happens on none of the other nineteen tasks. This suggests that the factor rests on how far the better models lie ahead where most models score low, because ranks ignore this distance. We do not conclude that difficulty alone creates the factor. When we simulate tables that keep the observed scores and contain no reasoning factor, at most \V{h3.sim.two.s85}\% of them yield a factor with a congruence of at least 0.85. Our conclusion is narrower, namely that the separation of reasoning from comprehension in these models rests on the scale of the scores.
+
+\subsection{Economic benchmarks show no dimension of their own}
+\label{sec:econ}
+\label{sec:block}
+\label{sec:h4}
+
+For economic benchmarks, the plan's test finds no factor of their own (H3) on any scale, but it would also miss one that exists. After date adjustment, parallel analysis keeps one factor on each scale. In simulated tables in which the economic four share a factor that carries a fifth of their common variance, it keeps a second factor in none of \V{sim.r.light} cases, a known weakness beside a strong general factor \citep{green2015type}. The block statistic is more sensitive, and it finds a small overlap. The residual correlation among the economic four ranks \V{sc.g96.rep.raw.rank.ord} among the \V{blocks.four} blocks of four benchmarks on the reported scale and \V{sc.g96.rank.raw.rank.ord} on ranks.
+
+However, this overlap is small and depends on the analysis. On ranks, the economic four are just inside the top 5\% of blocks. They are outside it on every scale after date adjustment, which the plan prescribed for H3 (\V{sc.g96.rank.adj.rank.ord} on ranks), and also on ranks with one row per model (\V{pu.rank.rank.raw}th). The plan's group of five, which includes Terminal-Bench Hard, is inside the top 5\% on ranks with and without date adjustment and outside it on the other scales. Simulations also limit the size of the overlap. If a factor of their own carried 15\% of the common variance of the four, at most \V{bound15.max}\% of the simulated tables would show as little overlap as the data. The limit rises to about \V{dl.max.dev}\% if we resample whole developers (Appendix~\ref{app:block}). Economic benchmarks may still measure something of their own, but these scores do not establish it.
+
+Finally, whether factor scores predict economic benchmarks better than an average does (H4) depends on the scale. On the reported scale, H4 is supported with linear methods. The one-factor score lowers the held-out squared error by \V{pu.h4.ridge.rep.raw.econ5.abs} ($\V{pu.h4.ridge.rep.raw.econ5.ci.base}$ over models), and \V{pu.rule.ridge.rep.raw.base.members} of the five benchmarks gain individually. On ranks, the gain is \V{pu.h4.ridge.rank.raw.econ5.abs} ($\V{pu.h4.ridge.rank.raw.econ5.ci.base}$) and only one benchmark gains, so the rule fails. Both verdicts are the same in \V{h4s.n} random divisions into folds. On logits the rule fails as well, and on normal scores it is met in \V{h4s.nrm.met} of the \V{h4s.n}. After date adjustment, it is also met on ranks. Even on the reported scale, the gain says little about economic work as such. It vanishes without the predictors that resemble the targets, and two tree-based methods do not meet the rule (Appendix~\ref{app:prediction}). By contrast, a regression on all eleven scores predicts better than the average on every scale, by \V{pu.all.min.abs} to \V{pu.all.max.abs}. Averaging thus loses information.

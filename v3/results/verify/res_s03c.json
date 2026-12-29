@@ -1,0 +1,41 @@
+{
+ "G96": {
+  "hits": [
+   {
+    "target": "critpt",
+    "fold": 0,
+    "max_gap_common_part": 0.00026749451199450935,
+    "max_gap_pattern_loadings": 0.0001607226856845112,
+    "F_scores_input": 0.6566942798425206,
+    "F_corr_input": 0.6566942798555289,
+    "max_abs_input_gap": 8.881784197001252e-16
+   }
+  ],
+  "worst_common_part_gap": 0.00026749451199450935,
+  "worst_pattern_gap": 0.0001607226856845112
+ },
+ "G89": {
+  "hits": [
+   {
+    "target": "gpqa",
+    "fold": 4,
+    "max_gap_common_part": 0.22516222649354967,
+    "max_gap_pattern_loadings": 0.8959357347079657,
+    "F_scores_input": 0.8769348757816058,
+    "F_corr_input": 0.8983450109856896,
+    "max_abs_input_gap": 5.551115123125783e-16
+   },
+   {
+    "target": "tauBanking",
+    "fold": 3,
+    "max_gap_common_part": 0.0004387793414691865,
+    "max_gap_pattern_loadings": 0.0002653077423657446,
+    "F_scores_input": 0.7657147952689662,
+    "F_corr_input": 0.7657147926877705,
+    "max_abs_input_gap": 4.440892098500626e-16
+   }
+  ],
+  "worst_common_part_gap": 0.22516222649354967,
+  "worst_pattern_gap": 0.8959357347079657
+ }
+}

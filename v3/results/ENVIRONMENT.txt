@@ -1,0 +1,9 @@
+Environment of the post hoc round (version 3)
+python 3.13.18
+numpy 2.4.6
+pandas 3.0.3
+scipy 1.18.0
+sklearn 1.9.0
+factoranalyzer 0.5.1
+platform Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+threads 1 (OMP_NUM_THREADS, OPENBLAS_NUM_THREADS, MKL_NUM_THREADS)

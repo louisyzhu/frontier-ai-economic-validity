@@ -1,0 +1,8 @@
+# Environment of version 3 (Python 3.13)
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.18.0
+scikit-learn==1.9.0
+factor_analyzer==0.5.1
+matplotlib==3.11.0
+joblib

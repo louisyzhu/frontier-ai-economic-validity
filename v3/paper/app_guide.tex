@@ -1,0 +1,41 @@
+\section{Guide to the appendix, and terms}
+\label{app:abbrev}
+
+The appendix gives the evidence behind the main text and records how the study was done. Appendices~\ref{app:primer} and~\ref{app:priorstudies} give background. The first explains the factor model through an example, and the second describes how earlier studies treated difficulty. Appendices~\ref{app:deviations} to~\ref{app:derivations} cover the plan, the data and the estimators. Appendices~\ref{app:factorcount} to~\ref{app:replication} report the results in detail, namely the number of factors, the curve, the simulations with one and two abilities, the economic benchmarks, prediction, and the further score tables with the reasoning factor. The remaining appendices report the planned checks, the provenance of the data and the second implementation\ifanon.\else, and list the changes from version 2.\fi{} Table~\ref{tab:abbrev} explains the terms and symbols that recur.
+
+\begin{table}[!htb]
+\caption{\textbf{Terms, abbreviations and symbols.}}
+\label{tab:abbrev}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}p{0.72\textwidth}@{}}
+\toprule
+Term & Meaning in this paper \\
+\midrule
+Configuration & One model with one setting for reasoning or effort, which is one row of the leaderboard \\
+Economic four & GDPval, Terminal-Bench v2.1, \tauthree{} and \tautwo{} \\
+Dimension & A direction along which the models differ in a table of scores, computed as a principal component of the standardised scores \\
+Factor & The term of a factor model that describes such a direction \\
+Capability & Something that models can do, which a dimension or a factor does not establish by itself \\
+Ability & In simulated tables, the quantity that decides how well a model scores \\
+Weight & How strongly the score on a benchmark moves a model along a dimension \\
+Curve share & The part of the variance of the second dimension that a parabola in the first explains \\
+Congruence & Tucker's coefficient for the similarity of two sets of weights or loadings, one if they are proportional \\
+Misfit & The mean absolute residual correlation after one factor is removed \\
+Limit & The 95th percentile of a statistic over the one-ability simulations, which keep the observed scores \\
+Established & A second dimension that has a congruence of at least 0.85 with ranks and exceeds its limit on the reported scale and on ranks \\
+Unadjusted, date-adjusted & Before and after the removal of a linear trend in release date \\
+$\lambda$, $\Lambda$; $\psi$, $\Psi$ & Loadings of one and of several factors; uniquenesses, which are the variance that a benchmark shares with no other \\
+$R$, $\Phi$ & Correlation matrix of the scores; correlations among the factors \\
+$\Phi^{-1}$ & Quantile function of the normal distribution, used for normal scores \\
+$T$ & Block statistic, the mean residual correlation within a block of benchmarks \\
+$\dmse$ & Held-out squared error with one form of the predictors minus the error with another, as a share of the variance of the target \\
+$r$, $\rho$ & Correlation between two simulated abilities; part of the common variance of the economic four that a factor of their own carries in simulated tables \\
+$B$ & Number of bootstrap draws \\
+PA, MAP, BIC, AIC & Parallel analysis; minimum average partial; Bayesian and Akaike information criteria \\
+H1 to H4, R1 to R6 & Hypotheses and robustness checks that the plan named \\
+HLE, GPQA, AA-LCR & Humanity's Last Exam; Graduate-Level Google-Proof Q\&A; the operator's benchmark of long-context reasoning \\
+\bottomrule
+\end{tabular}
+\end{table}

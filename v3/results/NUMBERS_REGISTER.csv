@@ -1,0 +1,375 @@
+id,quantity,value,ci_lo,ci_hi,unit,grid,script,output_file,row_key,tier,text,used_in
+plan.hash.a,,b6e747de586c7da382550c4a10113b03,,,,,make_numbers.py,PLAN_v3_round1.md,sha256[:32],recomputed,b6e747de586c7da382550c4a10113b03,app_plan.tex
+plan.hash.b,,cf09802cea4002caeac4f948616bcb6d,,,,,make_numbers.py,PLAN_v3_round1.md,sha256[32:],recomputed,cf09802cea4002caeac4f948616bcb6d,app_plan.tex
+blocks.four,,495,,,,,make_numbers.py,(arithmetic),"C(12,4)",recomputed,495,app_curve.tex; app_data.tex; app_estimators.tex; sec_methods.tex; sec_results.tex
+blocks.five,,792,,,,,make_numbers.py,(arithmetic),"C(12,5)",recomputed,792,app_estimators.tex
+n.parsed,configurations parsed,548,,,,,make_numbers.py,data/raw/aa_models_raw_parsed.csv (archived),rows,recomputed,548,app_data.tex; sec_data.tex
+n.retained,,421,,,,,v3core.py,aa_analysis_models.csv,rows,recomputed,421,app_changes.tex; app_data.tex; sec_data.tex
+n.sparse3,,103,,,,,v3_v4.py,aa_analysis_models.csv,rows complete on three sparse economic benchmarks,recomputed,103,app_data.tex
+n.g96,,96,,,,,archived_checks.py,archived_checks.csv,n_rows|G96,recomputed,96,app_block.tex; app_changes.tex; app_checks.tex; app_curve.tex; app_data.tex; app_factors.tex; app_onedim.tex; app_plan.tex; app_prediction.tex; app_tables.tex; main.tex; sec_data.tex; sec_discussion.tex; sec_intro.tex; sec_results.tex; tab_status.tex
+n.g96.dev,,21,,,,,archived_checks.py,archived_checks.csv,n_developers|G96,recomputed,21,app_estimators.tex; sec_data.tex
+g96.top3.rows,,44,,,,,archived_checks.py,archived_checks.csv,rows_top3_developers|G96,recomputed,44,sec_data.tex; sec_discussion.tex
+kmo.g96,,0.9326361171001872,,,,,archived_checks.py,archived_checks.csv,kmo|G96,recomputed,0.933,app_data.tex
+spearman.mean.g96,,0.8188309661552094,,,,,archived_checks.py,archived_checks.csv,mean_offdiag_spearman|G96,recomputed,0.82,app_changes.tex; app_data.tex
+n.outside,,325,,,,,v3_v4.py,v4_sample.csv,n|outside_325,recomputed,325,app_data.tex; sec_data.tex
+v4.smd.min,,0.53,,,,,v3_v4.py,v4_sample.csv,min SMD over nine dense benchmarks,recomputed,0.53,app_data.tex
+v4.smd.max,,0.807,,,,,v3_v4.py,v4_sample.csv,max SMD over nine dense benchmarks,recomputed,0.81,app_data.tex
+v4.in103not96,,7,,,,,v3_v4.py,v4_in103_not96.csv,rows,recomputed,7,app_data.tex
+pearson.raw.min.g96,,0.441946883899509,,,,,make_numbers.py,aa_analysis_models.csv,"min off-diagonal Pearson, raw, G96",recomputed,0.44,app_data.tex
+pearson.raw.max.g96,,0.9458548812793743,,,,,make_numbers.py,aa_analysis_models.csv,"max off-diagonal Pearson, raw, G96",recomputed,0.95,app_data.tex
+pearson.raw.mean.g96,,0.771348849627033,,,,,make_numbers.py,aa_analysis_models.csv,"mean off-diagonal Pearson, raw, G96",recomputed,0.77,app_data.tex
+pearson.adj.min.g96,,0.24623092022552806,,,,,make_numbers.py,aa_analysis_models.csv,"min off-diagonal Pearson, adj, G96",recomputed,0.25,app_data.tex
+pearson.adj.max.g96,,0.9013359586664174,,,,,make_numbers.py,aa_analysis_models.csv,"max off-diagonal Pearson, adj, G96",recomputed,0.90,app_data.tex
+pearson.adj.mean.g96,,0.6666114332716299,,,,,make_numbers.py,aa_analysis_models.csv,"mean off-diagonal Pearson, adj, G96",recomputed,0.67,app_data.tex
+bartlett.chi2.g96,,1748.1496004927326,,,,,make_numbers.py,aa_analysis_models.csv,"Bartlett statistic, G96",recomputed,"1{,}748",app_data.tex
+bartlett.df,,66,,,,,make_numbers.py,(arithmetic),p(p-1)/2,recomputed,66,app_data.tex
+n.g96.mmmu,,59,,,,,make_numbers.py,aa_analysis_models.csv,rows of G96 that also carry MMMU-Pro,recomputed,59,app_data.tex
+n.dense,,409,,,,,make_numbers.py,aa_analysis_models.csv,rows complete on the nine dense benchmarks,recomputed,409,app_checks.tex; app_curve.tex
+carried.sub.n,,58,,,,,archived,data/processed/subsample_date_compute.csv (archived),n,carried_over,58,app_checks.tex; app_plan.tex
+carried.sub.drop.date,,16.48,,,,,archived,data/processed/subsample_date_compute.csv (archived),date_only|drop_vs_raw_pp,carried_over,16.5,app_checks.tex
+carried.sub.drop.both,,9.27,,,,,archived,data/processed/subsample_date_compute.csv (archived),date_plus_compute|drop_vs_raw_pp,carried_over,9.3,app_checks.tex
+carried.logistic.r2,,0.505,,,,,archived,data/processed/hypothesis_adjudication.csv (archived),H2(i)|logistic-R2,carried_over,0.505,app_checks.tex
+carried.sil.gmm.k2,,0.467,,,,,archived,data/processed/cluster_validation.csv (archived),k=2|gmm_silhouette,carried_over,0.467,app_checks.tex
+carried.sil.agg.k2,,0.499,,,,,archived,data/processed/cluster_validation.csv (archived),k=2|agglomerative_silhouette,carried_over,0.499,app_checks.tex
+share.g96.raw.k3,,0.7454401049836786,,,,,v2_multistart.py,v2_k_models_multistart.csv,G96_raw|k=3|package fit,recomputed,74.5,sec_results.tex; tab_status.tex
+multistart.starts,,102,,,,,v2_multistart.py,v2_k_models_multistart.csv,starts per cell,recomputed,102,app_estimators.tex; app_factors.tex
+bound.g96.adj.min,,0.4856837523039391,,,,,v2_multistart.py,v2_bound_sensitivity.csv,G96_dateadj|min share over bounds,recomputed,49,app_factors.tex
+bound.g96.adj.max,,0.7878149932569585,,,,,v2_multistart.py,v2_bound_sensitivity.csv,G96_dateadj|max share over bounds,recomputed,79,app_factors.tex
+bound.g96.raw.min,,0.5760036407727434,,,,,v2_multistart.py,v2_bound_sensitivity.csv,G96_raw|min share over bounds,recomputed,58,app_factors.tex
+bound.g96.raw.max,,0.8809328272936057,,,,,v2_multistart.py,v2_bound_sensitivity.csv,G96_raw|max share over bounds,recomputed,88,app_factors.tex
+bounddrop.g96.min,,9.031988846880424,,,,,v2_multistart.py,v2_bound_drop.csv,G96|min drop over bounds,recomputed,9.0,app_factors.tex
+bounddrop.g96.max,,14.908887903073396,,,,,v2_multistart.py,v2_bound_drop.csv,G96|max drop over bounds,recomputed,14.9,app_factors.tex
+drop.g89.best,,18.639778383919968,,,,,v2_multistart.py,v2_k_models_multistart.csv,"G89|raw minus date-adjusted share at the lowest discrepancy, k=3",recomputed,18.6,app_changes.tex
+eig.g96.raw.1,,9.525393366219332,,,,,v2_factor_count.py,v2_eigen_pa.csv,G96_raw|1,recomputed,9.53,app_factors.tex
+pathr.g96.raw.1,,1.7915213579310754,,,,,v2_factor_count.py,v2_eigen_pa.csv,G96_raw|1,recomputed,1.79,app_factors.tex
+eig.g96.raw.2,,0.9120441628750312,,,,,v2_factor_count.py,v2_eigen_pa.csv,G96_raw|2,recomputed,0.91,app_factors.tex
+pathr.g96.raw.2,,1.5684251662887263,,,,,v2_factor_count.py,v2_eigen_pa.csv,G96_raw|2,recomputed,1.57,app_factors.tex
+eig.g96.raw.3,,0.4216118000879514,,,,,v2_factor_count.py,v2_eigen_pa.csv,G96_raw|3,recomputed,0.42,app_factors.tex
+pathr.g96.raw.3,,1.4106445258337954,,,,,v2_factor_count.py,v2_eigen_pa.csv,G96_raw|3,recomputed,1.41,app_factors.tex
+eig.g96.adj.2,,1.3107501614890835,,,,,v2_factor_count.py,v2_eigen_pa.csv,G96_dateadj|2,recomputed,1.31,app_factors.tex
+drop.g96,,14.908886975259172,,,percentage points,,v3_v4.py,v3_h2_drop.csv,G96|point,recomputed,14.9,sec_results.tex; tab_status.tex
+d.g96.ridge.mean-f1.econ,dMSE,0.0243261286029958,,,standardised MSE,G96,v1_contrasts.py,v1_contrasts_linear.csv,g96.ridge|mean->f1|economic4|pooled,recomputed,+0.024,app_checks.tex
+d.g96.ridge.mean-k3.econ,dMSE,0.0373416284296347,,,standardised MSE,G96,v1_contrasts.py,v1_contrasts_linear.csv,g96.ridge|mean->k3|economic4|pooled,recomputed,+0.037,app_checks.tex
+d.g96.ridge.mean-f1.econ5,dMSE,0.0217239146110245,,,standardised MSE,G96,v6_v10.py,v10_taxonomy_swap.csv,g96.ridge|mean->f1|economic5|pooled,recomputed,+0.022,app_checks.tex
+d.g96.ridge.mean-k3.econ5,dMSE,0.0310526343059494,,,standardised MSE,G96,v6_v10.py,v10_taxonomy_swap.csv,g96.ridge|mean->k3|economic5|pooled,recomputed,+0.031,app_checks.tex
+bb.g96.ridge.mean-f1.econ.ci.cfg,,0.0243261286029958,0.01408540406642,0.0355140800538124,,,v1_bigB.py,v1_bigB_intervals.csv,G96|ridge|mean->f1|pooled_economic4|configuration,statistically_reproduced,"[+0.014, +0.036]",app_checks.tex
+bb.g96.ridge.mean-f1.econ5.ci.cfg,,0.0217239146110245,0.0126676186524151,0.0317322431340458,,,v1_bigB.py,v1_bigB_intervals.csv,G96|ridge|mean->f1|pooled_economic5|configuration,statistically_reproduced,"[+0.013, +0.032]",app_checks.tex
+bb.g96.ridge.mean-k3.econ.ci.cfg,,0.0373416284296347,0.016815972673438,0.0566293381612395,,,v1_bigB.py,v1_bigB_intervals.csv,G96|ridge|mean->k3|pooled_economic4|configuration,statistically_reproduced,"[+0.017, +0.057]",app_changes.tex; app_checks.tex
+bb.g96.ridge.mean-k3.econ5.ci.cfg,,0.0310526343059494,0.0135090903371157,0.0477230690117412,,,v1_bigB.py,v1_bigB_intervals.csv,G96|ridge|mean->k3|pooled_economic5|configuration,statistically_reproduced,"[+0.014, +0.048]",app_checks.tex
+bbadj.g96.ridge.mean-k3.econ,,0.0330559599850305,,,,,v1_bigB.py,v9_bigB_intervals_dateadj.csv,G96|dateadj|ridge|mean->k3|pooled_economic4,recomputed,+0.033,app_changes.tex
+bbadj.g96.ridge.mean-k3.econ.ci.cfg,,0.0330559599850305,0.0144748191336601,0.051105624069163,,,v1_bigB.py,v9_bigB_intervals_dateadj.csv,G96|dateadj|ridge|mean->k3|pooled_economic4|configuration,statistically_reproduced,"[+0.014, +0.051]",app_changes.tex
+r2.g96.ridge.f1.econ,,0.7949129204528463,,,,,v1_contrasts.py,v1_metrics.csv,G96|ridge|f1|mean test_r2|econ,recomputed,0.795,app_changes.tex
+r2.g96.ridge.mean.econ,,0.7709539347948614,,,,,v1_contrasts.py,v1_metrics.csv,G96|ridge|mean|mean test_r2|econ,recomputed,0.771,app_changes.tex
+grid.cells,,240,,,,,job_v9_grid.py,v9_spec_grid.csv,"pooled economic cells, without the f1 rows, which repeat kpa",recomputed,240,app_prediction.tex
+gs.nonecon7.kpa.n,,20,,,,,job_v9_grid.py,v9_spec_grid.csv,nonecon7|kpa|pooled economic,recomputed,20,app_prediction.tex
+eff.cos,,0.9346306107376268,,,,,v7_v11.py,v11_effort_shift.csv,cosine_mean_shift_with_loadings|value,recomputed,0.935,app_checks.tex
+eff.cos.ci.base,,0.9346306107376268,0.9148037040432632,0.9464735057917584,,,v7_v11.py,v11_effort_shift.csv,cosine_mean_shift_with_loadings|base_model,statistically_reproduced,"[0.915, 0.946]",app_checks.tex
+eff.pairs,,77.0,,,,,v7_v11.py,v11_effort_summary.csv,n_pairs,recomputed,77,app_checks.tex
+eff.devs,,17.0,,,,,v7_v11.py,v11_effort_summary.csv,n_developers,recomputed,17,app_checks.tex
+eff.sparse.pairs.min,,6,,,,,v7_v11.py,v11_sparse.csv,min n_pairs,recomputed,6,app_checks.tex
+eff.sparse.pairs.max,,8,,,,,v7_v11.py,v11_sparse.csv,max n_pairs,recomputed,8,app_checks.tex
+u2.g96.raw.econ.min,,0.7392925494036175,,,,,unplanned_followups.py,u2_r2_by_target.csv,G96|raw|min R2|econ,recomputed,0.74,app_prediction.tex
+u2.g96.raw.econ.max,,0.8971080907645764,,,,,unplanned_followups.py,u2_r2_by_target.csv,G96|raw|max R2|econ,recomputed,0.90,app_prediction.tex
+u2.g96.raw.econ.unmin,,0.10289190923542357,,,,,unplanned_followups.py,u2_r2_by_target.csv,G96|raw|min unpredicted share|econ,recomputed,10,app_prediction.tex
+u2.g96.raw.econ.unmax,,0.26070745059638245,,,,,unplanned_followups.py,u2_r2_by_target.csv,G96|raw|max unpredicted share|econ,recomputed,26,app_prediction.tex
+u3.noise.g96,,0.0004665266729094,,,,,archived_checks.py,u3_gdpval_noise.csv,G96|noise_share (per cent),recomputed,0.05,app_plan.tex
+hey.g96.eleven.raw.random.k3,,0.5333333333333333,,,,,heywood_audit.py,heywood_audit.csv,G96|eleven|raw|random|k=3,recomputed,53,app_prediction.tex
+sim.raw.m0.d7,"rate over 1000 replicates, Monte Carlo SE 0.013",0.8,,,,,job_v8_sim.py,v8_sim_rates.csv,0|d7,statistically_reproduced,80,app_changes.tex; app_factors.tex
+sim.adj.m0.d7,"rate over 1000 replicates, Monte Carlo SE 0.016",0.525,,,,,job_v8_sim.py,v8_sim_rates.csv,7|d7,statistically_reproduced,52,app_changes.tex; app_factors.tex
+sim.r.light,,1000,,,,,job_v8_sim.py,v8_sim_replicates.csv.gz,replicates per condition,recomputed,"1{,}000",app_block.tex; sec_results.tex
+sim.r.heavy,,300,,,,,job_v8_sim.py,v8_sim_replicates.csv.gz,replicates with the predictive test per condition,recomputed,300,app_prediction.tex
+drop.p15.min.pct,,0.341,,,,,v3_v4.py,v3_h2_drop.csv,"min over grids and units, per cent",statistically_reproduced,34,app_factors.tex
+drop.p15.max.pct,,0.4125,,,,,v3_v4.py,v3_h2_drop.csv,"max over grids and units, per cent",statistically_reproduced,41,app_factors.tex
+cocl.core.min,,0.9975,,,,,v7_v11.py,v7_coclustering.csv,"min co-clustering share among GDPval, Terminal-Bench v2.1, Terminal-Bench Hard and AA-Omniscience",statistically_reproduced,99.7,app_block.tex
+check.ridge.closedform,,4.107825191113079e-15,,,,,machinery_checks.py,machinery_checks.csv,max_abs_difference_in_predictions (rounded up),recomputed,$5 \times 10^{-15}$,app_plan.tex
+check.ml.agree,,4.001156696631369e-06,,,,,machinery_checks.py,machinery_checks.csv,max_abs_difference_in_discrepancy_all (rounded up),recomputed,$5 \times 10^{-6}$,app_plan.tex
+v2.date,,2026-09-25,,,,,none,arXiv:2608.29420v2 (printed text),arXiv listing,quoted_from_version_2,25 September 2026,app_changes.tex
+v2.boot.ci,,0.037,,,,,none,arXiv:2608.29420v2 (printed text),Section 5.4 and Table 1,quoted_from_version_2,"[+0.019, +0.055]",app_changes.tex
+v2.rung3.r2,,0.11,,,,,none,arXiv:2608.29420v2 (printed text),"Table 1, rung (iii)",quoted_from_version_2,0.110,app_changes.tex
+v2.spearman,,0.79,,,,,none,arXiv:2608.29420v2 (printed text),Section 3,quoted_from_version_2,0.79,app_changes.tex
+v2.drop.g89,,24.1,,,,,none,arXiv:2608.29420v2 (printed text),Section 5.2,quoted_from_version_2,24.1,app_changes.tex
+clus.B,,2000,,,,,v7_v11.py,v7_cluster_shares.csv,B,recomputed,"2{,}000",app_block.tex
+eff.along.mean.pct,,0.5595140042844927,,,,,v7_v11.py,v11_effort_summary.csv,"share_along_mean, per cent",recomputed,56,app_checks.tex
+verify.n,,146,,,,,verify_compare.py,verify_compare.csv,quantities compared,recomputed,146,app_repro.tex
+verify.n.count,,22,,,,,verify_compare.py,verify_compare.csv,counts compared,recomputed,22,app_repro.tex
+verify.small.maxdiff,,4.001423102195645e-06,,,,,verify_compare.py,verify_compare.csv,"largest absolute difference, point values of magnitude at most 2 (rounded up)",recomputed,$5 \times 10^{-6}$,app_repro.tex
+verify.big.maxrel,,3.605756334398174e-06,,,,,verify_compare.py,verify_compare.csv,"largest relative difference, values above 2 (rounded up)",recomputed,$4 \times 10^{-6}$,app_repro.tex
+verify.limit.maxdiff,,3.169530112014096e-07,,,,,verify_compare.py,verify_compare.csv,"largest absolute difference among bootstrap limits at B = 2,000 (rounded up)",recomputed,$4 \times 10^{-7}$,app_repro.tex
+verify.localfolds.g96,,4,,,,,verify/s03_sensitivity.py,verify/res_s03.json,G96|target-folds where the package's three-factor fit is not at the lowest discrepancy,recomputed,4,app_prediction.tex
+verify.best.g96.f1-k3.econ,,0.013381791349504929,,,,,verify/s03_sensitivity.py,verify/res_s03.json,G96|best|f1->k3|econ4,recomputed,+0.013,app_prediction.tex
+verify.targetfolds,,60,,,,,make_numbers.py,(arithmetic),12 targets x 5 folds,recomputed,60,app_prediction.tex
+sc.g96.rep.raw.rank.ord,,180,,,,G96,u5_block_scale.py,u5_block.csv,G96|identity|raw|rank_m4,recomputed,180th,sec_results.tex
+sc.g96.rank.raw.rank.ord,,22,,,,G96,u5_block_scale.py,u5_block.csv,G96|rank|raw|rank_m4,recomputed,22nd,app_data.tex; sec_results.tex
+sc.g96.rank.adj.rank.ord,,35,,,,G96,u5_block_scale.py,u5_block.csv,G96|rank|dateadj|rank_m4,recomputed,35th,sec_results.tex
+axis.g96.rep.raw,"absolute correlation, second eigenvector against skewness",0.8870892134067476,,,,G96,u5_shape.py,u5_shape.csv,G96|identity|raw|axis_skew,recomputed,0.89,sec_results.tex
+wt.g96.rep.raw.agentic.pct,,0.5645263267769353,,,,G96,u5_shape.py,u5_shape.csv,G96|identity|raw|onefactor_weight_tbhard_tbv21_gdpval,recomputed,56,app_curve.tex
+axis.g96.rank.raw,"absolute correlation, second eigenvector against skewness",0.278362533333883,,,,G96,u5_shape.py,u5_shape.csv,G96|rank|raw|axis_skew,recomputed,0.28,sec_results.tex
+wt.g96.rank.raw.agentic.pct,,0.3706376007953507,,,,G96,u5_shape.py,u5_shape.csv,G96|rank|raw|onefactor_weight_tbhard_tbv21_gdpval,recomputed,37,app_curve.tex
+calobs.rep.r050.rate,,0.171,,,,,u6b_block_observed_marginals.py,u6b_block_summary.csv,observed marginals|reported|0.05|rate_share_le_005,statistically_reproduced,17.1,app_block.tex
+calobs.nrm.r050.rate,,0.7915,,,,,u6b_block_observed_marginals.py,u6b_block_summary.csv,observed marginals|normal|0.05|rate_share_le_005,statistically_reproduced,79.1,app_block.tex
+u7.r000.c2.mean,,0.0052594830159719,,,,,u7_marginal_sim.py,u7_summary.csv,0.0|dmse_mean_to_f1_mean,statistically_reproduced,+0.005,app_prediction.tex
+rep.aa409.n,,409,,,,,u8_replication.py,u8_replication.csv,AA-409|n_models,recomputed,409,app_tables.tex
+rep.aa409.a,,0.9426127011248387,,,,,u8_replication.py,u8_replication.csv,AA-409|a_reported,recomputed,0.94,app_tables.tex
+rep.oll2.n,,4522,,,,,u8_replication.py,u8_replication.csv,Open LLM Leaderboard v2|n_models,recomputed,"4{,}522",app_tables.tex; sec_results.tex
+rep.desaiall.p,,41,,,,,u8_replication.py,u8_replication.csv,"Desai et al., all columns|n_benchmarks",recomputed,41,app_tables.tex
+rep.desaicap.p,,16,,,,,u8_replication.py,u8_replication.csv,"Desai et al., capability tests|n_benchmarks",recomputed,16,app_tables.tex; sec_results.tex
+rep.epoch.n,,50,,,,,u8_replication.py,u8_replication.csv,Epoch benchmark table|n_models,recomputed,50,app_tables.tex
+rep.helm.n,,29,,,,,u8_replication.py,u8_replication.csv,"HELM (Burnell et al.), complete tasks|n_models",recomputed,29,app_tables.tex; sec_results.tex
+rep.helm.p,,27,,,,,u8_replication.py,u8_replication.csv,"HELM (Burnell et al.), complete tasks|n_benchmarks",recomputed,27,app_tables.tex; sec_results.tex
+rep.helm.a,,0.9206908564257064,,,,,u8_replication.py,u8_replication.csv,"HELM (Burnell et al.), complete tasks|a_reported",recomputed,0.92,app_tables.tex
+rep.hash.a,,0,,,,,make_numbers.py,PLAN_replication.md,sha256[:32],recomputed,efce3d9ac68c7bb927510783c0aa12a9,app_tables.tex
+rep.hash.b,,0,,,,,make_numbers.py,PLAN_replication.md,sha256[32:],recomputed,eb93bec538c3f2c3ae103bcc20894e41,app_tables.tex
+cor.gpqa-critpt.pearson,,0.5537493648452375,,,,,u7_normal_reference.py,u7_pairs.csv,gpqa|critpt|pearson,recomputed,0.55,app_curve.tex; sec_intro.tex
+cor.gpqa-critpt.spearman,,0.8968849514794301,,,,,u7_normal_reference.py,u7_pairs.csv,gpqa|critpt|spearman,recomputed,0.90,app_curve.tex; sec_intro.tex
+bent.aa409.rep.gain,,0.1028927506292691,,,,,u9_bent_replication.py,u9_bent_replication.csv,AA-409|reported|gain,recomputed,+0.10,app_tables.tex
+bent.aa409.nrm.gain,,0.0149312517983819,,,,,u9_bent_replication.py,u9_bent_replication.csv,AA-409|normal|gain,recomputed,+0.01,app_tables.tex
+bent.oll2.rep.gain,,0.035886018163068,,,,,u9_bent_replication.py,u9_bent_replication.csv,Open LLM Leaderboard v2|reported|gain,recomputed,+0.04,app_tables.tex
+bent.oll2.nrm.gain,,0.0170219022903604,,,,,u9_bent_replication.py,u9_bent_replication.csv,Open LLM Leaderboard v2|normal|gain,recomputed,+0.02,app_tables.tex
+bent.desaiall.rep.gain,,-0.0145258429411094,,,,,u9_bent_replication.py,u9_bent_replication.csv,"Desai et al., all columns|reported|gain",recomputed,-0.01,app_tables.tex
+bent.desaicap.rep.gain,,-0.0014000979294899,,,,,u9_bent_replication.py,u9_bent_replication.csv,"Desai et al., capability tests|reported|gain",recomputed,-0.00,app_tables.tex
+bent.epoch.rep.gain,,0.0583910066267634,,,,,u9_bent_replication.py,u9_bent_replication.csv,Epoch benchmark table|reported|gain,recomputed,+0.06,app_tables.tex
+bent.helm.rep.gain,,0.0982197437147447,,,,,u9_bent_replication.py,u9_bent_replication.csv,"HELM (Burnell et al.), complete tasks|reported|gain",recomputed,+0.10,app_tables.tex
+bent1.rep.critpt.line,,0.5382222623318822,,,,,u9_bent_index.py,u9_metrics.csv,G96|raw|critpt|r2_line,recomputed,0.54,app_curve.tex
+bent1.rep.critpt.bent,,0.9011174377861564,,,,,u9_bent_index.py,u9_metrics.csv,G96|raw|critpt|r2_bent,recomputed,0.90,app_curve.tex
+lev.gpqa.median.pct,,0.7873737373737375,,,,,u5_date.py,u5_levels.csv,gpqa|median,recomputed,79,sec_intro.tex
+lev.critpt.median.pct,,0.0028571428571428,,,,,u5_date.py,u5_levels.csv,critpt|median,recomputed,0.3,sec_intro.tex
+lev.critpt.zeros,,38,,,,,u5_date.py,u5_levels.csv,critpt|zeros,recomputed,38,app_curve.tex; sec_results.tex
+scdate.min,,0.403797079785869,,,,,u5_date.py,u5_date.csv,G96|min r2_date_one_factor over scales,recomputed,0.40,tab_status.tex
+scdate.max,,0.4515741228234403,,,,,u5_date.py,u5_date.csv,G96|max over scales,recomputed,0.45,tab_status.tex
+scshare3.min,,0.773879636636215,,,,,u5_transforms.py,u5_transforms_rules.csv,min share_k3_best over transformed scales,recomputed,77,tab_status.tex
+scshare3.max,,0.9534199654053336,,,,,u5_transforms.py,u5_transforms_rules.csv,max share_k3_best over transformed scales,recomputed,95,tab_status.tex
+sc.eig.raw.min,,0.7882720232115933,,,,,u5_transforms.py,u5_transforms_rules.csv,"G96|min eig1_share over scales, raw",recomputed,79,sec_results.tex
+sc.eig.raw.max,,0.8366101484717888,,,,,u5_transforms.py,u5_transforms_rules.csv,"G96|max eig1_share over scales, raw",recomputed,84,sec_results.tex
+compat.nrm.lo.pct,,0.025,,,,,u6b_block_observed_marginals.py,u6b_block_summary.csv,normal|smallest rho with both tail shares at least 0.05,statistically_reproduced,2.5,app_block.tex
+compat.nrm.hi.pct,,0.1,,,,,u6b_block_observed_marginals.py,u6b_block_summary.csv,normal|largest rho with both tail shares at least 0.05,statistically_reproduced,10,app_block.tex
+compat.rep.hi.pct,,0.075,,,,,u6b_block_observed_marginals.py,u6b_block_summary.csv,reported|largest rho with both tail shares at least 0.05,statistically_reproduced,7.5,app_block.tex
+scdrop.other.min,,3.617003510778438,,,,,u5_transforms.py,u5_transforms_rules.csv,"min drop over grids and the three transformed scales, points",recomputed,3.6,tab_status.tex
+scdrop.other.max,,17.115749237164447,,,,,u5_transforms.py,u5_transforms_rules.csv,"max drop over grids and the three transformed scales, points",recomputed,17.1,tab_status.tex
+par.g96.rep.raw,"share of second-axis variance on a parabola in the first axis, per cent",0.7402236535733855,,,,G96,u12_parabola_scales.py,u12_parabola_scales.csv,G96|reported|raw|r2,recomputed,74,sec_intro.tex; sec_results.tex
+par.g96.rep.adj,"share of second-axis variance on a parabola in the first axis, per cent",0.2782444036611967,,,,G96,u12_parabola_scales.py,u12_parabola_scales.csv,G96|reported|dateadj|r2,recomputed,28,sec_results.tex
+par.g96.logit.raw,"share of second-axis variance on a parabola in the first axis, per cent",0.3936042370889955,,,,G96,u12_parabola_scales.py,u12_parabola_scales.csv,G96|logit|raw|r2,recomputed,39,app_curve.tex; sec_results.tex
+par.g96.rank.raw,"share of second-axis variance on a parabola in the first axis, per cent",0.0770434892281112,,,,G96,u12_parabola_scales.py,u12_parabola_scales.csv,G96|rank|raw|r2,recomputed,8,app_curve.tex; sec_intro.tex; sec_results.tex
+par.g96.nrm.raw,"share of second-axis variance on a parabola in the first axis, per cent",0.1328082231373919,,,,G96,u12_parabola_scales.py,u12_parabola_scales.csv,G96|normal|raw|r2,recomputed,13,sec_results.tex
+par.d409.logit.raw,"share of second-axis variance on a parabola in the first axis, per cent",0.7841900163912776,,,,D409,u12_parabola_scales.py,u12_parabola_scales.csv,D409|logit|raw|r2,recomputed,78,app_curve.tex
+par.g96.rep.raw.ci.cfg,"bootstrap interval, B = 10,000, per cent",0.7402236535733857,0.6087508902419269,0.8265854063751766,B=10000 draws of rows,G96,u12_parabola_scales.py,u12_parabola_bootstrap.csv,G96|reported|share|configuration,statistically_reproduced,"[61, 83]",sec_results.tex
+par.g96.logit.raw.ci.cfg,"bootstrap interval, B = 10,000, per cent",0.3936042370889973,0.0053823468412714,0.7183944239909473,B=10000 draws of rows,G96,u12_parabola_scales.py,u12_parabola_bootstrap.csv,G96|logit|share|configuration,statistically_reproduced,"[1, 72]",sec_results.tex
+par.g96.rank.raw.dif.ci.cfg,"bootstrap interval, B = 10,000, per cent",-0.6631801643452745,-0.7970499330421967,-0.5194906972260432,B=10000 draws of rows,G96,u12_parabola_scales.py,u12_parabola_bootstrap.csv,G96|rank|difference|configuration,statistically_reproduced,"[-80, -52]",sec_results.tex
+cal.latent,correlation of the simulated dimension with release date,0.6401034417316974,,,,,u13_calendar_reference.py,u13_calendar_reference.csv,latent_with_date,recomputed,0.64,app_onedim.tex
+cal.rep.adj.eig2,value in the data,1.3107501614890835,,,,,u13_calendar_reference.py,u13_calendar_reference.csv,reported|dateadj|eig2|observed,recomputed,1.31,app_onedim.tex
+cal.rep.adj.eig2.ref,median and central 90% of one dimension with the observed release dates,0.9252176410499786,0.8098132375546496,1.0629322311238134,,,u13_calendar_reference.py,u13_calendar_reference.csv,"reported|dateadj|eig2|p50 [p05, p95]",statistically_reproduced,"0.93 [0.81, 1.06]",app_onedim.tex
+cal.rep.adj.axisskew,value in the data,0.8614016096187741,,,,,u13_calendar_reference.py,u13_calendar_reference.csv,reported|dateadj|axis_skew|observed,recomputed,0.86,app_onedim.tex
+cal.rep.adj.axisskew.ref,median and central 90% of one dimension with the observed release dates,0.9130613318167732,0.565631853438688,0.9706150226438868,,,u13_calendar_reference.py,u13_calendar_reference.csv,"reported|dateadj|axis_skew|p50 [p05, p95]",statistically_reproduced,"0.91 [0.57, 0.97]",app_onedim.tex
+cal.rep.adj.parabola,value in the data,0.2782444036611967,,,,,u13_calendar_reference.py,u13_calendar_reference.csv,reported|dateadj|parabola|observed,recomputed,28,app_curve.tex
+cal.rep.adj.parabola.p50,median of one dimension with the observed release dates,0.1633141167124669,,,,,u13_calendar_reference.py,u13_calendar_reference.csv,reported|dateadj|parabola|p50,statistically_reproduced,16,app_curve.tex
+cal.rep.adj.parabolaunadj,value in the data,0.6964259323757942,,,,,u13_calendar_reference.py,u13_calendar_reference.csv,reported|dateadj|parabola_unadj|observed,recomputed,70,app_curve.tex
+cal.rep.adj.parabolaunadj.p50,median of one dimension with the observed release dates,0.5322449536787475,,,,,u13_calendar_reference.py,u13_calendar_reference.csv,reported|dateadj|parabola_unadj|p50,statistically_reproduced,53,app_curve.tex
+skewlogit.critpt,"skewness of the logit scores, 96 configurations",0.8982602707265165,,,,,u12_parabola_scales.py,u12_benchmarks.csv,critpt|skew_logit,recomputed,$+$0.9,app_curve.tex
+skewlogit.scicode,"skewness of the logit scores, 96 configurations",-2.120134974370372,,,,,u12_parabola_scales.py,u12_benchmarks.csv,scicode|skew_logit,recomputed,$-$2.1,app_curve.tex
+axis.mean.r,absolute correlation of mean score and second-axis coefficient over the ten benchmarks scored as fractions,0.9171291694473147,,,,,u12_parabola_scales.py,u12_benchmarks.csv,"corr(mean, second_axis) over the ten fractions, absolute",recomputed,0.92,app_curve.tex
+par.quartic.rep,"share of the second axis on a polynomial of degree four, per cent",0.7874566136000634,,,,,u12_parabola_scales.py,u12_parabola_scales.csv,G96|reported|raw|r2_quartic,recomputed,79,app_curve.tex
+par.quartic.nrm,"share of the second axis on a polynomial of degree four, per cent",0.2260509980127888,,,,,u12_parabola_scales.py,u12_parabola_scales.csv,G96|normal|raw|r2_quartic,recomputed,23,app_curve.tex
+loo.ifbench.rep.par,,0.8468156986325193,,,,,u14_battery_and_rules.py,u14_battery.csv,G96|ifbench|reported|parabola|observed,recomputed,85,app_curve.tex
+loo.ifbench.rank.par,,0.0150235081821799,,,,,u14_battery_and_rules.py,u14_battery.csv,G96|ifbench|rank|parabola|observed,recomputed,2,app_curve.tex
+loo.critpt.rep.par,,0.4775963038505786,,,,,u14_battery_and_rules.py,u14_battery.csv,G96|critpt|reported|parabola|observed,recomputed,48,app_curve.tex; sec_results.tex
+loo.other.min,,0.6799179118009815,,,,,u14_battery_and_rules.py,u14_battery.csv,G96|reported|parabola|min over the ten single benchmarks other than CritPt and IFBench,recomputed,68,app_curve.tex
+loo.other.max,,0.7585048261352679,,,,,u14_battery_and_rules.py,u14_battery.csv,"same, max",recomputed,76,app_curve.tex
+logit.ties.added,,11,,,,,numbers_checks.py,aa_analysis_models.csv,critpt below 0.005 minus critpt equal to 0,recomputed,11,app_curve.tex
+skewnrm.critpt,,0.6010880134285282,,,,,numbers_checks.py,aa_analysis_models.csv,skewness of the normal scores of CritPt,recomputed,$+$0.60,app_curve.tex
+skewnrm.other.max,,0.03750249043275591,,,,,numbers_checks.py,aa_analysis_models.csv,largest absolute skewness of the normal scores of the other eleven,recomputed,0.04,app_curve.tex
+sc.g96.chi2k1.min,,180.73588010961004,,,,,u5_transforms.py,u5_transforms_rules.csv,G96|chi2_k1|min over scales and dates,recomputed,181,app_factors.tex
+check.canon.rf.dec,,0.0163112598402401,,,,,v1_merge_trees.py,v1_canonical_check.csv,rf|max deviation of test MSE from the archived table,statistically_reproduced,0.016,app_repro.tex
+dater2.k3.third,R2 of each of three factor scores on release date,0.1833,,,,,archived_checks.py,archived_checks.csv,date_r2_ols_dominant_factor_k3_oblimin|G96|note,recomputed,0.18,app_factors.tex
+dater2.k3.second,R2 of each of three factor scores on release date,0.3614,,,,,archived_checks.py,archived_checks.csv,date_r2_ols_dominant_factor_k3_oblimin|G96|note,recomputed,0.36,app_factors.tex
+dater2.k3.first,R2 of each of three factor scores on release date,0.4767,,,,,archived_checks.py,archived_checks.csv,date_r2_ols_dominant_factor_k3_oblimin|G96|note,recomputed,0.48,app_factors.tex
+bound20.max,"simulated tables with a T as low as the observed one, per cent",0.006,,,,,u6_block_sim.py,u6_block_summary.csv; u6b_block_summary.csv; u28_block_ranks.csv,"p_T_le_observed at rho 0.2|max over the reported scale, ranks and normal scores, unadjusted and date-adjusted",statistically_reproduced,0.6,app_block.tex
+bound15.max,"simulated tables with a T as low as the observed one, per cent",0.0455,,,,,u6_block_sim.py,u6_block_summary.csv; u6b_block_summary.csv; u28_block_ranks.csv,"p_T_le_observed at rho 0.15|max over the reported scale, ranks and normal scores, unadjusted and date-adjusted",statistically_reproduced,4.5,app_block.tex; sec_results.tex
+rule.helm.rep.pa.w,,2,,,,,u14_battery_and_rules.py,u14_rules.csv,"HELM (Burnell et al.), complete tasks|reported|k_pa, in words",recomputed,two,sec_results.tex
+rule.helm.rank.pa.w,,1,,,,,u14_battery_and_rules.py,u14_rules.csv,"HELM (Burnell et al.), complete tasks|rank|k_pa, in words",recomputed,one,sec_results.tex
+rule.helm.rep.pa.two,"resamples of models in which parallel analysis keeps two or more factors, per cent",0.988,,,,,u14_battery_and_rules.py,u14_rules_bootstrap.csv,"HELM (Burnell et al.), complete tasks|reported|share_two_or_more",statistically_reproduced,99,app_tables.tex
+rule.helm.nrm.pa.two,"resamples of models in which parallel analysis keeps two or more factors, per cent",0.485,,,,,u14_battery_and_rules.py,u14_rules_bootstrap.csv,"HELM (Burnell et al.), complete tasks|normal|share_two_or_more",statistically_reproduced,48,app_tables.tex
+bt.k3-bent.non,,0.0380742214275898,,,,,u14_battery_and_rules.py,u14_bent_targets.csv,k3->bent|other eight,recomputed,+0.038,app_curve.tex
+bt.k3-bent.non.ci.cfg,"interval, B = 200,000",0.0380742214275898,0.0109977437881752,0.0671708645299077,B=200000,,u14_battery_and_rules.py,u14_bent_targets.csv,k3->bent|other eight|configuration,statistically_reproduced,"[+0.011, +0.067]",app_curve.tex
+bt.k3-bent.seven,,0.0089212930241775,,,,,u14_battery_and_rules.py,u14_bent_targets.csv,k3->bent|other eight without CritPt,recomputed,+0.009,app_curve.tex
+bt.k3-bent.seven.ci.cfg,"interval, B = 200,000",0.0089212930241775,-0.0176182980183511,0.0366536728106439,B=200000,,u14_battery_and_rules.py,u14_bent_targets.csv,k3->bent|other eight without CritPt|configuration,statistically_reproduced,"[-0.018, +0.037]",app_curve.tex
+bt.bent-k3.econ,,0.0403580071008973,,,,,u14_battery_and_rules.py,u14_bent_targets.csv,"k3->bent|economic four, sign turned",recomputed,+0.040,app_curve.tex
+bt.bent-k3.econ.ci.cfg,"interval, B = 200,000",0.0403580071008973,0.0171521058771759,0.0638543805107474,B=200000,,u14_battery_and_rules.py,u14_bent_targets.csv,"k3->bent|economic four|configuration, sign turned",statistically_reproduced,"[+0.017, +0.064]",app_curve.tex
+bt.critpt.share,"share of the gain that CritPt supplies, per cent",0.79497594163544,,,,,u14_battery_and_rules.py,u14_bent_targets.csv,k3->bent|CritPt over the sum of the eight,recomputed,79,app_curve.tex
+rem.both.chi2,,131.96810900139585,,,,,u14_battery_and_rules.py,u14_remainder.csv,ifbench+tau2|chi2,recomputed,132,app_onedim.tex
+rem.both.df,,35,,,,,u14_battery_and_rules.py,u14_remainder.csv,ifbench+tau2|df,recomputed,35,app_onedim.tex
+rem.both.max,,80.11132171828079,,,,,u14_battery_and_rules.py,u14_remainder.csv,ifbench+tau2|ref_chi2_max,statistically_reproduced,80,app_onedim.tex
+rem.n,,1000,,,,,u14_battery_and_rules.py,u14_remainder.csv,n_samples,recomputed,"1{,}000",app_onedim.tex
+one.rep.eig1.obs,,0.7937827805182772,,,,,u15_reference_variants.py,u15_reference.csv,reported|eig1_share|observed,recomputed,79,sec_intro.tex
+one.rep.eig2.obs,,0.9120441628750316,,,,,u15_reference_variants.py,u15_reference.csv,reported|eig2|observed,recomputed,0.91,sec_results.tex
+one.rep.eig2.p95,,0.8220745126848469,,,,,u15_reference_variants.py,u15_reference.csv,reported|eig2|ref_p95,statistically_reproduced,0.82,sec_results.tex
+one.rep.par.p50,,0.5928286826504336,,,,,u15_reference_variants.py,u15_reference.csv,reported|parabola|ref_p50,statistically_reproduced,59,sec_results.tex
+one.rep.par.p95,,0.7380635160083286,,,,,u15_reference_variants.py,u15_reference.csv,reported|parabola|ref_p95,statistically_reproduced,74,sec_results.tex
+one.n,,10000,,,,,u15_reference_variants.py,u15_reference.csv,n_samples,recomputed,"10{,}000",app_onedim.tex; sec_results.tex
+one.rep.bic.two,,0.75,,,,,u15_reference_variants.py,u15_bic.csv,reported|share_two_or_more,statistically_reproduced,75,sec_results.tex
+one.rank.bic.two,,0.0005,,,,,u15_reference_variants.py,u15_bic.csv,rank|share_two_or_more,statistically_reproduced,0.1,sec_results.tex
+one.nbic,,2000,,,,,u15_reference_variants.py,u15_bic.csv,n_samples,recomputed,"2{,}000",app_onedim.tex
+var.cal.par.p50,,0.765788080031667,,,,,u15_reference_variants.py,u15_variants.csv,calibrated|parabola|ref_p50,statistically_reproduced,77,app_onedim.tex
+var.t3.eig2.pge,,0.101,,,,,u15_reference_variants.py,u15_variants.csv,t3|eig2|share_of_samples_at_least,statistically_reproduced,10,app_onedim.tex
+var.n,,5000,,,,,u15_reference_variants.py,u15_variants.csv,n_samples,recomputed,"5{,}000",app_onedim.tex
+pu.base96,,88,,,,,u16_base_models.py,u16_rows.csv,G96|base_models_corrected_key,recomputed,88,sec_data.tex
+pu.n,,85,,,,,u16_base_models.py,u16_rows.csv,Gc|n,recomputed,85,app_changes.tex; app_curve.tex; app_data.tex; app_factors.tex; app_plan.tex; app_prediction.tex; sec_data.tex; tab_status.tex
+pu.n89,,89,,,,,u16_base_models.py,u16_rows.csv,G89|n,recomputed,89,app_changes.tex; app_data.tex; app_prediction.tex
+pu.drop,,18.55914254534818,,,,,u16_base_models.py,u16_plan.csv,"Gc|H2(ii) drop, lowest discrepancy",recomputed,18.6,app_changes.tex; sec_results.tex; tab_status.tex
+pu.par.logit,,59.99162334356412,,,,,u16_base_models.py,u16_plan.csv,"Gc|parabola share, logit",recomputed,60,app_curve.tex
+pu.rank.rank.raw,,55.0,,,,,u16_base_models.py,u16_plan.csv,"Gc|rank of the economic four, rank, raw",recomputed,55,app_block.tex; app_data.tex; sec_results.tex
+pu.h4.ridge.rep.raw.econ5,,0.0242937598962832,,,,,u17_plan_unit_scales.py,u17_plan_unit.csv,Gc|ridge|raw|reported|mean->f1|economic5,recomputed,+0.024,tab_status.tex
+pu.h4.ridge.rep.raw.econ5.abs,,0.0242937598962832,,,,,u17_plan_unit_scales.py,u17_plan_unit.csv,"Gc|ridge|raw|reported|mean->f1|economic5, without its sign",recomputed,0.024,sec_results.tex
+pu.h4.ridge.rep.raw.econ5.ci.base,"interval, B = 200,000",0.0242937598962832,0.0131015132879838,0.0369707886129617,B=200000,,u17_plan_unit_scales.py,u17_plan_unit.csv,Gc|ridge|raw|reported|mean->f1|economic5|base_model,statistically_reproduced,"[+0.013, +0.037]",sec_results.tex
+pu.h4.ridge.rank.raw.econ5.abs,,0.0070191122444871,,,,,u17_plan_unit_scales.py,u17_plan_unit.csv,"Gc|ridge|raw|rank|mean->f1|economic5, without its sign",recomputed,0.007,sec_results.tex
+pu.h4.ridge.rank.raw.econ5.ci.base,"interval, B = 200,000",0.0070191122444871,0.0018769692367641,0.012900667078793,B=200000,,u17_plan_unit_scales.py,u17_plan_unit.csv,Gc|ridge|raw|rank|mean->f1|economic5|base_model,statistically_reproduced,"[+0.002, +0.013]",sec_results.tex
+pu.rule.ridge.rep.raw.base.members,,3,,,,,u17_plan_unit_scales.py,u17_plan_unit_rule.csv,Gc|ridge|raw|reported|base_model|members_above_zero,statistically_reproduced,three,sec_results.tex; tab_status.tex
+pu.all.min.abs,,0.0270714313025938,,,,,u17_plan_unit_scales.py,u17_plan_unit.csv,"same, min, without its sign",recomputed,0.027,sec_results.tex
+pu.all.max.abs,,0.0433676775698947,,,,,u17_plan_unit_scales.py,u17_plan_unit.csv,"same, max, without its sign",recomputed,0.043,sec_results.tex
+rr.aa409.rep.skew.p05,,0.963107218597658,,,,,u18_replication_reference.py,u18_reference.csv,AA-409|reported|axis_skew|ref_p05,statistically_reproduced,0.96,app_tables.tex
+rr.aa409.rep.skew.p95,,0.992610074940925,,,,,u18_replication_reference.py,u18_reference.csv,AA-409|reported|axis_skew|ref_p95,statistically_reproduced,0.99,app_tables.tex
+rr.helm.rep.skew.p05,,0.0386293301227446,,,,,u18_replication_reference.py,u18_reference.csv,"HELM (Burnell et al.), complete tasks|reported|axis_skew|ref_p05",statistically_reproduced,0.04,app_tables.tex
+rr.helm.rep.skew.p95,,0.766972851475455,,,,,u18_replication_reference.py,u18_reference.csv,"HELM (Burnell et al.), complete tasks|reported|axis_skew|ref_p95",statistically_reproduced,0.77,app_tables.tex
+two.r090.rule,"tables, per cent",0.971,,,,,u19_two_abilities.py,u19_two_abilities.csv,0.9|rule_in_full|rate,statistically_reproduced,97,app_onedim.tex
+two.r090.own.adv,,0.231065579080089,,,,,u19_two_abilities.py,u19_own_variance.csv,0.9|own_variance_advanced,statistically_reproduced,23,app_onedim.tex
+att.max,highest ordinary correlation that the two columns of scores allow,0.5780837961102838,,,,,u21_rotation_and_bounds.py,u21_attainable.csv,highest_attainable,recomputed,0.58,app_curve.tex; sec_intro.tex
+att.share,,0.9579050106078324,,,,,u21_rotation_and_bounds.py,u21_attainable.csv,share_of_attainable,recomputed,96,app_curve.tex
+spl.10,,0.2972805109693989,,,,,u21_rotation_and_bounds.py,u21_specific_loadings.csv,"0.1|lowest_loading, highest_loading",recomputed,0.24 to 0.30,app_block.tex
+spl.20,,0.4204181304421275,,,,,u21_rotation_and_bounds.py,u21_specific_loadings.csv,"0.2|lowest_loading, highest_loading",recomputed,0.34 to 0.42,app_block.tex
+fit.rms.min,,0.0315316123858613,,,,,u23/run_fits.py,u23_fitted_abilities.csv,rms_residual|min over r,recomputed,0.032,app_onedim.tex
+fit.rms.max,,0.0344674393191207,,,,,u23/run_fits.py,u23_fitted_abilities.csv,rms_residual|max over r,recomputed,0.034,app_onedim.tex
+ac.eight.min,,0.7172851038965278,,,,,u40_academic_predictors.py,u40_academic_predictors.csv,nonecon8|min r2,recomputed,0.72,app_prediction.tex
+ac.eight.max,,0.8809324856232879,,,,,u40_academic_predictors.py,u40_academic_predictors.csv,nonecon8|max r2,recomputed,0.88,app_prediction.tex
+ac.seven.min,,0.6338891279443126,,,,,u40_academic_predictors.py,u40_academic_predictors.csv,nonecon7|min r2,recomputed,0.63,app_prediction.tex
+ac.seven.max,,0.7977378470317367,,,,,u40_academic_predictors.py,u40_academic_predictors.csv,nonecon7|max r2,recomputed,0.80,app_prediction.tex
+tb.aa96.rep.eig2.pge,,0.0025,,,,,u25_rule_statistics.py,u25_main_table.csv,AA-96 (main grid)|reported|eig2|share_of_samples_at_least,statistically_reproduced,0.2,app_onedim.tex
+tb.aa96.rep.eig2.pct,"second dimension, share of the total variance, per cent",0.076003680239586,,,,,u25_rule_statistics.py,u25_main_table.csv,AA-96 (main grid)|reported|eig2|observed over the number of benchmarks,recomputed,7.6,sec_intro.tex; sec_results.tex
+tb.aa96.logit.eig2,,0.5934321636846664,,,,,u25_rule_statistics.py,u25_main_table.csv,AA-96 (main grid)|logit|eig2|observed,recomputed,0.59,app_tables.tex
+tb.aa96.logit.eig2.p95,,0.7480631591033267,,,,,u25_rule_statistics.py,u25_main_table.csv,AA-96 (main grid)|logit|eig2|ref_p95,statistically_reproduced,0.75,app_tables.tex
+tb.aa96.logit.cong,,0.9056740360626984,,,,,u25_rule_statistics.py,u25_main_table.csv,AA-96 (main grid)|logit|same_weights|observed,recomputed,0.91,app_tables.tex
+tb.aa96.rank.eig2.p95,,0.6995067501774154,,,,,u25_rule_statistics.py,u25_main_table.csv,AA-96 (main grid)|rank|eig2|ref_p95,statistically_reproduced,0.70,app_onedim.tex
+tb.aa96.rank.eig2.pct,"second dimension, share of the total variance, per cent",0.04584322597865174,,,,,u25_rule_statistics.py,u25_main_table.csv,AA-96 (main grid)|rank|eig2|observed over the number of benchmarks,recomputed,4.6,sec_intro.tex; sec_results.tex
+tb.aa96.rank.mis.pge,,0.0015,,,,,u25_rule_statistics.py,u25_main_table.csv,AA-96 (main grid)|rank|misfit|share_of_samples_at_least,statistically_reproduced,0.1,app_onedim.tex
+tb.aa96.rank.cong,,0.6496698462321556,,,,,u25_rule_statistics.py,u25_main_table.csv,AA-96 (main grid)|rank|same_weights|observed,recomputed,0.65,sec_results.tex
+tb.oll2.rep.par,,0.0132899616713662,,,,,u25_rule_statistics.py,u25_statistics.csv,Open LLM Leaderboard v2|reported|curve|observed,recomputed,1,sec_results.tex
+tb.desaiall.rep.par,,0.1316763542380582,,,,,u25_rule_statistics.py,u25_statistics.csv,"Desai et al., all columns|reported|curve|observed",recomputed,13,sec_results.tex
+tb.epoch.rep.eig2.pge,,0.0767,,,,,u25_rule_statistics.py,u25_statistics.csv,Epoch benchmark table|reported|eig2|share_of_samples_at_least,statistically_reproduced,7.7,app_tables.tex
+tb.epoch.rep.par,,0.6747675490638826,,,,,u25_rule_statistics.py,u25_statistics.csv,Epoch benchmark table|reported|curve|observed,recomputed,67,sec_results.tex
+tb.epoch.rank.eig2.pge,,0.0844,,,,,u25_rule_statistics.py,u25_statistics.csv,Epoch benchmark table|rank|eig2|share_of_samples_at_least,statistically_reproduced,8.4,app_tables.tex
+tb.helm.rep.par,,0.8806069683679857,,,,,u25_rule_statistics.py,u25_statistics.csv,"HELM (Burnell et al.), complete tasks|reported|curve|observed",recomputed,88,sec_results.tex
+tb.helm.rank.cong,,0.6789749425480193,,,,,u25_rule_statistics.py,u25_statistics.csv,"HELM (Burnell et al.), complete tasks|rank|same_weights|observed",recomputed,0.68,sec_results.tex
+tb.helm.rank.cong.ci,"interval, B = 2,000 draws of models",0.6789749425480193,0.0752638556655451,0.9237119153145495,B=2000 draws of models,,u25_rule_statistics.py,u25_same_dimension.csv,"HELM (Burnell et al.), complete tasks|rank|same_weights|interval",statistically_reproduced,"[0.08, 0.92]",sec_results.tex
+sub.fail.min,,0.6603556786231772,,,,,u30_second_and_third_dimension.py,u30_second_and_third.csv,"rank|projection_second_and_third, min over the tables that fail the first check",recomputed,0.66,app_tables.tex
+sub.fail.max,,0.8195167528436673,,,,,u30_second_and_third_dimension.py,u30_second_and_third.csv,"rank|projection_second_and_third, max over the tables that fail the first check",recomputed,0.82,app_tables.tex
+sub.pass.min,,0.9732255904241616,,,,,u30_second_and_third_dimension.py,u30_second_and_third.csv,"rank|projection_second_and_third, min over the tables that pass the first check",recomputed,0.97,app_tables.tex
+fa.min,,0.0021,,,,,u31_false_alarms_and_pairs.py,u31_false_alarms.csv,"limits of the analysis|both, min over seven analyses",statistically_reproduced,0.2,app_tables.tex
+fa.max,,0.0406,,,,,u31_false_alarms_and_pairs.py,u31_false_alarms.csv,"limits of the analysis|both, max over seven analyses",statistically_reproduced,4.1,app_tables.tex; sec_results.tex
+h3.l2.n,,406,,,,,u31_false_alarms_and_pairs.py,u31_leave_two_out.csv,pairs of models,recomputed,406,app_tables.tex
+h3.l2.cong.max,,0.7633431627870239,,,,,u31_false_alarms_and_pairs.py,u31_leave_two_out.csv,"congruence_reasoning, max over pairs",recomputed,0.76,app_tables.tex; sec_results.tex
+h3.l2.top.cong,,0.360752571902677,,,,,u31_false_alarms_and_pairs.py,u31_leave_two_out.csv,without InstructGPT-text-davinci-002 and InstructGPT-text-davinci-003|congruence_reasoning,recomputed,0.36,app_tables.tex
+h3.l2.top.gsm8k.rep,,0.8532998602406934,,,,,u31_false_alarms_and_pairs.py,u31_leave_two_out.csv,without InstructGPT-text-davinci-002 and InstructGPT-text-davinci-003|gsm8k_reported,recomputed,0.85,app_tables.tex
+h3.l2.top.gsm8k.rank,,0.0330746981880167,,,,,u31_false_alarms_and_pairs.py,u31_leave_two_out.csv,without InstructGPT-text-davinci-002 and InstructGPT-text-davinci-003|gsm8k_rank,recomputed,0.03,app_tables.tex
+rp.obs.res,,0.1093763799912635,,,,,u32_related_pairs.py,u32_related_pairs.csv,setting obs|residual_rank_p50,statistically_reproduced,0.11,app_onedim.tex
+rp.obs.both,"tables, per cent",0.016,,,,,u32_related_pairs.py,u32_related_pairs.csv,setting obs|both,statistically_reproduced,1.6,app_onedim.tex
+rp.r30.res,,0.2988545243689319,,,,,u32_related_pairs.py,u32_related_pairs.csv,setting r30|residual_rank_p50,statistically_reproduced,0.30,app_onedim.tex
+rp.r30.both,"tables, per cent",0.534,,,,,u32_related_pairs.py,u32_related_pairs.csv,setting r30|both,statistically_reproduced,53,app_onedim.tex
+rp.max.both,"tables, per cent",0.853,,,,,u32_related_pairs.py,u32_related_pairs.csv,setting max|both,statistically_reproduced,85,app_onedim.tex
+ct.r.rep,,0.588519415658667,,,,,u33_open_llm_leaderboard.py,u33_chat_template.csv,all|reported|r_position_with_template,recomputed,0.59,app_tables.tex
+ct.with.rep.eig2,,0.613192773139225,,,,,u33_open_llm_leaderboard.py,u33_chat_template.csv,with template|reported|eig2,recomputed,0.61,app_tables.tex
+ct.with.rep.lim,,0.581170092953413,,,,,u33_open_llm_leaderboard.py,u33_chat_template.csv,with template|reported|limit,statistically_reproduced,0.58,app_tables.tex
+ct.without.rep.eig2,,0.4978996327427524,,,,,u33_open_llm_leaderboard.py,u33_chat_template.csv,without template|reported|eig2,recomputed,0.50,app_tables.tex
+ct.without.rep.lim,,0.5551742877656617,,,,,u33_open_llm_leaderboard.py,u33_chat_template.csv,without template|reported|limit,statistically_reproduced,0.56,app_tables.tex
+ct.r.rank,,0.5772079903957107,,,,,u33_open_llm_leaderboard.py,u33_chat_template.csv,all|rank|r_position_with_template,recomputed,0.58,app_tables.tex
+ct.with.n,,2381,,,,,u33_open_llm_leaderboard.py,u33_chat_template.csv,with template|n_models,recomputed,"2{,}381",app_tables.tex
+ct.without.n,,2141,,,,,u33_open_llm_leaderboard.py,u33_chat_template.csv,without template|n_models,recomputed,"2{,}141",app_tables.tex
+nm.n50.both,"random draws that pass, per cent",0.055,,,,,u33_open_llm_leaderboard.py,u33_number_of_models.csv,50 models|both,statistically_reproduced,5.5,app_tables.tex
+nm.n96.both,"random draws that pass, per cent",0.235,,,,,u33_open_llm_leaderboard.py,u33_number_of_models.csv,96 models|both,statistically_reproduced,24,app_tables.tex; sec_results.tex
+nm.n200.both,"random draws that pass, per cent",0.665,,,,,u33_open_llm_leaderboard.py,u33_number_of_models.csv,200 models|both,statistically_reproduced,66,app_tables.tex
+nm.n400.both,"random draws that pass, per cent",0.955,,,,,u33_open_llm_leaderboard.py,u33_number_of_models.csv,400 models|both,statistically_reproduced,96,app_tables.tex
+nm.n1000.both,"random draws that pass, per cent",1.0,,,,,u33_open_llm_leaderboard.py,u33_number_of_models.csv,1000 models|both,statistically_reproduced,100,app_tables.tex
+h4s.n,,20,,,,,u34_h4_seeds.py,u34_h4_seeds.csv,divisions into folds,recomputed,20,app_prediction.tex; sec_results.tex
+h4s.nrm.met,,11,,,,,u34_h4_seeds.py,u34_h4_seeds.csv,"normal|divisions in which the rule is met, models resampled",statistically_reproduced,11,app_prediction.tex; sec_results.tex
+sm.one.bic.max,,0.005,,,,,u35_sources_of_misfit.py,u35_sources_of_misfit.csv,"one ability|share_bic_two, max over two processes",statistically_reproduced,0.5,app_onedim.tex
+sm.two.bic.min,,0.906,,,,,u35_sources_of_misfit.py,u35_sources_of_misfit.csv,"two abilities|share_bic_two, min over four processes",statistically_reproduced,91,app_onedim.tex
+sm.pair1.bic,,0.003,,,,,u35_sources_of_misfit.py,u35_sources_of_misfit.csv,related pairs|1|share_bic_two,statistically_reproduced,0.3,app_onedim.tex
+sm.pair14.bic,,0.992,,,,,u35_sources_of_misfit.py,u35_sources_of_misfit.csv,related pairs|14|share_bic_two,statistically_reproduced,99,app_onedim.tex
+sm.pair14.mis,,0.159,,,,,u35_sources_of_misfit.py,u35_sources_of_misfit.csv,related pairs|14|share_misfit_as_large,statistically_reproduced,16,app_onedim.tex
+fo.n,,2000,,,,,u36_fit_of_one_factor.py,u36_fit_of_one_factor.csv,n_tables,recomputed,"2{,}000",app_onedim.tex
+fo.one.rep,,0.013,,,,,u36_fit_of_one_factor.py,u36_fit_of_one_factor.csv,one ability|reported|share_as_large,statistically_reproduced,1.3,app_onedim.tex
+fo.two.rank.max,,0.045,,,,,u36_fit_of_one_factor.py,u36_fit_of_one_factor.csv,"two abilities|rank|share_as_large, max over four processes",statistically_reproduced,4.5,app_onedim.tex
+rc.tot.same,,0.9978008187963856,,,,,u37_columns_that_repeat_others.py,u37_repeated_columns.csv,without the three totals|congruence_with_full,recomputed,1.00,app_tables.tex
+rc.noreftot.cong,,0.3994842886235831,,,,,u37_columns_that_repeat_others.py,u37_repeated_columns.csv,without the refusal columns and the totals|congruence,recomputed,0.40,app_tables.tex
+ev.fixed.r100.rank,"tables, per cent",0.05,,,,,u38_easier_versions.py,u38_easier_versions.csv,fixed|1.0|rank|share_above_limit,statistically_reproduced,5.0,app_onedim.tex
+ev.fixed.r095.rank,"tables, per cent",0.781,,,,,u38_easier_versions.py,u38_easier_versions.csv,fixed|0.95|rank|share_above_limit,statistically_reproduced,78,app_onedim.tex
+ev.fixed.r090.rank,"tables, per cent",0.995,,,,,u38_easier_versions.py,u38_easier_versions.csv,fixed|0.9|rank|share_above_limit,statistically_reproduced,99.5,app_onedim.tex; sec_discussion.tex
+lc.cfg.rep.raw,,90.01442890141338,,,,,u39_largest_common_variance.py,u39_largest_common_variance.csv,96 configurations|reported|3|share_unadjusted,recomputed,90.0,app_factors.tex
+lc.cfg.rep.adj,,84.86816997050231,,,,,u39_largest_common_variance.py,u39_largest_common_variance.csv,96 configurations|reported|3|share_adjusted,recomputed,84.9,app_factors.tex
+lc.cfg.rep.fall,,5.146258930911074,,,,,u39_largest_common_variance.py,u39_largest_common_variance.csv,96 configurations|reported|3|fall,recomputed,5.1,app_factors.tex
+lc.cfg.rep.fall.ci,,5.146258930911074,2.024394816190937,8.92092268673826,,,u39_largest_common_variance.py,u39_largest_common_variance.csv,"96 configurations|reported|3|fall_lo_row, fall_hi_row",statistically_reproduced,"[2.0, 8.9]",app_factors.tex
+lc.fall.min,,3.386477565659476,,,,,u39_largest_common_variance.py,u39_largest_common_variance.csv,"three factors|fall, min over scales and rows",recomputed,3.4,app_factors.tex
+lc.fall.max,,5.146258930911074,,,,,u39_largest_common_variance.py,u39_largest_common_variance.csv,"three factors|fall, max over scales and rows",recomputed,5.1,app_factors.tex
+lb.econ.min,,0.4945655887470347,,,,,v2_factor_count.py,v2_loadings.csv,G96_raw|k = 4 and G96_dateadj|k = 3|smallest loading of the economic four on their factor,recomputed,0.49,app_factors.tex
+lb.econ.max,,1.006303639444496,,,,,v2_factor_count.py,v2_loadings.csv,G96_raw|k = 4 and G96_dateadj|k = 3|largest loading of the economic four on their factor,recomputed,1.01,app_factors.tex
+wt2.critpt.rep,,0.5534608852848554,,,,,u25_rule_statistics.py,u25_weights.csv,"AA-96|rank|critpt|weight_reported, without its sign",recomputed,0.55,sec_results.tex
+wt2.critpt.rank,,0.0549568415020233,,,,,u25_rule_statistics.py,u25_weights.csv,"AA-96|rank|critpt|weight, without its sign",recomputed,0.05,sec_results.tex
+wtd.desai.ref.min,,0.217476196611974,,,,,u25_rule_statistics.py,u25_weights.csv,"Desai et al., all columns|reported|smallest absolute weight of 5 benchmarks",recomputed,0.22,app_tables.tex
+wtd.desai.ref.max,,0.4044097666900556,,,,,u25_rule_statistics.py,u25_weights.csv,"Desai et al., all columns|reported|largest absolute weight of 5 benchmarks",recomputed,0.40,app_tables.tex
+wtd.desai.ans.min,,0.2390414245430149,,,,,u25_rule_statistics.py,u25_weights.csv,"Desai et al., all columns|reported|smallest absolute weight of 2 benchmarks",recomputed,0.24,app_tables.tex
+wtd.desai.ans.max,,0.3671309929022129,,,,,u25_rule_statistics.py,u25_weights.csv,"Desai et al., all columns|reported|largest absolute weight of 2 benchmarks",recomputed,0.37,app_tables.tex
+wtd.desai.rest.max,,0.1844873392080149,,,,,u25_rule_statistics.py,u25_weights.csv,"Desai et al., all columns|reported|largest absolute weight of the other columns",recomputed,0.18,app_tables.tex
+wtd.oll2.ifeval.rep,,-0.7335379951964591,,,,,u25_rule_statistics.py,u25_weights.csv,Open LLM Leaderboard v2|IFEval Raw|weight_reported,recomputed,$-0.73$,app_tables.tex
+wtd.oll2.musr.rep,,0.5662031431616763,,,,,u25_rule_statistics.py,u25_weights.csv,Open LLM Leaderboard v2|MUSR Raw|weight_reported,recomputed,0.57,app_tables.tex
+pr.aa96.rank.n,,66,,,,,u26_residual_pairs.py,u26_limits.csv,AA-96 (main grid)|rank|n_pairs,recomputed,66,sec_results.tex
+pr.aa96.rank.own,,14,,,,,u26_residual_pairs.py,u26_limits.csv,AA-96 (main grid)|rank|n_above_own_limit,statistically_reproduced,14,sec_results.tex
+pr.aa96.rank.exp.w,,3.3000000000000003,,,,,u26_residual_pairs.py,u26_limits.csv,"AA-96 (main grid)|rank|expected_above_own_limit, rounded, in words",recomputed,three,sec_results.tex
+pr.aa96.rank.tauif,,0.1100478626938854,,,,,u26_residual_pairs.py,u26_pairs.csv,AA-96 (main grid)|rank|tau2|ifbench|residual,recomputed,0.11,sec_results.tex
+pr.epoch.rank.fm,,0.1130949105248122,,,,,u26_residual_pairs.py,u26_pairs.csv,Epoch benchmark table|rank|FrontierMath-Tier-4-v2-Private|FrontierMath-Tiers-1-3-v2-Private|residual,recomputed,0.11,sec_results.tex
+kp.simple.lim.min,,0.4131909292097351,,,,,u27_checks_known_processes.py,u27_checks.csv,"simple|rank|eig2|median_limit, min over r of at least 0.7",statistically_reproduced,0.41,app_onedim.tex
+kp.simple.lim.max,,0.5407323819594548,,,,,u27_checks_known_processes.py,u27_checks.csv,"simple|rank|eig2|median_limit, max over r of at least 0.7",statistically_reproduced,0.54,app_onedim.tex
+kp.fit.lim.min,,0.6667171259472489,,,,,u27_checks_known_processes.py,u27_checks.csv,"fitted|rank|eig2|median_limit, min over r of at least 0.7",statistically_reproduced,0.67,app_onedim.tex
+kp.fit.lim.max,,0.6954005533163492,,,,,u27_checks_known_processes.py,u27_checks.csv,"fitted|rank|eig2|median_limit, max over r of at least 0.7",statistically_reproduced,0.70,app_onedim.tex
+kp.n,,1000,,,,,u27_checks_known_processes.py,u27_checks.csv,n_tables,recomputed,"1{,}000",app_onedim.tex; sec_results.tex
+kp.nref,,200,,,,,u27_checks_known_processes.py,u27_checks.csv,one-dimension simulations per simulated table (NREF in the script),recomputed,200,app_onedim.tex
+kp.simple.r090.both,"tables, per cent",0.02,,,,,u27_checks_known_processes.py,u27_passes.csv,simple|0.9|checks_a_and_b_85,statistically_reproduced,2.0,sec_discussion.tex; sec_results.tex
+kp.simple.r080.both,"tables, per cent",0.598,,,,,u27_checks_known_processes.py,u27_passes.csv,simple|0.8|checks_a_and_b_85,statistically_reproduced,60,sec_results.tex
+kp.simple.r070.both,"tables, per cent",0.956,,,,,u27_checks_known_processes.py,u27_passes.csv,simple|0.7|checks_a_and_b_85,statistically_reproduced,96,sec_results.tex
+kp.one.both.max,"false alarms, per cent",0.001,,,,,u27_checks_known_processes.py,u27_passes.csv,r = 1|checks_a_and_b_85|max over the two processes,statistically_reproduced,0.1,sec_results.tex
+kp.fit2.both.max,,0.049,,,,,u27_checks_known_processes.py,u27_passes.csv,"fitted, r below 1|checks_a_and_b_85|max",statistically_reproduced,4.9,sec_results.tex
+kp.one.misfit.max,"false alarms, per cent",0.005,,,,,u27_checks_known_processes.py,u27_passes.csv,r = 1|misfit_both_rank|max over the two processes,statistically_reproduced,0.5,app_onedim.tex
+kp.fit2.misfit.max,,0.765,,,,,u27_checks_known_processes.py,u27_passes.csv,"fitted, r below 1|misfit_both_rank|max",statistically_reproduced,76,app_onedim.tex
+kp.fit2.misfit.min,,0.328,,,,,u27_checks_known_processes.py,u27_passes.csv,"fitted, r below 1|misfit_both_rank|min",statistically_reproduced,33,app_onedim.tex
+kp.fit2.misreach.min,,0.081,,,,,u27_checks_known_processes.py,u27_checks.csv,"fitted, r below 1|rank|misfit|share_at_least_observed, min",statistically_reproduced,8.1,app_onedim.tex
+kp.fit2.misreach.max,,0.393,,,,,u27_checks_known_processes.py,u27_checks.csv,"same, max",statistically_reproduced,39,app_onedim.tex
+calobs.rank.r050.rate,,0.76,,,,,u28_block_ranks.py,u28_block_ranks.csv,observed|raw|0.05|rate_share_le_005,statistically_reproduced,76,app_block.tex
+compat.rank.lo.pct,,0.025,,,,,u28_block_ranks.py,u28_block_ranks.csv,observed|smallest rho with both tail shares at least 0.05,statistically_reproduced,2.5,app_block.tex
+compat.rank.hi.pct,,0.075,,,,,u28_block_ranks.py,u28_block_ranks.csv,observed|largest rho with both tail shares at least 0.05,statistically_reproduced,7.5,app_block.tex
+dl.rank.raw.dev,,0.125857383089252,,,,,u28_block_ranks.py,u28_developer_limit.csv,rank|raw|developer|share_with_that_median,statistically_reproduced,13,app_block.tex
+dl.rank.adj.dev,,0.2019111603605258,,,,,u28_block_ranks.py,u28_developer_limit.csv,rank|dateadj|developer|share_with_that_median,statistically_reproduced,20,app_block.tex
+dl.max.dev,,0.2019111603605258,,,,,u28_block_ranks.py,u28_developer_limit.csv; u21_developer_limit.csv,"developer|max over the reported scale, ranks and normal scores, unadjusted and date-adjusted",statistically_reproduced,20,sec_results.tex
+date.f1.g96,,0.4515747078589099,,,,,archived_checks.py,archived_checks.csv,"date_r2_ols_one_factor_score|G96, two decimals",recomputed,0.45,sec_results.tex; tab_status.tex
+fall.rank.ci.cfg,"interval of the fall in points, B = 2,000",17.115746638767813,-3.6079204184878977,30.36673822914912,B=2000,,u24_small_additions.py,u24_share_fall.csv,rank|configuration,statistically_reproduced,"[-3.6, 30.4]",app_factors.tex
+h3.gsm8k.rep.reas,,0.9649615681343172,,,,,u29_helm_reasoning_factor.py,u29_loadings.csv,GSM8K_EM|identity_reasoning,recomputed,0.96,sec_results.tex
+h3.gsm8k.rank.reas,,0.0468409314975803,,,,,u29_helm_reasoning_factor.py,u29_loadings.csv,GSM8K_EM|rank_reasoning,recomputed,0.05,sec_results.tex
+h3.cong.printed.reas,,0.9999830334462048,,,,,u29_helm_reasoning_factor.py,u29_congruence.csv,"reported scale, our fit with the printed loadings|reasoning",recomputed,1.00,app_tables.tex; sec_results.tex
+h3.cong.rank.comp,,0.8905941982750645,,,,,u29_helm_reasoning_factor.py,u29_congruence.csv,rank with the reported scale|comprehension,recomputed,0.89,app_tables.tex; sec_results.tex
+h3.cong.rank.lang,,0.9007097219361481,,,,,u29_helm_reasoning_factor.py,u29_congruence.csv,rank with the reported scale|language,recomputed,0.90,app_tables.tex; sec_results.tex
+h3.cong.rank.reas,,0.5300677789396108,,,,,u29_helm_reasoning_factor.py,u29_congruence.csv,rank with the reported scale|reasoning,recomputed,0.53,app_tables.tex; sec_results.tex
+h3.cong.nrm.comp,,0.8758738662081972,,,,,u29_helm_reasoning_factor.py,u29_congruence.csv,normal with the reported scale|comprehension,recomputed,0.88,app_tables.tex
+h3.cong.nrm.lang,,0.9285709067982284,,,,,u29_helm_reasoning_factor.py,u29_congruence.csv,normal with the reported scale|language,recomputed,0.93,app_tables.tex
+h3.cong.nrm.reas,,0.502744327123912,,,,,u29_helm_reasoning_factor.py,u29_congruence.csv,normal with the reported scale|reasoning,recomputed,0.50,app_tables.tex
+h3.lowcorr,,0.8723392229998645,,,,,u29_helm_reasoning_factor.py,u29_loadings.csv,correlation of identity_reasoning with share_of_models_in_lowest_quarter over the 27 tasks,recomputed,0.87,app_tables.tex
+h3.lowcorr.rank,,0.37296774273440614,,,,,u29_helm_reasoning_factor.py,u29_loadings.csv,the same with rank_reasoning,recomputed,0.37,app_tables.tex
+h3.sim.one.s85,"simulated tables without a reasoning factor whose best-matching factor has at least this congruence, per cent",0.1075,,,,,u29_helm_reasoning_factor.py,u29_simulation.csv,1|share_85,statistically_reproduced,11,app_tables.tex
+h3.sim.one.p50,,0.7316447098567991,,,,,u29_helm_reasoning_factor.py,u29_simulation.csv,1|p50,statistically_reproduced,0.73,app_tables.tex
+h3.sim.two.s85,"simulated tables without a reasoning factor whose best-matching factor has at least this congruence, per cent",0.1625,,,,,u29_helm_reasoning_factor.py,u29_simulation.csv,2|share_85,statistically_reproduced,16,app_tables.tex; sec_results.tex
+h3.sim.two.s95,"simulated tables without a reasoning factor whose best-matching factor has at least this congruence, per cent",0.0025,,,,,u29_helm_reasoning_factor.py,u29_simulation.csv,2|share_95,statistically_reproduced,0.2,app_tables.tex
+h3.sim.two.p50,,0.7490157091054841,,,,,u29_helm_reasoning_factor.py,u29_simulation.csv,2|p50,statistically_reproduced,0.75,app_tables.tex
+h3.sim.n,,400,,,,,u29_helm_reasoning_factor.py,u29_simulation.csv,n_tables,recomputed,400,app_tables.tex
+h3.loo.cong.min,,0.4187263720320734,,,,,u29_helm_reasoning_factor.py,u29_leave_one_out.csv,congruence_reasoning|min over the 29 fits,recomputed,0.42,app_tables.tex
+h3.loo.cong.max,,0.7275450580653113,,,,,u29_helm_reasoning_factor.py,u29_leave_one_out.csv,congruence_reasoning|max over the 29 fits,recomputed,0.73,app_tables.tex
+h3.loo.gsm8k.min,,-0.0129549518647447,,,,,u29_helm_reasoning_factor.py,u29_leave_one_out.csv,gsm8k_rank_reasoning|min over the 29 fits,recomputed,$-0.01$,app_tables.tex
+h3.loo.gsm8k.max,,0.1947294184497421,,,,,u29_helm_reasoning_factor.py,u29_leave_one_out.csv,gsm8k_rank_reasoning|max over the 29 fits,recomputed,0.19,app_tables.tex
+h3.loo.math.min,,-0.1311342810678218,,,,,u29_helm_reasoning_factor.py,u29_leave_one_out.csv,math_rank_reasoning|min over the 29 fits,recomputed,$-0.13$,app_tables.tex
+h3.loo.math.max,,0.0554496132775023,,,,,u29_helm_reasoning_factor.py,u29_leave_one_out.csv,math_rank_reasoning|max over the 29 fits,recomputed,0.06,app_tables.tex
+h3.loo.gsm8krep.min,,0.9309284309857212,,,,,u29_helm_reasoning_factor.py,u29_leave_one_out.csv,gsm8k_reported_reasoning|min over the 29 fits,recomputed,0.93,app_tables.tex
+h3.loo.gsm8krep.max,,0.9837114337375272,,,,,u29_helm_reasoning_factor.py,u29_leave_one_out.csv,gsm8k_reported_reasoning|max over the 29 fits,recomputed,0.98,app_tables.tex
+h3.loo.mathrep.min,,0.7809304190627829,,,,,u29_helm_reasoning_factor.py,u29_leave_one_out.csv,math_reported_reasoning|min over the 29 fits,recomputed,0.78,app_tables.tex
+h3.loo.mathrep.max,,0.893128649052387,,,,,u29_helm_reasoning_factor.py,u29_leave_one_out.csv,math_reported_reasoning|max over the 29 fits,recomputed,0.89,app_tables.tex

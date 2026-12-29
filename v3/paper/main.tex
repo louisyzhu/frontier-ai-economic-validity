@@ -1,0 +1,90 @@
+\documentclass[10pt]{article}
+\newif\ifanon
+\ifdefined\buildanon\anontrue\else\anonfalse\fi
+\ifanon
+  \usepackage{tmlr}
+\else
+  \usepackage[preprint]{tmlr}
+\fi
+
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{url}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\graphicspath{{figs/}}
+
+\makeatletter
+\newcommand{\V}[1]{\ifcsname num@#1\endcsname\csname num@#1\endcsname\else
+  \PackageError{numbers}{Undefined number key: #1}{Add it to make_numbers.py}\textbf{??#1??}\fi}
+\newcommand{\defnum}[2]{\expandafter\gdef\csname num@#1\endcsname{#2}}
+\makeatother
+\input{numbers}
+
+\newsavebox{\fitbox}
+\newcommand{\fit}[1]{\sbox{\fitbox}{\input{#1}\unskip}\ifdim\wd\fitbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\fitbox}}\else\usebox{\fitbox}\fi}
+\newcommand{\Rsq}{R^{2}}
+\newcommand{\dmse}{\Delta\mathrm{MSE}}
+\newcommand{\tauthree}{$\tau^{3}$-Banking}
+\newcommand{\tautwo}{$\tau^{2}$-Bench}
+\newcommand{\IntroFootnote}{\ifanon\else\footnote{This is version 3 of the paper. Version 2 presented the results on economic benchmarks as a disagreement between two tests. Our present results do not support that reading, and Appendix~\ref{app:changes} lists every change and correction.}\fi}
+\newcommand{\planDeposit}{\ifanon The plan is deposited in a public registry, and we withhold the link during review. The deposit is retrospective. \else The plan is deposited at \url{https://doi.org/10.17605/OSF.IO/VD34J}. The deposit is retrospective, and the note there records the timeline, the plan's checksum and the limits of that evidence. \fi}
+\newcommand{\AIStatement}{Claude (Anthropic) was used as an assistant throughout this work, under the direction of the author. It wrote, debugged and ran analysis code, generated tables and figures, helped to locate and process related work, and checked references against standard sources, which may still contain errors. It was also used to draft some passages and to polish and shorten the text, but all text was finally rewritten by the author. The ideas, the research questions, the hypotheses, the decisions on the analyses, the interpretation and the conclusions are the author's. The author reviewed all AI-assisted work and takes full responsibility for the content.}
+\newcommand{\FigOneCaption}{\textbf{One ability can look like two.} Simulated data. (a) Forty models share one ability, which six easy and six hard benchmarks turn into scores. (b) As reported, an easy and a hard benchmark relate along a curve, and factor analysis keeps two factors. On ranks, the relation is straight and one factor remains. Darker cells mean that a benchmark follows the factor more closely. Two related abilities can leave the same picture (Section~\ref{sec:onetwo}), so ranks do not reveal how many there are. (c) Our two checks for a second dimension.}
+\newcommand{\FigTwoCaption}{\textbf{On the reported scale, the second dimension follows the first along a curve, and on ranks it hardly does.} (a, b) Each dot is one of the \V{n.g96} configurations at its position on the first two dimensions, computed from (a) the reported scores and (b) their ranks. The curve share is the part of the second dimension's variance that a parabola in the first explains, and the line beneath gives the central 90\% of the one-ability simulations. (c) The weight of each benchmark on the second dimension of (a) against the skewness of its reported scores. Unadjusted scores, post hoc.}
+\newcommand{\FigThreeCaption}{\textbf{The economic four overlap slightly, and a large economic factor fits the data on neither scale.} (a) The block statistic $T$, the mean residual correlation after one factor is removed, for every block of four benchmarks. Each tick is one block. (b) $T$ for the economic four in simulated tables in which only they share a further factor. The horizontal axis gives the part of their common variance that this factor carries. Lines and bands show the median and the central 90\% of 2{,}000 tables. The shaded range marks the sizes that are compatible with the data. Unadjusted scores, post hoc.}
+\newcommand{\FigGridCaption}{\textbf{The set of predictors decides whether the one-factor score helps, and no other choice does.} The 60 variants of the analysis for (a) the one-factor score and the 60 for (b) three-factor scores, for the economic four on the reported scale, as $\dmse$ against the average of the same predictors. Bars are 95\% intervals over rows. Triangles mark the variants closest to the plan. Many of the three-factor fits behind (b) are boundary solutions (Appendix~\ref{app:heywood}).}
+\newcommand{\FigDetectionCaption}{\textbf{Parallel analysis misses a separate economic factor that the block statistic finds.} The share of simulated tables in which each test reaches its decision, against the part $\rho$ of the common variance of the economic four that a factor of their own carries. The value at zero is the rate of false alarms. Scores are drawn from normal distributions with the loadings of the reported scale. In the column at the right, the simulated tables have three factors, none of them specific to the economic four, so a rate near zero is the correct outcome for the block statistic.}
+\newcommand{\FigTablesCaption}{\textbf{The second dimension follows skewness in all three tables from current leaderboards and in the HELM scores.} The absolute correlation between the weights on the second dimension and the skewness of the scores, for seven analyses of six score tables. Grey bars hold the central 90\% of 10{,}000 simulated tables with one ability and the observed scores. We found the pattern in the first table and predicted it for the others under a rule that we wrote in advance.}
+\newcommand{\repoWhere}{\ifanon in the supplementary material\else available at \url{https://github.com/louisyzhu/frontier-ai-economic-validity}\fi}
+\newcommand{\repo}{\ifanon supplement\else repository\fi}
+
+\ifanon
+\hypersetup{pdfauthor={Anonymous},pdftitle={One Capability or Many?}}
+\else
+\hypersetup{pdfauthor={Louis Yiven Zhu},
+  pdftitle={One Capability or Many? How the Scale of Benchmark Scores Shapes What AI Leaderboards Appear to Measure},
+  pdfsubject={Construct validity and dimensionality of AI benchmark scores},
+  pdfkeywords={AI evaluation; leaderboards; construct validity; factor analysis; difficulty factors; score transformation; simulation; large language models}}
+\fi
+
+\title{One Capability or Many? How the Scale of Benchmark Scores Shapes What AI Leaderboards Appear to Measure}
+
+\author{\name Louis Yiven Zhu\thanks{ORCID 0009-0001-5579-0340.} \email louis.zhu@oii.ox.ac.uk \\
+  \addr University of Oxford}
+
+\begin{document}
+\raggedbottom %
+\maketitle
+\ifanon %
+\begin{NoHyper}\renewcommand{\thefootnote}{}\footnotetext{Claude (Anthropic) assisted with coding, with running the analyses and with editing the text, under the direction of the author. A statement after the conclusion gives the details.}\end{NoHyper}
+\fi
+
+\input{sec_abstract}
+\input{sec_intro}
+\input{sec_related}
+\input{sec_data}
+\input{sec_methods}
+\input{sec_results}
+\input{sec_discussion}
+\input{sec_endmatter}
+
+\bibliography{refs}
+\bibliographystyle{tmlr}
+
+\newpage
+\appendix
+
+\input{appendix}
+
+\end{document}

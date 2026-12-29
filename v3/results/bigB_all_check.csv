@@ -1,0 +1,8 @@
+quantity,value
+rows,22842.0
+rows_carried_over_from_v1_bigB,672.0
+max_abs_difference_point_estimate_between_streams,1.3877787807814457e-16
+max_abs_difference_lower_limit_between_streams,0.001091107838010863
+max_abs_difference_upper_limit_between_streams,0.0005010469085873631
+max_abs_difference_between_files_for_one_cell,0.0
+max_abs_change_against_previous_run_of_this_script,9.996344030316351e-17

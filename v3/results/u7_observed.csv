@@ -1,0 +1,2 @@
+k_pa,k_bic,k_map,k_cv,T_econ,rank_share,T_gap,d6,d7,error,skew_corr,top_is_observed_top,T_observed_top,T_max,mean_abs_resid,dmse_c5,pooled_c5,dec_c5,dmse_c2,pooled_c2,dec_c2,dmse_c4,pooled_c4,dec_c4,dmse_c1,pooled_c1,dec_c1,top_block
+1,4,2,4,0.004813375540105608,0.36363636363636365,0.0060211404737133545,0.0,1.0,,-0.45805239536582826,1,0.12490645121955364,0.12490645121955364,0.04568094275674113,0.03734157406919695,1,0,0.02432604775949003,1,1,0.013015526309706933,0,0,0.02432604775949003,1,1,"gpqa,ifbench,lcr,scicode"

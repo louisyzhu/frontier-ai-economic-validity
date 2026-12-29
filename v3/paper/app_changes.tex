@@ -1,0 +1,32 @@
+\section{Changes from version 2}
+\label{app:changes}
+
+This appendix supports the footnote of Section~\ref{sec:intro}. Version 2 of this paper, dated \V{v2.date}, reported that a structural test and a predictive test disagree about the economic benchmarks. This version withdraws that reading and asks a different question, namely which conclusions survive a change of scale. We list below what we corrected, what we withdrew and what we added.
+
+\paragraph{Errors in version 2.} The first three errors were disclosed when version 2 was under review. We found the others while preparing this version.
+\begin{enumerate}[leftmargin=1.6em, itemsep=1pt, topsep=2pt, parsep=0pt]
+\item \emph{The unit of the bootstrap.} Version 2 said that the bootstrap resampled models. In fact, the code resampled the 384 pairs of configuration and benchmark, which treats the four benchmarks of one configuration as independent. The printed interval for the gain of three factor scores over the average was $\V{v2.boot.ci}$. The interval that resamples configurations is $\V{bb.g96.ridge.mean-k3.econ.ci.cfg}$.
+\item \emph{The first factor as a predictor.} Version 2 reported that the first factor alone predicts poorly, with an $\Rsq$ of \V{v2.rung3.r2}. The code had used the first of three factor scores after rotation, which is one coordinate of a space with three dimensions. The one-factor score of this version has a held-out $\Rsq$ of \V{r2.g96.ridge.f1.econ} for the economic four, compared with \V{r2.g96.ridge.mean.econ} for the average.
+\item \emph{The BIC.} Version 2 stated that the BIC chooses four factors and did not show the calculation. Table~\ref{tab:kmodels} now does. The choice is four factors for unadjusted and three for date-adjusted scores.
+\item \emph{The rank correlation.} Version 2 gave \V{v2.spearman} as the mean rank correlation between benchmarks among the \V{n.g96} configurations. That value belongs to all \V{n.retained} configurations. Among the \V{n.g96} it is \V{spearman.mean.g96}.
+\item \emph{The Kaiser rule.} Version 2 said that this rule keeps one factor. It keeps one for unadjusted and two for date-adjusted scores (Table~\ref{tab:scalerules}).
+\item \emph{The table with one row per model.} Two errors affected the \V{pu.n89} rows of this table. They are described in Appendix~\ref{app:planunit}. The corrected sample has \V{pu.n} rows.
+\item \emph{The second part of H2.} Version 2 reported that date adjustment lowers the share of the first factor by \V{v2.drop.g89} points among models. This value came from a fit that had stopped at a local optimum. The best fit gives \V{drop.g89.best} points for the same rows and \V{pu.drop} for the corrected ones. Both exceed the threshold of 15 points. However, the intervals include zero, and the value depends on a technical setting (Appendix~\ref{app:factorcount}). We now report this part as not established.
+\item \emph{The number of factors in H4.} Version 2 tested H4 with three factor scores and said that the verdict does not depend on this number. The plan sets the number by parallel analysis, which keeps one factor. This version therefore tests H4 with the one-factor score and reports three factors separately. In addition, version 2 gave its own test only for unadjusted scores. After date adjustment, three factor scores still gain $\V{bbadj.g96.ridge.mean-k3.econ}$ ($\V{bbadj.g96.ridge.mean-k3.econ.ci.cfg}$ over configurations) for the four economic benchmarks together. However, only two of the four gain individually, so that test fails there.
+\end{enumerate}
+
+\paragraph{Claims that we withdraw.}
+\begin{enumerate}[leftmargin=1.6em, itemsep=1pt, topsep=2pt, parsep=0pt]
+\item \emph{The two tests disagree.} On the reported scale, both tests show more than one dimension once we compare them with simulated tables. Neither shows a dimension that belongs to the economic benchmarks, and much of what lies beyond the first dimension changes with the scale.
+\item \emph{H1 is no artefact of the scale, because the share of the first factor is higher on ranks and logits.} The values are correct and still support H1. However, version 2 overlooked what else they imply. If the first factor carries more on another scale, the other factors carry less there.
+\item \emph{The advantage of factor scores reverses for tree learners.} The reversal comes from the coordinates in which the three factor scores were written (Appendix~\ref{app:trees}).
+\item \emph{The economic benchmarks separate when three factors are used.} The loading rule behind this exploratory claim is met in \V{sim.adj.m0.d7}\% to \V{sim.raw.m0.d7}\% of simulated tables that have only one factor.
+\item \emph{The corrected sample of models strengthens H1 and H2(ii).} This claim rested on the local optimum described above.
+\item \emph{Structure that one average misses justifies reporting the economic benchmarks separately.} The gain concerned is not specific to these benchmarks (Section~\ref{sec:h4}).
+\item \emph{Benchmark builders should run a predictive test beside a structural one.} This version proposes two other checks, which need only a table of scores (Section~\ref{sec:replication}).
+\item \emph{The analyses of feature attributions and of errors on GDPval, and the ladder of five sets of predictors.} They relied on three factor scores whose content we no longer interpret, or on predictors that this version does not use.
+\end{enumerate}
+
+\paragraph{What this version adds.} Version 2 used ranks and logits only to confirm the share of the first factor. This version compares what lies beyond that factor on the reported scale and on ranks. It measures the curve in the second dimension and simulates tables with one and with two abilities to learn what such a curve means. From these results it derives two checks for a second dimension, and it applies them to five further score tables. It also repeats the analysis of \citet{burnell2023} on ranks. The block statistic and the intervals for three units of resampling are new as well. Appendix~\ref{app:posthocplan} describes these analyses in the order in which we ran them.
+
+\paragraph{Presentation.} The title, the text and all figures are new. We also corrected our accounts of \citet{kearns2026} and \citet{wan2026econevals} after reading the full texts, and we updated two citations of our own work to their current versions.

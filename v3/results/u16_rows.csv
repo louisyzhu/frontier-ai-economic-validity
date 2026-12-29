@@ -1,0 +1,5 @@
+rows,n,base_models_archived_key,base_models_corrected_key,counted_twice,rows_with_borrowed_scores,borrowed
+G96,96,89,88,,0,
+G89,89,89,88,GPT-5.5,3,"GPT-5 mini: gdpval_elo, terminalbenchV21, tauBanking; MiMo-V2-Flash: gdpval_elo, terminalbenchV21, tauBanking; Nova 2.0 Lite: gdpval_elo, terminalbenchV21, tauBanking"
+G86,86,86,85,GPT-5.5,0,
+Gc,85,85,85,,0,

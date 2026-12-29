@@ -1,0 +1,11 @@
+quantity,value
+pearson_raw_min,0.4419468838995088
+pearson_raw_max,0.9458548812793744
+pearson_raw_mean,0.7713488496270329
+pearson_dateadj_min,0.24623092022552814
+pearson_dateadj_max,0.9013359586664177
+pearson_dateadj_mean,0.66661143327163
+pearson_dateadj_negative_pairs,0.0
+min_pairwise_overlap_primary_421,104.0
+skew_max_g96,2.0683182595121163
+skew_min_g96,-1.0075953545757013

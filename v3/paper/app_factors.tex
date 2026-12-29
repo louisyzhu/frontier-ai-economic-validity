@@ -1,0 +1,45 @@
+\section{The number of factors and the share of the first}
+\label{app:factorcount}
+
+This appendix supports Section~\ref{sec:dominance}. Parallel analysis keeps one factor on every scale and most other rules keep more. The appendix also explains why we do not base a conclusion on H2(ii).
+
+\paragraph{Parallel analysis.} On the reported scale, the first three eigenvalues of the \V{n.g96} configurations are \V{eig.g96.raw.1}, \V{eig.g96.raw.2} and \V{eig.g96.raw.3}. Random data of the same size give thresholds of \V{pathr.g96.raw.1}, \V{pathr.g96.raw.2} and \V{pathr.g96.raw.3}, so only the first eigenvalue exceeds its threshold. Date adjustment raises the second eigenvalue to \V{eig.g96.adj.2}, which is still below the threshold. Parallel analysis therefore keeps one factor in both cases. Table~\ref{tab:scalerules} shows that it does so on the three other scales as well.
+
+\paragraph{Other rules.} All other rules except the Kaiser rule and the minimum average partial keep more than one factor on every scale. For example, the BIC keeps four on the reported scale and two on ranks and on normal scores. The test of exact fit rejects one factor in every row of the table, with a $\chi^{2}$ of at least \V{sc.g96.chi2k1.min} on 54 degrees of freedom. This test assumes normally distributed scores, which most benchmarks do not have. Appendix~\ref{app:onedim} therefore repeats the comparison with simulated tables. Table~\ref{tab:kmodels} gives the fit of models with one to five factors on the reported scale.
+
+\begin{table}[!htb]
+\caption{\textbf{Parallel analysis keeps one factor on every scale, and most other rules keep more.} The \V{n.g96} configurations. Exact fit is the smallest number of factors that a likelihood-ratio test does not reject at the 5\% level. The last column gives the share of the common variance that belongs to the first of three factors, and an asterisk marks a boundary solution.}
+\label{tab:scalerules}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/scale_rules}
+\end{table}
+
+\begin{table}[!htb]
+\caption{\textbf{Factor models with one to five factors on the reported scale.} Each row is the best of \V{multistart.starts} fits from different starting points. RMSEA is the root mean square error of approximation. Bold marks the lowest BIC and AIC. The share is that of the common variance which belongs to the first factor.}
+\label{tab:kmodels}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/kmodels}
+\end{table}
+
+\paragraph{The loadings at the choice of the BIC.} Table~\ref{tab:loadbic} gives the loadings for the number of factors that the BIC chooses, which is four for unadjusted and three for date-adjusted scores. In both solutions, one factor belongs mainly to CritPt, and HLE has the next largest loading on it. All of the economic four have their largest loading on another factor, between \V{lb.econ.min} and \V{lb.econ.max}. This factor also holds Terminal-Bench Hard and AA-Omniscience, so it is not specific to economic work. In addition, the pattern is weak evidence. If we fit three factors to simulated tables that have only one, the loading rule of H3 is met in \V{sim.adj.m0.d7}\% to \V{sim.raw.m0.d7}\% of them (Appendix~\ref{app:block}).
+
+\begin{table}[!htb]
+\caption{\textbf{Loadings at the number of factors that the BIC chooses.} The \V{n.g96} configurations, reported scale, maximum likelihood with an oblimin rotation. Economic benchmarks are in bold.}
+\label{tab:loadbic}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\fit{tables/loadings_bic}
+\end{table}
+
+\paragraph{The share of the first factor.} H1 holds for any number of factors from two to five, because the share exceeds 50\% in each case (Table~\ref{tab:kmodels}). The size of the share is less stable. It does not fall steadily as factors are added, and it depends on a technical setting. With three factors, the uniqueness of CritPt reaches the lower bound of 0.005 that the program sets by default. If we move this bound between 0.02 and $10^{-6}$, the share on unadjusted scores moves between \V{bound.g96.raw.min}\% and \V{bound.g96.raw.max}\%, and the share on date-adjusted scores between \V{bound.g96.adj.min}\% and \V{bound.g96.adj.max}\%. The fall that H2(ii) concerns moves with them, between \V{bounddrop.g96.min} and \V{bounddrop.g96.max} points. In addition, the fall reaches fifteen points in only \V{drop.p15.min.pct}\% to \V{drop.p15.max.pct}\% of the bootstrap draws. The other scales give no clearer answer. The fall is largest on ranks, where it passes the threshold, but its interval also includes zero ($\V{fall.rank.ci.cfg}$). For these reasons, we call H2(ii) not established although it passes the threshold on the \V{pu.n} models.
+
+The share depends on the bound because of the way in which it is computed. It belongs to the first column of the maximum likelihood solution, and this column is not the direction of the largest common variance if a uniqueness lies at its bound. However, the axes of a solution can be turned without a change of its fit. If we turn them so that the first axis carries as much common variance as possible, the share no longer depends on the bound. It is then \V{lc.cfg.rep.raw}\% for unadjusted and \V{lc.cfg.rep.adj}\% for date-adjusted scores. The fall of \V{lc.cfg.rep.fall} points has an interval of \V{lc.cfg.rep.fall.ci}, and it lies between \V{lc.fall.min} and \V{lc.fall.max} points on all four scales for configurations and for models. By this measure, the trend in release date explains only a small part of the dominance of the first factor. We found this measure after the planned analysis. The verdict on H1 is the same with it.
+
+\paragraph{Release date.} H2(i) also asks that the first factor follow release date more closely than the other factors do. With one factor there are no others to compare. With three factors, the first has an $\Rsq$ of \V{dater2.k3.first} on release date, and the two others have \V{dater2.k3.second} and \V{dater2.k3.third}. Both parts of H2(i) are therefore met.
+
+\paragraph{The share of the first factor on logits.} In the study of \citet{kearns2026}, logits that correct for guessing lowered the share of the first factor from 72\% to 41\%. On the leaderboard that we study, this share is lowest on the reported scale (Table~\ref{tab:scalerules}). The two studies differ in their models and benchmarks, so the comparison only shows that the direction of the change is not general.

@@ -1,0 +1,8 @@
+dataset,condition_c_1000_samples,condition_c_10000_samples,outcome_1000,outcome_10000,status
+AA-96 (main grid),True,True,True,True,unplanned
+AA-409,False,False,False,False,unplanned
+Open LLM Leaderboard v2,False,False,False,False,unplanned
+"Desai et al., all columns",True,True,False,False,unplanned
+"Desai et al., capability tests",True,True,False,False,unplanned
+Epoch benchmark table,True,True,True,True,unplanned
+"HELM (Burnell et al.), complete tasks",False,False,False,False,unplanned

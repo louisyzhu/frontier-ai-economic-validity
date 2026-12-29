@@ -1,0 +1,11 @@
+check,quantity,value,detail
+ridge_closed_form_vs_gridsearchcv,max_abs_difference_in_predictions,4.107825191113079e-15,"120 fits on G96, mean index and raw scores"
+ridge_closed_form_vs_gridsearchcv,fits_with_the_same_alpha,120.0,of 120
+ridge_closed_form_vs_gridsearchcv,fits,120.0,
+ml_package_vs_independent,max_abs_difference_in_discrepancy_k1,3.864322195568093e-10,over four matrices
+ml_package_vs_independent,max_abs_difference_in_discrepancy_k2,7.194547180233712e-10,over four matrices
+ml_package_vs_independent,max_abs_difference_in_discrepancy_k3,4.001156696631369e-06,over four matrices
+ml_package_vs_independent,max_abs_difference_in_discrepancy_k4,9.096468644997913e-07,over four matrices
+ml_package_vs_independent,max_abs_difference_in_discrepancy_k5,3.236486030011587e-07,over four matrices
+ml_package_vs_independent,max_abs_difference_in_discrepancy_k1_to_k4,4.001156696631369e-06,over four matrices
+ml_package_vs_independent,max_abs_difference_in_discrepancy_all,4.001156696631369e-06,over four matrices and k = 1 to 5

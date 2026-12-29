@@ -1,0 +1,83 @@
+\section{The economic benchmarks}
+\label{app:block}
+
+This appendix supports Section~\ref{sec:econ}. The economic four overlap slightly on ranks, and no analysis gives them a dimension of their own. The appendix reports the block statistic on every scale, compares the economic four with groups that the data suggest, and measures which economic factor each test could have found.
+
+\paragraph{The block statistic on four scales.} The economic four overlap more on every other scale than on the reported one (Table~\ref{tab:scaleblock} and Figure~\ref{fig:block}a). On ranks, they are inside the top 5\% of blocks for unadjusted scores and outside it after date adjustment. With one row per model, they are outside it on ranks even without this adjustment (\V{pu.rank.rank.raw}th, Table~\ref{tab:planunit}). With Terminal-Bench Hard as a fifth member, the block is inside the top 5\% on ranks in both cases. The intervals are wide, however, and the four reach the top 5\% of blocks in fewer than half of the resamples on any scale. Table~\ref{tab:scalepairs} shows which pairs are responsible. On logits, ranks and normal scores, each residual correlation of GDPval with another member of the four is larger than any residual correlation among the other three.
+
+\begin{table}[!htb]
+\caption{\textbf{The economic four rank higher on every other scale than on the reported one.} $T$ is the mean residual correlation among the four after one factor is removed. The rank counts from the highest of 495 blocks. The share is the fraction of blocks with a $T$ at least as large, and the column headed Top 5\% gives the percentage of resamples in which this share is at most 0.05. The last column adds Terminal-Bench Hard and ranks the five among 792 blocks. Intervals use 2{,}000 bootstrap draws.}
+\label{tab:scaleblock}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\fit{tables/scale_block}
+\end{table}
+
+\begin{table}[!htb]
+\caption{\textbf{Most of the overlap among the economic four involves GDPval.} Residual correlations of the six pairs after one factor is removed, \V{n.g96} configurations, for unadjusted and date-adjusted scores.}
+\label{tab:scalepairs}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/scale_pairs}
+\end{table}
+
+\paragraph{Groups that the data suggest.} We also grouped the benchmarks without using our own labels. We applied average-linkage clustering to the distance $1 - r$, where $r$ is the correlation of date-adjusted scores, and cut the result into two to five groups (Table~\ref{tab:groups}). None of the groups consists of the economic four. In \V{clus.B} resamples of the configurations, cut into three groups, the four never form a group of their own, with or without Terminal-Bench Hard. The same holds for the four alone on every other scale, with and without date adjustment. The most stable group contains GDPval, Terminal-Bench v2.1, Terminal-Bench Hard and AA-Omniscience, which are together in at least \V{cocl.core.min}\% of the resamples.
+
+\begin{table}[!htb]
+\caption{\textbf{The data suggest no group that consists of the economic four.} Clusters of date-adjusted correlations on the reported scale. The adjusted Rand index (ARI) measures the agreement with the four headings of Table~\ref{tab:battery} and with a division into economic and other benchmarks. A value of zero is the agreement expected by chance.}
+\label{tab:groups}
+\centering
+\footnotesize
+\fit{tables/groups}
+\end{table}
+
+\paragraph{Economic factors in simulated tables.} To learn which economic factor the block statistic could find, we add such a factor to the one-ability simulations. For the economic four, the ability $\theta_{i}$ is replaced by $(1-\rho)^{1/2}\theta_{i} + \rho^{1/2}g_{i}$, where $g_{i}$ is a second standard normal variable that enters no other benchmark. The part $\rho$ is then the share of their common variance that the four share only with one another. All loadings and all correlations among the four stay as they were.
+
+Tables~\ref{tab:calblock} and~\ref{tab:calblockadj} give the result, and Figure~\ref{fig:block}b draws a part of it. The block statistic finds an economic factor more easily on ranks and on normal scores than on the reported scale. When $\rho$ is 0.05, the four are in the top 5\% of blocks in \V{calobs.rank.r050.rate}\% of the tables on ranks, in \V{calobs.nrm.r050.rate}\% on normal scores and in \V{calobs.rep.r050.rate}\% on the reported scale. The reason is the curve. It creates residual correlations among benchmarks of similar skewness, and the economic four differ in skewness, so their own $T$ falls relative to other blocks. We call a value of $\rho$ compatible with the data if the observed $T$ lies between the 5th and the 95th percentile of the simulated tables. For unadjusted scores, the compatible values run up to \V{compat.rep.hi.pct}\% on the reported scale, from \V{compat.rank.lo.pct}\% to \V{compat.rank.hi.pct}\% on ranks and from \V{compat.nrm.lo.pct}\% to \V{compat.nrm.hi.pct}\% on normal scores. On ranks and on normal scores, this excludes $\rho = 0$. We interpret that exclusion with care, because the simulated tables contain no residual structure except the economic factor, and the data contain more.
+
+The bounds in the main text come from the same tables. When $\rho$ is 0.15, at most \V{bound15.max}\% of the simulated tables have a $T$ as low as the observed one, on any of the three scales and with or without date adjustment. When $\rho$ is 0.20, at most \V{bound20.max}\% do. However, simulated rows are independent, and configurations of one developer are not. We therefore compared the upper end of the interval that resamples developers with the simulated medians. It corresponds to a $\rho$ of \V{dl.rank.adj.dev}\% for date-adjusted ranks, which is the largest value, and of \V{dl.rank.raw.dev}\% for unadjusted ranks. A share of 10\% corresponds to loadings of \V{spl.10} on the economic factor, and a share of 20\% to loadings of \V{spl.20}.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\textwidth]{fig3_block.pdf}
+\caption{\FigThreeCaption}
+\label{fig:block}
+\end{figure}
+
+\begin{table}[!htb]
+\caption{\textbf{The block statistic when the economic four share a factor of known size, unadjusted scores.} Each row rests on 2{,}000 simulated tables that keep the observed scores. Top 5\% is the percentage of tables in which the four are in the top 5\% of blocks, and the last column of each group is the percentage whose $T$ is at least that of the data.}
+\label{tab:calblock}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/cal_block}
+\end{table}
+
+\begin{table}[!htb]
+\caption{\textbf{The same simulation for date-adjusted scores.} The loadings come from the date-adjusted data. The simulated scores are normally distributed, because a date-adjusted score combines a score with a release date.}
+\label{tab:calblockadj}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/cal_block_adj}
+\end{table}
+
+\paragraph{Which tests could have found an economic factor.} The first simulation of this study asked the same question for all tests of the plan. It drew normally distributed scores with the loadings of the reported scale, \V{sim.r.light} tables per setting. Figure~\ref{fig:detection} and Table~\ref{tab:simstruct} give the result. Parallel analysis almost never keeps a second factor, even when an economic factor carries 40\% of the common variance or when the simulated tables have three factors. A negative verdict from this rule therefore says little. The block statistic, the BIC, the minimum average partial and the held-out likelihood raise few false alarms in these tables and find larger economic factors often. The loading rule of H3 would be uninformative by itself. If three factors are forced, it is met in half or more of the tables even when only one factor is present.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\textwidth]{figA2_detection.pdf}
+\caption{\FigDetectionCaption}
+\label{fig:detection}
+\end{figure}
+
+\begin{table}[H]
+\caption{\textbf{Parallel analysis rarely finds a second factor that is present.} Percentage of \V{sim.r.light} simulated tables with normally distributed scores. The first four columns give the tables in which a rule keeps two or more factors, and the fifth those in which the economic four are in the top 5\% of blocks. The last two columns give the tables in which the rule of H3 is met, as planned and with three factors forced.}
+\label{tab:simstruct}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/sim_structural}
+\end{table}

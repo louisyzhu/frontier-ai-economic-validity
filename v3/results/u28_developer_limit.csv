@@ -1,0 +1,5 @@
+transform,dates,unit,T_hi,share_with_that_median,beyond_grid,status
+rank,raw,configuration,0.0522437515284799,0.10022314521871999,False,unplanned
+rank,raw,developer,0.0681439925415292,0.125857383089252,False,unplanned
+rank,dateadj,configuration,0.0741849810371007,0.15055529313255578,False,unplanned
+rank,dateadj,developer,0.1050823952409611,0.20191116036052584,False,unplanned

@@ -1,0 +1,9 @@
+transform,dates,unit,T_hi,share_with_that_median,beyond_grid,status
+identity,raw,configuration,0.0198059181150183,0.06560254588145194,False,unplanned
+identity,raw,developer,0.0304088838129274,0.0883461066643944,False,unplanned
+normal,raw,configuration,0.0488706466187235,0.09839630662618562,False,unplanned
+normal,raw,developer,0.0688449555742611,0.13147233764732055,False,unplanned
+identity,dateadj,configuration,0.034102156387493,0.0878542069402348,False,unplanned
+identity,dateadj,developer,0.0491216595458986,0.11969251873303373,False,unplanned
+normal,dateadj,configuration,0.0674168138105776,0.14926567537699756,False,unplanned
+normal,dateadj,developer,0.0886177732073215,0.18942449030017464,False,unplanned

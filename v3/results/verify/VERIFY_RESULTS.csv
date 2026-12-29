@@ -1,0 +1,169 @@
+item,where,quantity,value
+A,G96,rows,96.0
+A,G96,base models,89.0
+A,G96,developers,21.0
+A,G89,rows,89.0
+A,G89,base models,89.0
+A,G89,developers,21.0
+B,G96 raw,retained,1.0
+B,G96 raw,eigenvalue 1,9.525393366219333
+B,G96 raw,threshold 1,1.7915213579310754
+B,G96 raw,eigenvalue 2,0.9120441628750313
+B,G96 raw,threshold 2,1.5684251662887265
+B,G96 date-adjusted,retained,1.0
+B,G96 date-adjusted,eigenvalue 1,8.429406224852254
+B,G96 date-adjusted,threshold 1,1.7915213579310754
+B,G96 date-adjusted,eigenvalue 2,1.3107501614890837
+B,G96 date-adjusted,threshold 2,1.5684251662887265
+C,G96 raw,F k=1,3.629897083297136
+C,G96 raw,chi2 k=1,344.84022291322793
+C,G96 raw,df k=1,54.0
+C,G96 raw,BIC k=1,454.384579508456
+C,G96 raw,chi2 alt psi k=1,344.8402220849256
+C,G96 raw,BIC alt psi k=1,454.38457868015365
+C,G96 raw,F k=2,1.9273133045877628
+C,G96 raw,chi2 k=2,183.09476393583748
+C,G96 raw,df k=2,43.0
+C,G96 raw,BIC k=2,342.84695063721176
+C,G96 raw,chi2 alt psi k=2,183.0947638822787
+C,G96 raw,BIC alt psi k=2,342.846950583653
+C,G96 raw,F k=3,1.009231537357529
+C,G96 raw,chi2 k=3,95.87699604896525
+C,G96 raw,df k=3,33.0
+C,G96 raw,BIC k=3,301.2726646650179
+C,G96 raw,chi2 alt psi k=3,95.87694117380231
+C,G96 raw,BIC alt psi k=3,301.2726097898549
+C,G96 raw,F k=4,0.42352707154521774
+C,G96 raw,chi2 k=4,40.23507179679569
+C,G96 raw,df k=4,24.0
+C,G96 raw,BIC k=4,286.70987413605883
+C,G96 raw,chi2 alt psi k=4,40.23507176755216
+C,G96 raw,BIC alt psi k=4,286.7098741068153
+C,G96 raw,F k=5,0.17248294583068002
+C,G96 raw,chi2 k=5,16.385879853914602
+C,G96 raw,df k=5,16.0
+C,G96 raw,BIC k=5,299.37546772492044
+C,G96 raw,chi2 alt psi k=5,16.38587856739461
+C,G96 raw,BIC alt psi k=5,299.37546643840045
+C,G96 raw,k min BIC,4.0
+C,G96 raw,k min BIC alt psi,4.0
+C,G96 date-adjusted,F k=1,3.404581408759535
+C,G96 date-adjusted,chi2 k=1,323.4352338321558
+C,G96 date-adjusted,df k=1,54.0
+C,G96 date-adjusted,BIC k=1,432.97959042738387
+C,G96 date-adjusted,chi2 alt psi k=1,323.435233678256
+C,G96 date-adjusted,BIC alt psi k=1,432.97959027348406
+C,G96 date-adjusted,F k=2,1.5783392086995818
+C,G96 date-adjusted,chi2 k=2,149.94222482646026
+C,G96 date-adjusted,df k=2,43.0
+C,G96 date-adjusted,BIC k=2,309.6944115278345
+C,G96 date-adjusted,chi2 alt psi k=2,149.9422247384038
+C,G96 date-adjusted,BIC alt psi k=2,309.69441143977804
+C,G96 date-adjusted,F k=3,0.771423851409077
+C,G96 date-adjusted,chi2 k=3,73.28526588386231
+C,G96 date-adjusted,df k=3,33.0
+C,G96 date-adjusted,BIC k=3,278.68093449991494
+C,G96 date-adjusted,chi2 alt psi k=3,73.28500163600344
+C,G96 date-adjusted,BIC alt psi k=3,278.6806702520561
+C,G96 date-adjusted,F k=4,0.35076407802750786
+C,G96 date-adjusted,chi2 k=4,33.322587412613245
+C,G96 date-adjusted,df k=4,24.0
+C,G96 date-adjusted,BIC k=4,279.7973897518764
+C,G96 date-adjusted,chi2 alt psi k=4,33.32258729202188
+C,G96 date-adjusted,BIC alt psi k=4,279.797389631285
+C,G96 date-adjusted,F k=5,0.1747103011765354
+C,G96 date-adjusted,chi2 k=5,16.597478611770864
+C,G96 date-adjusted,df k=5,16.0
+C,G96 date-adjusted,BIC k=5,299.58706648277666
+C,G96 date-adjusted,chi2 alt psi k=5,16.597475152165728
+C,G96 date-adjusted,BIC alt psi k=5,299.58706302317154
+C,G96 date-adjusted,k min BIC,3.0
+C,G96 date-adjusted,k min BIC alt psi,3.0
+D,G96 raw,"share, library fit",0.7454401049836786
+D,G96 raw,"F, library fit",1.0092315373575127
+D,G96 raw,"share, lowest F found",0.7454403644936167
+D,G96 raw,lowest F found,1.0092315373377811
+D,G96 date-adjusted,"share, library fit",0.5963512124813746
+D,G96 date-adjusted,"F, library fit",0.7714238514090805
+D,G96 date-adjusted,"share, lowest F found",0.5963514878275415
+D,G96 date-adjusted,lowest F found,0.7714238513999023
+D,G89 raw,"share, library fit",0.9023375419401548
+D,G89 raw,"F, library fit",0.9875124144976708
+D,G89 raw,"share, lowest F found",0.8477086679893876
+D,G89 raw,lowest F found,0.9459589207495398
+D,G89 date-adjusted,"share, library fit",0.6613169225775268
+D,G89 date-adjusted,"F, library fit",0.7123555758162734
+D,G89 date-adjusted,"share, lowest F found",0.6613108042108184
+D,G89 date-adjusted,lowest F found,0.7123555755492195
+E,G96,dMSE(mean->f1) economic four,0.02432612327242002
+E,G96,dMSE(mean->f1) other eight,-0.010223675473415206
+E,G96,dMSE(f1->k3) economic four,0.013015391937721853
+E,G96,dMSE(f1->k3) other eight,0.05824133606660151
+E,G96,dMSE(mean->k3) economic four,0.03734151521014187
+E,G96,dMSE(mean->k3) other eight,0.04801766059318631
+E,G96,dMSE(k3->raw) economic four,0.022493653825105715
+E,G96,dMSE(k3->raw) other eight,0.05306196736952187
+E,G96,dMSE(mean->f1) gdpval_elo,0.018024096618012492
+E,G96,dMSE(mean->f1) terminalbenchV21,0.03738659711487015
+E,G96,dMSE(mean->f1) tauBanking,0.030019916885859532
+E,G96,dMSE(mean->f1) tau2,0.011873882470937902
+F,G96,mean->f1 configuration lower,0.013867521979610338
+F,G96,mean->f1 configuration upper,0.03527060948886274
+F,G96,mean->f1 developer lower,0.014518695272903418
+F,G96,mean->f1 developer upper,0.03555499062171659
+F,G96,f1->k3 configuration lower,-0.008515117871168251
+F,G96,f1->k3 configuration upper,0.03234409616536414
+F,G96,f1->k3 developer lower,-0.015713216175232074
+F,G96,f1->k3 developer upper,0.03210343913394912
+F,G96,mean->k3 configuration lower,0.01632230659460199
+F,G96,mean->k3 configuration upper,0.05570052171713365
+F,G96,mean->k3 developer lower,0.01078970560480558
+F,G96,mean->k3 developer upper,0.05716558604796524
+G,G96,"mean R2 economic four, mean",0.7709539347948615
+G,G96,"mean R2 economic four, f1",0.7949129152872092
+G,G96,"mean R2 economic four, k3",0.8076634263908016
+G,G96,"mean R2 economic four, raw",0.8297920380577127
+G,G96,"mean R2 other eight, mean",0.7409176068128506
+G,G96,"mean R2 other eight, f1",0.7310677331769748
+G,G96,"mean R2 other eight, k3",0.7876575381230088
+G,G96,"mean R2 other eight, raw",0.8398041050256104
+H,G96 raw,T(economic),0.004813409825798892
+H,G96 raw,rank,180.0
+H,G96 raw,share at or above,0.36363636363636365
+H,G96 date-adjusted,T(economic),0.00664437955407345
+H,G96 date-adjusted,rank,178.0
+H,G96 date-adjusted,share at or above,0.3595959595959596
+I,G89,dMSE(mean->f1) economic four,0.025004179788165683
+I,G89,dMSE(mean->f1) other eight,-0.004545568953481216
+I,G89,dMSE(f1->k3) economic four,0.01277643476802734
+I,G89,dMSE(f1->k3) other eight,0.05961153770670279
+I,G89,dMSE(mean->k3) economic four,0.037780614556193026
+I,G89,dMSE(mean->k3) other eight,0.055065968753221575
+D context,G96 raw,share at lower bound 0.02,0.8809328285912063
+D context,G96 raw,share at lower bound 0.01,0.8284385832889303
+D context,G96 raw,share at lower bound 0.005,0.7454403644936167
+D context,G96 raw,share at lower bound 0.002,0.6546683882227844
+D context,G96 raw,share at lower bound 0.001,0.6167781403748785
+D context,G96 raw,share at lower bound 0.0001,0.5801464041803464
+D context,G96 raw,share at lower bound 1e-06,0.5760036369363921
+D context,G96 date-adjusted,share at lower bound 0.02,0.7878149894971475
+D context,G96 date-adjusted,share at lower bound 0.01,0.6879531646418792
+D context,G96 date-adjusted,share at lower bound 0.005,0.5963514878275415
+D context,G96 date-adjusted,share at lower bound 0.002,0.5306609141867179
+D context,G96 date-adjusted,share at lower bound 0.001,0.5081198005102155
+D context,G96 date-adjusted,share at lower bound 0.0001,0.4878966794976143
+D context,G96 date-adjusted,share at lower bound 1e-06,0.4856837564016526
+D context,G89 raw,share at lower bound 0.02,0.8972161589145295
+D context,G89 raw,share at lower bound 0.01,0.8841905515514834
+D context,G89 raw,share at lower bound 0.005,0.8477086679893876
+D context,G89 raw,share at lower bound 0.002,0.7297947656814933
+D context,G89 raw,share at lower bound 0.001,0.6577087059832689
+D context,G89 raw,share at lower bound 0.0001,0.5827805602180455
+D context,G89 raw,share at lower bound 1e-06,0.5743011838598934
+D context,G89 date-adjusted,share at lower bound 0.02,0.8316993066933842
+D context,G89 date-adjusted,share at lower bound 0.01,0.7812666172354108
+D context,G89 date-adjusted,share at lower bound 0.005,0.6613108042108184
+D context,G89 date-adjusted,share at lower bound 0.002,0.5499151045143077
+D context,G89 date-adjusted,share at lower bound 0.001,0.5121847876072809
+D context,G89 date-adjusted,share at lower bound 0.0001,0.47970139334076345
+D context,G89 date-adjusted,share at lower bound 1e-06,0.4762429413544249

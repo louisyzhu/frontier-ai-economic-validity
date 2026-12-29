@@ -1,0 +1,22 @@
+\begin{table}[H]
+\caption{\textbf{The verdicts of the plan on the reported scale and on the three other scales.} The third column applies each rule to the other scales. The plan had named ranks and logits as checks, and the results for normal scores are post hoc. H4 uses \V{pu.n} models, and the other rows use the \V{n.g96} configurations unless they say otherwise.}
+\label{tab:status}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.245\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}>{\raggedright\arraybackslash}p{0.38\textwidth}@{}}
+\toprule
+Hypothesis & Reported scale & Ranks, normal scores and logits \\
+\midrule
+\textbf{H1.} One factor holds over 50\% of the common variance. & Supported (\V{share.g96.raw.k3}\% with three factors fitted). & Supported on each scale (\V{scshare3.min}\% to \V{scshare3.max}\%). \\
+\addlinespace[3pt]
+\textbf{H2(i).} It follows release date with $\Rsq \geq 0.30$. & Supported ($\Rsq = \V{date.f1.g96}$). & Supported on each scale ($\Rsq$ of \V{scdate.min} to \V{scdate.max}). \\
+\addlinespace[3pt]
+\textbf{H2(ii).} Date adjustment lowers its share by 15 points. & Not established. It falls by \V{drop.g96} points for configurations and by \V{pu.drop} for models, and both intervals include zero. & Not established. It falls by \V{scdrop.other.min} to \V{scdrop.other.max} points, and every interval includes zero. \\
+\addlinespace[3pt]
+\textbf{H3.} The economic benchmarks load on a factor of their own. & Not supported. Parallel analysis keeps one factor. & Not supported on any scale. The more sensitive block statistic finds a small overlap (Section~\ref{sec:econ}). \\
+\addlinespace[3pt]
+\textbf{H4.} Factor scores predict them better than an average. & Supported with both linear methods and with neither tree method. The gain under ridge regression is $\V{pu.h4.ridge.rep.raw.econ5}$, and \V{pu.rule.ridge.rep.raw.base.members} of five benchmarks gain. & More than half of the gain disappears on each scale. The rule fails on ranks and logits. On normal scores the verdict depends on the folds and on the unit that is resampled. \\
+\bottomrule
+\end{tabular}
+\end{table}

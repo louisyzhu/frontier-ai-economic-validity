@@ -1,0 +1,112 @@
+\section{Held-out prediction}
+\label{app:prediction}
+
+This appendix supports the test of H4 in Section~\ref{sec:econ}. H4 is supported on the reported scale, but the gain of the one-factor score depends on the scale, on the learner and on the set of predictors. A gain is always the reduction in squared error relative to the average of the predictors.
+
+\subsection{The test of H4 by benchmark, scale and learner}
+\label{app:h4detail}
+
+The rule of H4 needs a gain for the five economic benchmarks together and for at least three of them individually. It is met on the reported scale (Table~\ref{tab:h4targets}). On ranks and on logits, only \tauthree{} gains individually, and the rule fails. On normal scores it is met when we resample models and fails when we resample developers. We also repeated the test for \V{h4s.n} random divisions of the models into folds. The verdicts on the reported scale, on ranks and on logits never change. On normal scores, the rule is met in \V{h4s.nrm.met} of the \V{h4s.n} divisions when we resample models. The gain is not spread evenly on any scale. On normal scores, for example, \tautwo{} is predicted worse by the one-factor score than by the average. After date adjustment, the rule is met on the reported scale, on ranks and on normal scores and fails on logits (Table~\ref{tab:scaleadj}). On ranks, however, it then fails if we resample developers. The rule also depends on the learner. On the reported scale it is met for ridge regression and the elastic net and for neither tree learner (Table~\ref{tab:h4learners}). On the \V{n.g96} configurations, the one-factor score helps both tree learners to predict the economic four (Table~\ref{tab:learners}). The two results differ because the plan's test uses fewer rows, adds Terminal-Bench Hard and asks for gains on single benchmarks.
+
+\begin{table}[!htb]
+\caption{\textbf{On logits and on ranks, only one economic benchmark gains individually.} Gain of the one-factor score over the average, \V{pu.n} models, unadjusted scores, ridge regression, with 95\% intervals over models unless stated otherwise.}
+\label{tab:h4targets}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/h4_targets}
+\end{table}
+
+\begin{table}[!htb]
+\caption{\textbf{H4 is met for both linear learners and for neither tree learner.} Gain of the one-factor score over the average for the five economic benchmarks, \V{pu.n} models, reported scale.}
+\label{tab:h4learners}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\fit{tables/h4_learners}
+\end{table}
+
+The gain on the reported scale is larger than one ability alone would produce. In the one-ability simulations on that scale, the one-factor score predicts the economic four better than the average does by \V{u7.r000.c2.mean} on average, and the rule of H4 is met in none of \V{sim.r.heavy} tables. The gain in the data exceeds the gain in every one of these tables. Even so, most of it disappears on the other scales, and it is not specific to economic benchmarks.
+
+\subsection{Other forms of the predictors on four scales}
+
+Table~\ref{tab:scalepred} compares three forms of the predictors with the average on each scale. All eleven scores predict better than the average on unadjusted scores in every case but one, that of the economic four on normal scores for the \V{n.g96} configurations. After date adjustment, five of twelve intervals include zero. The advantage of all eleven scores is thus established for unadjusted scores and uncertain for date-adjusted ones.
+
+\begin{table}[!htb]
+\caption{\textbf{All eleven scores usually predict better than the average, on every scale.} Gain over the average under ridge regression, with 95\% intervals over the rows of each sample.}
+\label{tab:scalepred}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/scale_pred}
+\end{table}
+
+\begin{table}[!htb]
+\caption{\textbf{The other eleven benchmarks explain most of the variance of each benchmark.} Held-out $\Rsq$ under ridge regression, reported scale, \V{n.g96} configurations. Intervals use 2{,}000 bootstrap draws. Economic benchmarks are in bold.}
+\label{tab:r2}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/r2}
+\end{table}
+
+Table~\ref{tab:r2} shows how well each benchmark can be predicted at all. With all eleven scores as predictors, the held-out $\Rsq$ of the economic four lies between \V{u2.g96.raw.econ.min} and \V{u2.g96.raw.econ.max}. The rest of their variance, \V{u2.g96.raw.econ.unmin}\% to \V{u2.g96.raw.econ.unmax}\%, combines noise with anything that a benchmark measures alone. It therefore shows how much a separate column could add in this sample. Most of the variance is predictable without any other economic benchmark. If the eight non-economic benchmarks are the only predictors, the held-out $\Rsq$ of the economic four lies between \V{ac.eight.min} and \V{ac.eight.max}, and between \V{ac.seven.min} and \V{ac.seven.max} if Terminal-Bench Hard is left out as well.
+
+\subsection{Learners, and why trees fail with three factors}
+\label{app:trees}
+
+Table~\ref{tab:learners} compares the learners on the reported scale. With three factor scores, the linear learners predict better than with the average, whereas both tree learners predict much worse. An earlier version of this study read this reversal as a fact about the factors. It has a simpler explanation. The same three factors can be written in two sets of coordinates, the pattern form and the regression form (Appendix~\ref{app:derivations}). A linear learner without a penalty gives the same predictions in both. A tree, however, splits one coordinate at a time, and the coordinates of the pattern form mix the strong first dimension into all three scores. In the regression form, the loss of the tree learners disappears. Both of them do best with all eleven scores. We therefore draw no conclusion about economic benchmarks from the reversal.
+
+\begin{table}[!htb]
+\caption{\textbf{Tree learners fail with one form of the three factor scores and not with the other.} Gain over the average on the reported scale, \V{n.g96} configurations, with 95\% intervals over configurations or developers.}
+\label{tab:learners}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/learners}
+\end{table}
+
+\subsection{Variants of the analysis}
+\label{app:grid}
+
+\begin{table}[!htb]
+\caption{\textbf{Other folds and seeds do not change the direction of the gains.} Ridge regression, economic four, reported scale. The rows with 89 use the earlier table with one row per model. The last two rows summarise twenty seeds of random folds.}
+\label{tab:folds}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/folds}
+\end{table}
+
+We repeated the test of prediction for the economic four in \V{grid.cells} variants, all on the reported scale. The variants combine five choices with the number of factors. The choices are the set of predictors, date adjustment, the rows, the folds and the linear learner. The rows are the \V{n.g96} configurations or the \V{pu.n89} earlier rows with one row per model (Appendix~\ref{app:planunit}). The folds are random, keep the configurations of one model together, or leave out one developer at a time. Table~\ref{tab:grid} and Figure~\ref{fig:grid} summarise the results.
+
+Only one choice changes the sign of the gain, namely the set of predictors. The one-factor score predicts better than the average in all variants that keep the other economic benchmarks or Terminal-Bench Hard among the predictors. Once these are removed, it predicts worse in all \V{gs.nonecon7.kpa.n} variants. The gain thus depends on predictors that resemble the targets. Two or more factors, by contrast, predict better than the average in every variant. Table~\ref{tab:folds} shows that other folds and other random seeds change the size of the gains but not their direction.
+
+\begin{table}[!htb]
+\caption{\textbf{The one-factor score loses its advantage once economic benchmarks and Terminal-Bench Hard leave the predictors.} Each row summarises 20 variants. The gain is measured against the average of the same predictors. The last three columns count the variants whose 95\% interval lies wholly above or wholly below zero, for each unit that is resampled.}
+\label{tab:grid}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/grid}
+\end{table}
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\textwidth]{figA1_grid.pdf}
+\caption{\FigGridCaption}
+\label{fig:grid}
+\end{figure}
+
+\subsection{Boundary solutions}
+\label{app:heywood}
+
+Many factor models with several factors do not have a stable solution at our sample size. A boundary solution is one in which a uniqueness reaches the lower bound of 0.005. Table~\ref{tab:heywood} gives the percentage of training folds in which this happens. With one factor it never does, so the test of H4 is not affected. With three factors it happens in \V{hey.g96.eleven.raw.random.k3}\% of the folds in the main analysis, and with more factors more often. Results for three or more factors should therefore be read with caution. In addition, the software stops at a local optimum in \V{verify.localfolds.g96} of \V{verify.targetfolds} fits with three factors. Replacing these fits by the best solution leaves the gain from one factor to three at $\V{verify.best.g96.f1-k3.econ}$.
+
+\begin{table}[!htb]
+\caption{\textbf{Boundary solutions never occur with one factor and are common with three or more.} Percentage of training folds with random splits, by set of predictors, date adjustment, number of rows and number of factors. A dash marks a number of factors that the predictors do not support.}
+\label{tab:heywood}
+\centering
+\footnotesize
+\fit{tables/heywood}
+\end{table}

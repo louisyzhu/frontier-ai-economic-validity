@@ -1,0 +1,24 @@
+% floats of the appendix fill the pages and stay within their section
+\renewcommand{\topfraction}{0.95}\renewcommand{\bottomfraction}{0.9}\renewcommand{\textfraction}{0.05}\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{4}\setcounter{bottomnumber}{3}\setcounter{totalnumber}{6}
+\makeatletter\setlength{\@fptop}{0pt}\makeatother % pages of floats start at the top
+\let\plainsection\section
+\renewcommand{\section}{\FloatBarrier\plainsection}
+% ===================== APPENDIX =====================
+\input{app_guide}
+\input{app_primer}
+\input{app_prior}
+\input{app_plan}
+\input{app_data}
+\input{app_estimators}
+\input{app_factors}
+\input{app_curve}
+\input{app_onedim}
+\input{app_block}
+\input{app_prediction}
+\input{app_tables}
+\input{app_checks}
+\input{app_repro}
+\ifanon\else
+\input{app_changes}
+\fi

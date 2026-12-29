@@ -1,0 +1,45 @@
+\section{How earlier studies treated scale and difficulty}
+\label{app:priorstudies}
+
+This appendix supports Section~\ref{sec:related}. Table~\ref{tab:prior} lists studies that extract dimensions from the scores of language models. For each, it gives the scale on which the authors worked and what they say about ceilings, floors or difficulty. The entries rest on the full texts.
+
+\begin{table}[!htb]
+\caption{\textbf{Studies that extract dimensions from model scores rarely connect the scale with the factors.} A z-score is a linear change of scale and leaves the curve between two benchmarks as it is.}
+\label{tab:prior}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.215\textwidth}>{\raggedright\arraybackslash}p{0.205\textwidth}>{\raggedright\arraybackslash}p{0.225\textwidth}>{\raggedright\arraybackslash}p{0.29\textwidth}@{}}
+\toprule
+Study & Scores & Method and scale & On ceilings, floors or difficulty \\
+\midrule
+\citet{burnell2023} & 29 models, 27 HELM tasks & Pearson correlations of scores & Not discussed \\
+\addlinespace[2pt]
+\citet{ilic2024} & 591 models, 12 tests & Pearson correlations of percentages & Reports skewness for each test and does not link it to factors \\
+\addlinespace[2pt]
+\citet{ruan2024} & About 77 models, 8 benchmarks & Principal components of centred accuracies & Reports saturation at both ends and does not link it to components \\
+\addlinespace[2pt]
+\citet{kearns2026} & 4{,}395 models, 19 subtasks & Factor models of reported scores and of logits corrected for guessing & Second factor loads on harder subtasks, which the author reads as a theme \\
+\addlinespace[2pt]
+\citet{maimon2026} & 60 models, 44 benchmarks & Principal axis factoring of z-scores & Finds that difficulty outweighs domain, and reads this as a difference in what tasks demand \\
+\addlinespace[2pt]
+\citet{haznitrama2026neurocognition} & 156 models, 10 benchmarks of Artificial Analysis & Principal axis factoring, type of correlation not named & Not discussed for the benchmarks \\
+\addlinespace[2pt]
+\citet{haznitrama2026largescale} & 1{,}618 models, 456 benchmarks, 1.8\% of cells filled & Minimum-residual factoring after imputation & Says that scores near the floor lower the correlations of the oldest models \\
+\addlinespace[2pt]
+\citet{hardy2026cartography} & Over 4{,}000 models, items of 6 benchmarks & Bifactor and item response models & Treats the difficulty of a benchmark as a nuisance to be controlled \\
+\addlinespace[2pt]
+\citet{burnham2025claudiness} & Data of Epoch AI, benchmarks since 2023 & Principal components of logits after imputation & Not discussed \\
+\addlinespace[2pt]
+\citet{krakauer2026rise} & 19 models, 5 benchmarks & Principal components of standardised scores & Says that harder benchmarks reveal a new dimension \\
+\addlinespace[2pt]
+\citet{sha2026benchscope} & 22 benchmarks, mostly results of single items & Singular values of results & Says that aggregates confound dimensions with difficulty \\
+\addlinespace[2pt]
+\citet{zeng2026every} & 84 models, 133 benchmarks & Seven transformations, then standardised & Describes ceilings and floors and uses them to predict missing scores \\
+\addlinespace[2pt]
+\citet{desai2026benchmarks} & 53 models, 56 benchmarks & Rank correlations and one-parameter item response models & Sets saturated benchmarks aside \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{The search.} On 28 December 2026 we searched the full text of 35 papers on the structure of model scores. We had found them through about forty queries to literature indices and the web. We searched for terms that would mark a discussion of the problem, such as ceiling, floor, saturation, skewness, difficulty factor, non-linear, rank-based and logit. We then read every sentence in which a word for difficulty or saturation stands near a word for factor, component, dimension or correlation. None of the papers uses the term difficulty factor or cites \citet{ferguson1941factorial}. Three warn that difficulty or saturation shapes correlations \citep{sha2026benchscope,navasardyan2026audit,chen2026crossirt}, but none tests whether it produces a further factor. The search did not cover supplements or text inside figures, and a study outside this set may have made the argument.

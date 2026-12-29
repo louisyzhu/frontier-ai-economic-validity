@@ -1,0 +1,5 @@
+cut,ari_taxonomy,ari_economic,groups
+2,-0.0425531914893617,0.16494845360824742,"gpqa,hle,omniscience,ifbench,lcr,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2"
+3,0.006230529595015576,0.06575342465753424,"hle,omniscience,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | gpqa,ifbench,lcr,scicode | tau2"
+4,0.04666666666666667,-0.02185792349726776,"hle,omniscience,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | gpqa,lcr,scicode | ifbench | tau2"
+5,-0.12037037037037036,-0.010810810810810811,"omniscience,terminalbenchHard,gdpval_elo,terminalbenchV21 | hle,critpt,tauBanking | gpqa,lcr,scicode | ifbench | tau2"

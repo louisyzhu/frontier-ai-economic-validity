@@ -1,0 +1,29 @@
+matrix,rule,k,detail
+G96_raw,parallel_analysis,1.0,eig2 0.912 vs 1.568
+G96_raw,kaiser,1.0,
+G96_raw,BIC,4.0,454.4;342.8;301.3;286.7;299.4
+G96_raw,AIC,5.0,392.8;253.1;185.9;148.2;140.4
+G96_raw,MAP,2.0,0.6058;0.0888;0.0701;0.0716;0.0721;0.0951
+G96_raw,cv_loglik,5.0,mean -9.707;-9.114;-8.859;-8.690;-8.674 | share 0.00;0.00;0.05;0.35;0.60
+G96_raw,first_eigenvalue_share,,0.7938
+G96_dateadj,parallel_analysis,1.0,eig2 1.311 vs 1.568
+G96_dateadj,kaiser,2.0,
+G96_dateadj,BIC,3.0,433.0;309.7;278.7;279.8;299.6
+G96_dateadj,AIC,5.0,371.4;219.9;163.3;141.3;140.6
+G96_dateadj,MAP,2.0,0.4664;0.0863;0.0609;0.0791;0.0811;0.1018
+G96_dateadj,cv_loglik,4.0,mean -11.802;-11.113;-10.887;-10.814;-10.900 | share 0.00;0.00;0.15;0.75;0.10
+G96_dateadj,first_eigenvalue_share,,0.7025
+G89_raw,parallel_analysis,1.0,eig2 0.909 vs 1.595
+G89_raw,kaiser,1.0,
+G89_raw,BIC,4.0,416.0;311.6;288.9;274.7;294.3
+G89_raw,AIC,5.0,356.3;224.5;176.9;140.4;140.0
+G89_raw,MAP,2.0,0.6187;0.0885;0.0640;0.0678;0.0710;0.0964
+G89_raw,cv_loglik,4.0,mean -9.447;-8.872;-8.655;-8.468;-8.501 | share 0.00;0.00;0.00;0.50;0.50
+G89_raw,first_eigenvalue_share,,0.8015
+G89_dateadj,parallel_analysis,1.0,eig2 1.333 vs 1.595
+G89_dateadj,kaiser,2.0,
+G89_dateadj,BIC,3.0,401.7;285.0;264.7;271.3;295.2
+G89_dateadj,AIC,4.0,342.0;197.9;152.7;136.9;140.9
+G89_dateadj,MAP,2.0,0.4781;0.0873;0.0556;0.0699;0.0832;0.1050
+G89_dateadj,cv_loglik,4.0,mean -11.677;-10.958;-10.725;-10.721;-10.815 | share 0.00;0.00;0.35;0.65;0.00
+G89_dateadj,first_eigenvalue_share,,0.7103

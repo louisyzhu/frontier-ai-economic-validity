@@ -1,0 +1,88 @@
+\section{Estimators}
+\label{app:derivations}
+
+This appendix supports Sections~\ref{sec:structural} and~\ref{sec:calibration}. Each paragraph defines one quantity and gives its formula.
+
+\paragraph{The factor model.} Let $\mathbf{z}$ hold the $p$ standardised scores of a model. The factor model states that
+\[
+\mathbf{z} = \Lambda \mathbf{f} + \boldsymbol{\varepsilon}, \qquad \Sigma = \Lambda \Phi \Lambda^{\top} + \Psi,
+\]
+where $\Lambda$ is the $p \times k$ matrix of loadings, $\mathbf{f}$ holds the factors with correlation matrix $\Phi$, and $\boldsymbol{\varepsilon}$ holds the parts that benchmarks do not share, with diagonal covariance $\Psi$. We estimate the parameters by maximum likelihood on the correlation matrix and require every uniqueness to be at least 0.005, the default of the software package. The likelihood can have several local optima. We therefore start each fit from \V{multistart.starts} points and keep the best solution.
+
+\paragraph{The share of the first factor.} H1 and H2(ii) concern the share of the common variance that belongs to the first factor. In the unrotated solution with $k$ factors, this share is
+\[
+s_{1}(k) = \frac{\sum_{j=1}^{p} \lambda_{j1}^{2}}{\sum_{m=1}^{k} \sum_{j=1}^{p} \lambda_{jm}^{2}}.
+\]
+It equals one when $k = 1$, so it is informative only for two or more factors. We use three factors, as the first analysis of this study did, and Table~\ref{tab:kmodels} reports the share for two to five.
+
+\paragraph{Date adjustment.} We regress each standardised benchmark on release date, $z_{j} = \beta_{0j} + \beta_{1j} d + r_{j}$, where $d$ is the number of days since the earliest release in the data. We then analyse the residuals $r_{j}$, standardised again. This removes a linear trend and leaves any other relation with time in place. For the tests of structure, we estimate the trend on all rows. For the test of prediction, we estimate it within each training fold and apply it to the held-out rows.
+
+\paragraph{Rules for the number of factors.} Table~\ref{tab:rules} defines the seven rules that we apply. The first three use the eigenvalues or the principal components of the correlation matrix $R$, and the others use the likelihood. Let $\ell_{1} \geq \dots \geq \ell_{p}$ be the eigenvalues of $R$, estimated from $n$ rows, and let
+\[
+F_{k} = \log\lvert\hat{\Sigma}_{k}\rvert - \log\lvert R\rvert + \mathrm{tr}(R\hat{\Sigma}_{k}^{-1}) - p
+\]
+measure how far the model with $k$ factors is from the data. The test statistic of this model is $\chi^{2}_{k} = (n-1)F_{k}$ on $\bigl((p-k)^{2} - (p+k)\bigr)/2$ degrees of freedom, and the model has $q_{k} = pk + p - k(k-1)/2$ parameters.
+
+\begin{table}[!htb]
+\caption{\textbf{Rules for the number of factors.} The plan chose the first rule.}
+\label{tab:rules}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\textwidth}>{\raggedright\arraybackslash}p{0.70\textwidth}@{}}
+\toprule
+Rule & What it keeps \\
+\midrule
+Parallel analysis (PA) & Factor $m$ if $\ell_{m}$ exceeds the 95th percentile of the $m$-th eigenvalue over 1{,}000 tables of independent normal data of the same size \citep{horn1965,glorfeld1995} \\
+Kaiser rule & Every factor with $\ell_{m} > 1$ \citep{kaiser1960} \\
+Minimum average partial (MAP) & The number $m$ of principal components after whose removal the squared partial correlations are smallest on average \citep{velicer1976determining} \\
+BIC & The $k$ with the smallest $\chi^{2}_{k} + q_{k}\log n$ \citep{schwarz1978} \\
+AIC & The $k$ with the smallest $\chi^{2}_{k} + 2q_{k}$ \citep{preacher2013choosing} \\
+Held-out likelihood & The $k$ whose fit to four fifths of the rows gives the last fifth the highest likelihood, on average over twenty random splits \\
+Exact fit & The smallest $k$ that the test with $\chi^{2}_{k}$ does not reject at the 5\% level \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Rotation.} For solutions with two or more factors, we use the oblimin rotation \citep{jennrich1966}, which minimises $\sum_{m<l}\sum_{j}\lambda_{jm}^{2}\lambda_{jl}^{2}$ and lets the factors correlate. The criterion can have several minima, and Appendix~\ref{app:curve} lists all of them for two factors. The rule of H3 is met by a factor on which every economic benchmark has an absolute loading of at least 0.40 that also exceeds its loadings on the other factors.
+
+\paragraph{The block statistic.} We fit one factor and compute the residuals $E = R - \hat{\lambda}\hat{\lambda}^{\top}$. For a set $S$ of $m$ benchmarks, the block statistic is
+\[
+T(S) = \frac{1}{m(m-1)} \sum_{i \in S}\sum_{j \in S,\, j \neq i} E_{ij}.
+\]
+We compute it for the economic four and for every other set of the same size. There are \V{blocks.four} sets of four and \V{blocks.five} sets of five among twelve benchmarks. We report the rank of the economic set, counted from the highest value.
+
+\paragraph{Forms of the predictors.} Within a training fold, let $Z$ hold the standardised scores on the eleven predictors and $R$ their correlation matrix. The average is the row mean of $Z$. The one-factor score is $ZR^{-1}\hat{\lambda}$, and the scores for $k$ factors are $ZR^{-1}\hat{\Lambda}$ with the rotated loadings $\hat{\Lambda}$. We call the latter the pattern form. The regression form $ZR^{-1}\hat{\Lambda}\hat{\Phi}$ contains the same information in other coordinates, and Appendix~\ref{app:trees} explains when the difference matters. Every score is oriented so that it correlates positively with the average.
+
+\subsection{Held-out prediction}
+\label{app:lobo}
+
+Figure~\ref{fig:lobo-proc} states the procedure for the test of prediction. Two safeguards keep the held-out rows out of the estimates. First, the standardisation, the date adjustment, the factor model and the weights of the factor scores are estimated on the training fold alone, and the target never enters the predictors. The only exception is the change of scale. Ranks have a meaning only within a sample, so we compute ranks, normal scores and logits once on all rows before the split. Second, the penalties and other settings of a learner are chosen by a second cross-validation inside each training fold \citep{varma2006}.
+
+\begin{figure}[!htb]
+\centering
+\small
+\fbox{\begin{minipage}{0.95\textwidth}
+\textbf{Procedure} \quad Held-out prediction of one benchmark from the others\\[2pt]
+\textbf{Input:} scores $X$ of models on twelve benchmarks, targets, forms of the predictors, learners.\\
+Express every column of $X$ on the chosen scale, once and on all rows.\\
+\textbf{For} each target $t$:\\
+\hspace*{1em} Split the rows into outer folds (five random folds in the main analysis).\\
+\hspace*{1em} \textbf{For} each outer fold:\\
+\hspace*{2em} Remove column $t$ from the predictors. Standardise all columns with statistics of the training rows.\\
+\hspace*{2em} For date-adjusted scores, subtract the trend in release date fitted on the training rows.\\
+\hspace*{2em} \textbf{For} each form of the predictors: compute its weights on the training rows and apply them to all rows.\\
+\hspace*{3em} \textbf{For} each learner: choose its settings by five-fold cross-validation on the training rows, refit it, \\
+\hspace*{3em} predict the held-out rows and store the squared errors.\\
+\textbf{For} each pair of forms $(A, B)$: average the squared error with $A$ minus that with $B$ over rows and targets, \\
+\hspace*{1em} and resample whole configurations, models or developers for the 95\% interval.
+\end{minipage}}
+\caption{\textbf{Every estimated step is repeated within the training fold.}}
+\label{fig:lobo-proc}
+\end{figure}
+
+The held-out error for target $t$ and form $A$ is $\mathrm{MSE}_{t}(A) = n^{-1}\sum_{i}(y_{it} - \hat{y}_{it}^{A})^{2}$, where $y_{it}$ is the target standardised with the training rows. The contrast between two forms is $\dmse_{t}(A \rightarrow B) = \mathrm{MSE}_{t}(A) - \mathrm{MSE}_{t}(B)$, and the pooled contrast is its mean over targets. In the main text, $A$ is always the average. The held-out $\Rsq$ of a target is one minus the ratio of the summed squared errors to the summed squared deviations of the target from its mean.
+
+The settings are searched over the following values. Ridge regression \citep{hoerl1970} uses penalties of 0.03, 0.1, 0.3, 1, 3, 10 and 30. Elastic net \citep{zou2005} uses penalties of 0.03, 0.1, 0.3 and 1 with mixing weights of 0.2, 0.5 and 0.8. Random forests \citep{breiman2001} have 300 trees, a maximum depth of four or none, and at least one or three rows per leaf. Gradient boosting \citep{friedman2001} has 200 trees of depth two or three and a learning rate of 0.05 or 0.1. We used the implementation of all four learners in scikit-learn \citep{pedregosa2011}.
+
+\paragraph{Intervals.} Let $d_{i}$ be the difference in squared error for row $i$, averaged over the targets. To resample a unit, we draw as many units as the data contain, with replacement, keep all rows of each drawn unit, and recompute the mean of $d_{i}$. We repeat this $B = 200{,}000$ times and report the 2.5th and 97.5th percentiles \citep{efron1993}. For statistics that need a new factor model or new eigenvalues in every draw, we use between 2{,}000 and 10{,}000 draws. Two properties of these intervals should be kept in mind. First, they take the fitted folds as given, and Table~\ref{tab:folds} shows how much the results move with other folds. Second, there are only \V{n.g96.dev} developers. Tests with so few clusters reject too often \citep{cameron2008bootstrap}, so intervals over developers may be too narrow.

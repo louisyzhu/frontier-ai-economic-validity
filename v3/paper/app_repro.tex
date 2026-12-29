@@ -1,0 +1,21 @@
+\section{Data source, timeline and reproducibility}
+\label{app:provenance}
+
+This appendix supports Section~\ref{sec:data} and the reproducibility statement.
+
+\paragraph{The snapshot.} All scores of the main analysis come from the public leaderboard page of Artificial Analysis \citep{aa2026}, which we captured on 6 July 2026. We stored the page exactly as we received it. Its SHA-256 hash is \texttt{6f19f8f08befaaf14cb2d995}\allowbreak\texttt{2e379404c39f246b52d7ae4d1c2aa44795404de6}. Since small details of implementation can change evaluation results \citep{biderman2024}, the hash fixes which version of the scores we used, whatever the live page shows today. A second source, the list of notable models of Epoch AI \citep{epoch2026}, enters only the check for training compute in Appendix~\ref{app:carried}. Of the five further score tables, one comes from our own snapshot and four are public. The \repo{} gives the address and hash of each copy, and it includes the copies whose licence allows this.
+
+\paragraph{The timeline of the plan.} We saved the plan at 14:18 UTC on 6 July 2026, captured the page at 15:17 and produced the first result at 15:23. The plan is therefore 59 minutes older than our copy of the data. However, the page was public before that, and our evidence for these times is the file record of the working environment. A registry would provide stronger evidence. The three copies of the plan that we kept are identical, and we deposited the plan in a public registry later. For these reasons, we call the hypotheses pre-specified and do not call the study pre-registered.
+
+\paragraph{What can be recomputed.} The released scripts recompute every result from the stored files, except the three results named in Appendix~\ref{app:carried}. Where they overlap with our first analysis, they agree with it. For example, the held-out errors of ridge regression, elastic net and gradient boosting agree to at least six decimals. For random forest, one setting chosen inside the folds differs for three-factor scores and changes the error by up to \V{check.canon.rf.dec}. Bootstrap intervals and simulation rates depend on random numbers and vary slightly with the seed. All other values are reproduced exactly on the machine that we used. A file with the release lists the version of every package.
+
+\paragraph{Numbers in the text.} We typed none of our results by hand. A script reads the result tables and writes a list of named values, the text refers to each value by its name, and a name without a value stops the build. A register with the release gives the source file, the row and the script for every value.
+
+\section{A second implementation}
+\label{app:verification}
+
+This appendix supports the reproducibility statement. To find errors in our own code, we had the main quantities recomputed by a second implementation. It started from the processed scores and from the definitions in the written plan. It did not use our scripts or their output, although the plan itself quotes a few values from the first analysis.
+
+The comparison covers \V{verify.n} quantities. They include the eigenvalues and thresholds of parallel analysis, the fit of models with one to five factors, the share of the first factor, the gains in prediction, the held-out $\Rsq$ and the block statistic. All \V{verify.n.count} counts agree. The largest difference is \V{verify.small.maxdiff} among values below two in size, \V{verify.big.maxrel} in relative terms among larger ones, and \V{verify.limit.maxdiff} among bootstrap limits with the same seeds. The second implementation covers the analyses on the reported scale. It was written before the change of scale and does not cover that part.
+
+It also found three problems that our code had missed, and the paper now reports each. The software had stopped at a local optimum when it fitted three factors to the earlier table with one row per model. The share of the first of three factors depends on the lower bound for uniquenesses (Appendix~\ref{app:factorcount}). Finally, a few fits inside the training folds were local optima as well (Appendix~\ref{app:heywood}).

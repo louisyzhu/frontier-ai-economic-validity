@@ -1,0 +1,5 @@
+scale,k_bic_observed,share_two_or_more,share_three_or_more,k_bic_max,n_samples,status
+reported,4,0.75,0.001,3,2000,unplanned
+logit,4,0.1835,0.0005,3,2000,unplanned
+rank,2,0.0005,0.0,2,2000,unplanned
+normal,2,0.0,0.0,1,2000,unplanned

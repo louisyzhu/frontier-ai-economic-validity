@@ -1,0 +1,97 @@
+name,developer,releaseDate,isReasoning,isOpenWeights,base,intelligenceIndex,variant,rows_of_base
+Qwen3 14B (Reasoning),Alibaba,2025-04-28,True,True,Qwen3 14B,10.3754010792707,(Reasoning),1
+Qwen3 235B A22B 2507 (Reasoning),Alibaba,2025-07-25,True,True,Qwen3 235B A22B 2507,19.608297149775,(Reasoning),1
+Qwen3 30B A3B 2507 (Reasoning),Alibaba,2025-07-30,True,True,Qwen3 30B A3B 2507,14.4377762633027,(Reasoning),1
+Qwen3 32B (Reasoning),Alibaba,2025-04-28,True,True,Qwen3 32B,11.5463546671141,(Reasoning),1
+Qwen3 8B (Reasoning),Alibaba,2025-04-28,True,True,Qwen3 8B,8.28648432223442,(Reasoning),1
+Qwen3 Next 80B A3B (Reasoning),Alibaba,2025-09-11,True,True,Qwen3 Next 80B A3B,16.7202061501106,(Reasoning),1
+Qwen3.5 122B A10B (Reasoning),Alibaba,2026-02-24,True,True,Qwen3.5 122B A10B,32.2791462784081,(Reasoning),1
+Qwen3.5 397B A17B (Reasoning),Alibaba,2026-02-16,True,True,Qwen3.5 397B A17B,33.6817059499116,(Reasoning),1
+Qwen3.5 9B (Reasoning),Alibaba,2026-03-02,True,True,Qwen3.5 9B,21.4379662021172,(Reasoning),1
+Qwen3.6 27B (Non-reasoning),Alibaba,2026-04-22,False,True,Qwen3.6 27B,30.4611236934534,(Non-reasoning),2
+Qwen3.6 27B (Reasoning),Alibaba,2026-04-22,True,True,Qwen3.6 27B,37.0516798775037,(Reasoning),2
+Qwen3.6 35B A3B (Reasoning),Alibaba,2026-04-16,True,True,Qwen3.6 35B A3B,31.649611240178,(Reasoning),1
+Qwen3.6 Plus,Alibaba,2026-04-02,True,False,Qwen3.6 Plus,39.5608411628461,,1
+Qwen3.7 Max,Alibaba,2026-05-19,True,False,Qwen3.7 Max,45.9937184770221,,1
+Qwen3.7 Plus,Alibaba,2026-06-01,True,False,Qwen3.7 Plus,38.9772279786141,,1
+Nova 2.0 Lite (high),Amazon,2025-10-29,True,False,Nova 2.0 Lite,18.1684165088961,(high),1
+Nova 2.0 Pro Preview (Non-reasoning),Amazon,2025-11-27,False,False,Nova 2.0 Pro Preview,14.3557330595446,(Non-reasoning),3
+Nova 2.0 Pro Preview (low),Amazon,2025-11-27,True,False,Nova 2.0 Pro Preview,19.6058827132159,(low),3
+Nova 2.0 Pro Preview (medium),Amazon,2025-11-27,True,False,Nova 2.0 Pro Preview,21.7654780663193,(medium),3
+Claude 3.5 Haiku,Anthropic,2024-10-22,False,False,Claude 3.5 Haiku,12.2608524930908,,1
+Claude 4 Sonnet (Reasoning),Anthropic,2025-05-22,True,False,Claude 4 Sonnet,28.9159672585524,(Reasoning),1
+Claude 4.5 Haiku (Reasoning),Anthropic,2025-10-15,True,False,Claude 4.5 Haiku,29.5762345971708,(Reasoning),1
+Claude 4.5 Sonnet (Reasoning),Anthropic,2025-09-29,True,False,Claude 4.5 Sonnet,36.4198423016253,(Reasoning),1
+"Claude Fable 5 (Adaptive Reasoning, Max Effort, Opus 4.8 Fallback)",Anthropic,2026-06-09,True,False,"Claude Fable 5 (Adaptive Reasoning, Max Effort, Opus 4.8 Fallback)",59.8606463217303,,1
+"Claude Opus 4.7 (Adaptive Reasoning, Max Effort)",Anthropic,2026-04-16,True,False,"Claude Opus 4.7 (Adaptive Reasoning, Max Effort)",53.5296569524586,,1
+"Claude Opus 4.8 (Adaptive Reasoning, Max Effort)",Anthropic,2026-05-28,True,False,"Claude Opus 4.8 (Adaptive Reasoning, Max Effort)",55.6920406995495,,1
+"Claude Sonnet 4.6 (Adaptive Reasoning, Max Effort)",Anthropic,2026-02-17,True,False,"Claude Sonnet 4.6 (Adaptive Reasoning, Max Effort)",47.2100024360452,,1
+Command A+,Cohere,2026-05-20,True,True,Command A+,22.5095334451485,,1
+DeepSeek R1 (Jan '25),DeepSeek,2025-01-20,True,True,DeepSeek R1 (Jan '25),18.5075067596643,,1
+DeepSeek V3 (Dec '24),DeepSeek,2024-12-26,False,True,DeepSeek V3 (Dec '24),14.160584979307,,1
+DeepSeek V3 0324,DeepSeek,2025-03-25,False,True,DeepSeek V3 0324,15.4301213476181,,1
+"DeepSeek V4 Flash (Reasoning, Max Effort)",DeepSeek,2026-04-24,True,True,DeepSeek V4 Flash,40.2825017625236,"(Reasoning, Max Effort)",1
+"DeepSeek V4 Pro (Reasoning, Max Effort)",DeepSeek,2026-04-24,True,True,DeepSeek V4 Pro,44.2735554261611,"(Reasoning, Max Effort)",1
+Gemini 2.5 Pro,Google,2025-06-05,True,False,Gemini 2.5 Pro,25.8175930098627,,1
+Gemini 3.1 Flash-Lite,Google,2026-03-03,True,False,Gemini 3.1 Flash-Lite,25.038457882447,,1
+Gemini 3.1 Pro Preview,Google,2026-02-19,True,False,Gemini 3.1 Pro Preview,46.4594206066426,,1
+Gemini 3.5 Flash (high),Google,2026-05-19,True,False,Gemini 3.5 Flash,50.2034858842254,(high),1
+Gemma 3 12B Instruct,Google,2025-03-12,False,True,Gemma 3 12B Instruct,5.50602790343347,,1
+Gemma 3 27B Instruct,Google,2025-03-12,False,True,Gemma 3 27B Instruct,7.41891747896191,,1
+Gemma 4 26B A4B (Reasoning),Google,2026-04-02,True,True,Gemma 4 26B A4B,25.6946061195095,(Reasoning),1
+Gemma 4 31B (Reasoning),Google,2026-04-02,True,True,Gemma 4 31B,29.3542081371995,(Reasoning),1
+Granite 4.1 30B,IBM,2026-04-29,False,True,Granite 4.1 30B,8.85991944342523,,1
+Granite 4.1 3B,IBM,2026-04-29,False,True,Granite 4.1 3B,4.6989056360793,,1
+Ring-2.6-1T,InclusionAI,2026-05-08,True,True,Ring-2.6-1T,30.5727263188268,,1
+Kimi K2.6,Kimi,2026-04-20,True,True,Kimi K2.6,42.8413910763059,,1
+Kimi K2.7 Code,Kimi,2026-06-12,True,True,Kimi K2.7 Code,41.9493685067994,,1
+K2 Think V2,MBZUAI Institute of Foundation Models,2025-12-15,True,True,K2 Think V2,17.2613662319887,,1
+Llama 3.1 Instruct 8B,Meta,2024-07-23,False,True,Llama 3.1 Instruct 8B,7.60997784439173,,1
+Llama 3.3 Instruct 70B,Meta,2024-12-06,False,True,Llama 3.3 Instruct 70B,9.40307621697656,,1
+Llama 4 Maverick,Meta,2025-04-05,False,True,Llama 4 Maverick,14.2657978659374,,1
+Llama 4 Scout,Meta,2025-04-05,False,True,Llama 4 Scout,10.0416226283387,,1
+Muse Spark,Meta,2026-04-08,True,False,Muse Spark,43.0555563074727,,1
+MiniMax-M2.7,MiniMax,2026-03-18,True,True,MiniMax-M2.7,38.1344947250387,,1
+MiniMax-M3,MiniMax,2026-06-01,True,True,MiniMax-M3,44.4372686326056,,1
+Devstral 2,Mistral,2025-12-09,False,True,Devstral 2,19.1572180630673,,1
+Devstral Small 2,Mistral,2025-12-09,False,True,Devstral Small 2,17.4365127569799,,1
+Magistral Medium 1.2,Mistral,2025-09-18,True,False,Magistral Medium 1.2,17.8744831166998,,1
+Magistral Small 1.2,Mistral,2025-09-17,True,True,Magistral Small 1.2,11.2923034993806,,1
+Ministral 3 14B,Mistral,2025-12-02,False,True,Ministral 3 14B,11.0525122563915,,1
+Ministral 3 3B,Mistral,2025-12-02,False,True,Ministral 3 3B,6.80100025864863,,1
+Ministral 3 8B,Mistral,2025-12-02,False,True,Ministral 3 8B,8.95728282101135,,1
+Mistral Large 3,Mistral,2025-12-02,False,True,Mistral Large 3,15.9300825619952,,1
+Mistral Medium 3.1,Mistral,2025-08-12,False,False,Mistral Medium 3.1,14.6788898631869,,1
+Mistral Medium 3.5,Mistral,2026-04-29,True,True,Mistral Medium 3.5,29.947307563003,,1
+Mistral Small 3.1,Mistral,2025-03-17,False,True,Mistral Small 3.1,14.7448087533968,,1
+Mistral Small 3.2,Mistral,2025-06-20,False,True,Mistral Small 3.2,10.557101536401,,1
+Mistral Small 4 (Reasoning),Mistral,2026-03-16,True,True,Mistral Small 4,19.5555163339516,(Reasoning),1
+NVIDIA Nemotron 3 Nano 30B A3B (Reasoning),NVIDIA,2025-12-15,True,True,NVIDIA Nemotron 3 Nano 30B A3B,14.1772902141795,(Reasoning),1
+NVIDIA Nemotron 3 Super 120B A12B (Reasoning),NVIDIA,2026-03-11,True,True,NVIDIA Nemotron 3 Super 120B A12B,25.4059430700317,(Reasoning),1
+Nemotron 3 Ultra 550B A55B (Reasoning),NVIDIA,2026-06-04,True,True,Nemotron 3 Ultra 550B A55B,37.7619546243905,(Reasoning),1
+GPT-4.1 mini,OpenAI,2025-04-14,False,False,GPT-4.1 mini,14.7656334909109,,1
+GPT-4.1 nano,OpenAI,2025-04-14,False,False,GPT-4.1 nano,9.57520479903005,,1
+GPT-5 (high),OpenAI,2025-08-07,True,False,GPT-5,34.7127335292454,(high),1
+GPT-5 mini (high),OpenAI,2025-08-07,True,False,GPT-5 mini,25.3051924538853,(high),1
+GPT-5.1 (high),OpenAI,2025-11-13,True,False,GPT-5.1,36.8735132371926,(high),1
+GPT-5.4 (xhigh),OpenAI,2026-03-05,True,False,GPT-5.4 (xhigh),51.4012420630147,,1
+GPT-5.4 mini (xhigh),OpenAI,2026-03-17,True,False,GPT-5.4 mini (xhigh),39.9783061419024,,1
+GPT-5.4 nano (xhigh),OpenAI,2026-03-17,True,False,GPT-5.4 nano (xhigh),38.2417263132715,,1
+GPT-5.5 (Non-reasoning),OpenAI,2026-04-23,False,False,GPT-5.5,35.3827351786589,(Non-reasoning),4
+GPT-5.5 (high),OpenAI,2026-04-23,True,False,GPT-5.5,53.1275095349873,(high),4
+GPT-5.5 (low),OpenAI,2026-04-23,True,False,GPT-5.5,43.4604883103599,(low),4
+GPT-5.5 (medium),OpenAI,2026-04-23,True,False,GPT-5.5,50.4090068672092,(medium),4
+GPT-5.5 (xhigh),OpenAI,2026-04-23,True,False,GPT-5.5 (xhigh),54.8375984166433,,1
+gpt-oss-120b (high),OpenAI,2025-08-05,True,True,gpt-oss-120b,23.8309678073278,(high),1
+gpt-oss-20b (high),OpenAI,2025-08-05,True,True,gpt-oss-20b,14.8851031229075,(high),1
+o3-mini (high),OpenAI,2025-01-31,True,False,o3-mini,15.6405170188467,(high),1
+MiniCPM-V 4.6 1.3B,OpenBMB,2026-05-11,False,True,MiniCPM-V 4.6 1.3B,4.19374442324631,,1
+Step 3.7 Flash,StepFun,2026-05-29,True,True,Step 3.7 Flash,29.7283976225226,,1
+Solar Pro 3,Upstage,2026-04-06,True,False,Solar Pro 3,14.135866278812,,1
+MiMo-V2-Flash (Non-reasoning),Xiaomi,2025-12-16,False,True,MiMo-V2-Flash,24.6700650875255,(Non-reasoning),1
+MiMo-V2.5-Pro,Xiaomi,2026-04-22,True,True,MiMo-V2.5-Pro,42.2394366693508,,1
+GLM-4.7 (Reasoning),Z AI,2025-12-22,True,True,GLM-4.7,33.70492387461,(Reasoning),1
+GLM-5.1 (Reasoning),Z AI,2026-04-07,True,True,GLM-5.1,40.1570857627689,(Reasoning),1
+GLM-5.2 (max),Z AI,2026-06-16,True,True,GLM-5.2 (max),51.0858347714416,,1
+Grok 4.3 (Non-reasoning),xAI,2026-04-30,False,False,Grok 4.3,24.7517904486036,(Non-reasoning),2
+Grok 4.3 (high),xAI,2026-04-30,True,False,Grok 4.3,37.5766393431307,(high),2

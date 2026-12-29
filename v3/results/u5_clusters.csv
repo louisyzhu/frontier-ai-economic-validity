@@ -1,0 +1,17 @@
+grid,transform,scale,ari_taxonomy,ari_economic,groups,B,share_economic4_alone,share_economic4_with_tbh_only,share_economic4_in_one_group,status
+G96,identity,raw,0.015345268542199489,-0.06451612903225806,"gpqa,hle,omniscience,lcr,scicode,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2,ifbench | critpt",2000,0.0,0.0,0.224,unplanned
+G96,identity,dateadj,0.006230529595015576,0.06575342465753424,"hle,omniscience,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | gpqa,ifbench,lcr,scicode | tau2",2000,0.0,0.0,0.0415,unplanned
+G96,rank,raw,0.040268456375838924,0.05013927576601671,"gpqa,hle,omniscience,lcr,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2 | ifbench",2000,0.0,0.003,0.104,unplanned
+G96,rank,dateadj,0.040268456375838924,0.05013927576601671,"gpqa,hle,omniscience,lcr,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2 | ifbench",2000,0.0,0.0,0.005,unplanned
+G96,normal,raw,0.040268456375838924,0.05013927576601671,"gpqa,hle,omniscience,lcr,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2 | ifbench",2000,0.0,0.0,0.0245,unplanned
+G96,normal,dateadj,0.040268456375838924,0.05013927576601671,"gpqa,hle,omniscience,lcr,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2 | ifbench",2000,0.0,0.0,0.0005,unplanned
+G96,logit,raw,0.1278772378516624,-0.06451612903225806,"tau2,ifbench | gpqa,hle,omniscience,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | lcr",2000,0.0,0.0,0.4305,unplanned
+G96,logit,dateadj,0.040268456375838924,0.05013927576601671,"gpqa,hle,omniscience,lcr,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2 | ifbench",2000,0.0,0.0,0.1555,unplanned
+G89,identity,raw,0.015345268542199489,-0.06451612903225806,"gpqa,hle,omniscience,lcr,scicode,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2,ifbench | critpt",2000,0.0,0.0,0.219,unplanned
+G89,identity,dateadj,0.015345268542199489,-0.06451612903225806,"tau2,ifbench | gpqa,hle,omniscience,lcr,scicode,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | critpt",2000,0.0,0.0,0.066,unplanned
+G89,rank,raw,0.040268456375838924,0.05013927576601671,"gpqa,hle,omniscience,lcr,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2 | ifbench",2000,0.0,0.0,0.137,unplanned
+G89,rank,dateadj,0.040268456375838924,0.05013927576601671,"gpqa,hle,omniscience,lcr,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2 | ifbench",2000,0.0,0.0,0.0065,unplanned
+G89,normal,raw,0.040268456375838924,0.05013927576601671,"gpqa,hle,omniscience,lcr,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2 | ifbench",2000,0.0,0.0,0.0365,unplanned
+G89,normal,dateadj,0.040268456375838924,0.05013927576601671,"gpqa,hle,omniscience,lcr,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2 | ifbench",2000,0.0,0.0,0.0015,unplanned
+G89,logit,raw,0.1278772378516624,-0.06451612903225806,"gpqa,hle,omniscience,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | tau2,ifbench | lcr",2000,0.0,0.0,0.494,unplanned
+G89,logit,dateadj,0.040268456375838924,0.05013927576601671,"gpqa,hle,omniscience,lcr,scicode,critpt,terminalbenchHard,gdpval_elo,terminalbenchV21,tauBanking | ifbench | tau2",2000,0.0,0.0,0.2415,unplanned

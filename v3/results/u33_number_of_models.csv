@@ -1,0 +1,6 @@
+n_models,check_1,check_2,both,n_draws,status
+50,0.995,0.055,0.055,200,unplanned
+96,1.0,0.235,0.235,200,unplanned
+200,1.0,0.665,0.665,200,unplanned
+400,1.0,0.955,0.955,200,unplanned
+1000,1.0,1.0,1.0,200,unplanned

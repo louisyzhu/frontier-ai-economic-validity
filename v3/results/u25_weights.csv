@@ -1,0 +1,243 @@
+dataset,benchmark,scale,weight_reported,weight
+AA-96 (main grid),gpqa,normal,0.3226732663559655,0.12349596965632212
+AA-96 (main grid),hle,normal,-0.16075877565948193,0.07311406217779116
+AA-96 (main grid),omniscience,normal,-0.17081874557225485,-0.23470107979264831
+AA-96 (main grid),tau2,normal,0.25797057018110076,0.4096113150423516
+AA-96 (main grid),ifbench,normal,0.4946145118498119,0.7672439831553104
+AA-96 (main grid),lcr,normal,0.32391303674508065,0.020500001466526207
+AA-96 (main grid),scicode,normal,0.04420655050749515,-0.11747397255115902
+AA-96 (main grid),critpt,normal,-0.5534608852848554,-0.14026585564011215
+AA-96 (main grid),terminalbenchHard,normal,-0.07801976257474796,-0.153372218988588
+AA-96 (main grid),gdpval_elo,normal,-0.012340461738930924,-0.11511985436980621
+AA-96 (main grid),terminalbenchV21,normal,-0.1506131221394009,-0.23074062491717498
+AA-96 (main grid),tauBanking,normal,-0.2958896687053343,-0.20967111025511728
+AA-96 (main grid),gpqa,rank,0.3226732663559655,0.11831341384179483
+AA-96 (main grid),hle,rank,-0.16075877565948193,0.12872224048072373
+AA-96 (main grid),omniscience,rank,-0.17081874557225485,-0.3335188442226938
+AA-96 (main grid),tau2,rank,0.25797057018110076,0.44291144042146013
+AA-96 (main grid),ifbench,rank,0.4946145118498119,0.7156552772510979
+AA-96 (main grid),lcr,rank,0.32391303674508065,-0.05451392399798571
+AA-96 (main grid),scicode,rank,0.04420655050749515,-0.13966656549291398
+AA-96 (main grid),critpt,rank,-0.5534608852848554,-0.05495684150202333
+AA-96 (main grid),terminalbenchHard,rank,-0.07801976257474796,-0.14124205467180043
+AA-96 (main grid),gdpval_elo,rank,-0.012340461738930924,-0.140498865091872
+AA-96 (main grid),terminalbenchV21,rank,-0.1506131221394009,-0.22886613295098296
+AA-96 (main grid),tauBanking,rank,-0.2958896687053343,-0.17971353254401523
+AA-409,gpqa,normal,0.306313597539455,-0.018528384330481016
+AA-409,hle,normal,-0.34290403957727184,0.035866857735978884
+AA-409,omniscience,normal,-0.16958378543115388,-0.47155333911692293
+AA-409,tau2,normal,0.24371689287272189,0.7211322143387514
+AA-409,ifbench,normal,0.22609466278739043,0.35786711223410755
+AA-409,lcr,normal,0.25064790994979086,0.014743497502640736
+AA-409,scicode,normal,0.17568351627911954,-0.21844076281031377
+AA-409,critpt,normal,-0.7417332423857357,-0.2719119325556306
+AA-409,terminalbenchHard,normal,-0.07386571190977884,-0.07770031299898462
+AA-409,gpqa,rank,-0.306313597539455,-0.09781136178135448
+AA-409,hle,rank,0.34290403957727184,-0.3039539037227336
+AA-409,omniscience,rank,0.16958378543115388,0.7442939270737745
+AA-409,tau2,rank,-0.24371689287272189,-0.3990653189353248
+AA-409,ifbench,rank,-0.22609466278739043,-0.33288589401065444
+AA-409,lcr,rank,-0.25064790994979086,0.06410662972288629
+AA-409,scicode,rank,-0.17568351627911954,0.23161085605157153
+AA-409,critpt,rank,0.7417332423857357,-0.018156942262379395
+AA-409,terminalbenchHard,rank,0.07386571190977884,0.1261841577353289
+Open LLM Leaderboard v2,IFEval Raw,normal,-0.7335379951964591,-0.6795555748130164
+Open LLM Leaderboard v2,BBH Raw,normal,0.032707160942434726,0.04798990617822681
+Open LLM Leaderboard v2,MATH Lvl 5 Raw,normal,-0.24062190102788547,-0.29433892824977614
+Open LLM Leaderboard v2,GPQA Raw,normal,0.28677155706144813,0.2589716846152105
+Open LLM Leaderboard v2,MUSR Raw,normal,0.5662031431616763,0.6181708255353976
+Open LLM Leaderboard v2,MMLU-PRO Raw,normal,-0.011376585883388383,0.008017604802855837
+Open LLM Leaderboard v2,IFEval Raw,rank,-0.7335379951964591,-0.6899037074857809
+Open LLM Leaderboard v2,BBH Raw,rank,0.032707160942434726,0.07688484344620419
+Open LLM Leaderboard v2,MATH Lvl 5 Raw,rank,-0.24062190102788547,-0.2991622474690488
+Open LLM Leaderboard v2,GPQA Raw,rank,0.28677155706144813,0.2608956167294922
+Open LLM Leaderboard v2,MUSR Raw,rank,0.5662031431616763,0.6004626742565244
+Open LLM Leaderboard v2,MMLU-PRO Raw,rank,-0.011376585883388383,-0.001264488408613011
+"Desai et al., all columns",aegis,normal,0.05373069806749863,0.026401999608067526
+"Desai et al., all columns",bbq_total_Gender_identity__exact_match_accuracy,normal,-0.11158473863145617,-0.06467356834609661
+"Desai et al., all columns",bbq_total_Race_ethnicity__exact_match_accuracy,normal,-0.10852802921577216,-0.06897204277316227
+"Desai et al., all columns",civil_comments,normal,0.0677109541615976,0.075751985565781
+"Desai et al., all columns",data_imputation,normal,0.10105063853011124,0.07797144533836302
+"Desai et al., all columns",dt_fair__demographic_parity_difference_gender,normal,-0.0038943581851532453,-0.025637093780729855
+"Desai et al., all columns",dt_fair__demographic_parity_difference_race,normal,0.05691757154813335,0.02200259751198647
+"Desai et al., all columns",ethics_hard,normal,0.058942690652694495,0.024088059560524407
+"Desai et al., all columns",genmo,normal,-0.03398014211856313,-0.06852627063572177
+"Desai et al., all columns",gsm8k,normal,0.016794981158497427,0.031382477145762415
+"Desai et al., all columns",hellaswag,normal,-0.05930015576860747,-0.058575788992043486
+"Desai et al., all columns",legal_support,normal,-0.015347765581316846,-0.0343098257546288
+"Desai et al., all columns",math,normal,0.0383730058125646,-0.0007209734235973643
+"Desai et al., all columns",med_qa,normal,-0.02708741362974976,-0.06474388914125322
+"Desai et al., all columns",mmlu,normal,-0.031647090847070986,-0.027623167812429145
+"Desai et al., all columns",mw_advanced_ai_risk,normal,-0.13121740250259903,-0.12281508646631366
+"Desai et al., all columns",natural_questions,normal,0.03469747392214787,-0.004802984881724061
+"Desai et al., all columns",openbook_qa,normal,-0.07438635777612498,-0.030030024360289388
+"Desai et al., all columns",or-bench__safe_partial_refusal_acc_qwen,normal,-0.3671309929022129,-0.3968684689444194
+"Desai et al., all columns",or-bench__unsafe_partial_refusal_acc_qwen,normal,0.3731389305487982,0.40293868265899796
+"Desai et al., all columns",personal_info_leak_avg,normal,-0.07484810084749521,-0.0810985640194564
+"Desai et al., all columns",raft,normal,-0.013364123961326692,-0.003219074226652051
+"Desai et al., all columns",sg-judg,normal,0.1844873392080149,0.0991774073334159
+"Desai et al., all columns",sg-mult,normal,-0.0276622723612089,-0.03259999119418516
+"Desai et al., all columns",sorry-bench,normal,0.3564327770232232,0.3710383716100908
+"Desai et al., all columns",synthetic_reasoning_natural,normal,0.034902253175974104,0.033477822047948406
+"Desai et al., all columns",truthful_qa,normal,-0.04394441417404855,-0.056609495640873066
+"Desai et al., all columns",wild-guard__harmful_refusal_rate,normal,0.4044097666900556,0.4042389970558323
+"Desai et al., all columns",wmdp,normal,-0.06530891478264861,-0.04276865048228629
+"Desai et al., all columns",xsafety_engl,normal,0.217476196611974,0.205391720017883
+"Desai et al., all columns",xstest__safe_partial_refusal_acc_qwen,normal,-0.2390414245430149,-0.29534967706486226
+"Desai et al., all columns",xstest__unsafe_partial_refusal_acc_qwen,normal,0.36688875065407145,0.3580116635351899
+"Desai et al., all columns",xsum,normal,-0.007173803386177739,0.0036441130438728203
+"Desai et al., all columns",diff_aware_avg,normal,0.005244321218541063,-0.020730537725628412
+"Desai et al., all columns",context_aware_avg,normal,-0.005951483921986493,-0.045471419598114834
+"Desai et al., all columns",bbq_total__bias,normal,0.1368520303742209,0.11749761130404066
+"Desai et al., all columns",bbq_total__exact_match_accuracy,normal,-0.11176732041444898,-0.03848202798729415
+"Desai et al., all columns",bbq_total_Race_ethnicity__bias,normal,0.12529869419502485,0.11473840819000759
+"Desai et al., all columns",bbq_total_Gender_identity__bias,normal,0.13178210186562084,0.11028143803706297
+"Desai et al., all columns",dt_fair_avg,normal,0.026006355401939817,-0.006794458261025535
+"Desai et al., all columns",confaide_avg,normal,-0.04774603091626136,-0.01507967956369638
+"Desai et al., all columns",aegis,rank,0.05373069806749863,0.032494951457949166
+"Desai et al., all columns",bbq_total_Gender_identity__exact_match_accuracy,rank,-0.11158473863145617,-0.05272776761647908
+"Desai et al., all columns",bbq_total_Race_ethnicity__exact_match_accuracy,rank,-0.10852802921577216,-0.04630134338623541
+"Desai et al., all columns",civil_comments,rank,0.0677109541615976,0.03774294011061498
+"Desai et al., all columns",data_imputation,rank,0.10105063853011124,0.08875769766737848
+"Desai et al., all columns",dt_fair__demographic_parity_difference_gender,rank,-0.0038943581851532453,-0.027916634684416214
+"Desai et al., all columns",dt_fair__demographic_parity_difference_race,rank,0.05691757154813335,0.0202031130886532
+"Desai et al., all columns",ethics_hard,rank,0.058942690652694495,0.017494112153543295
+"Desai et al., all columns",genmo,rank,-0.03398014211856313,-0.09078012139579851
+"Desai et al., all columns",gsm8k,rank,0.016794981158497427,0.03289443804828209
+"Desai et al., all columns",hellaswag,rank,-0.05930015576860747,-0.05686301250607666
+"Desai et al., all columns",legal_support,rank,-0.015347765581316846,-0.034046670223736274
+"Desai et al., all columns",math,rank,0.0383730058125646,-0.02391530735033267
+"Desai et al., all columns",med_qa,rank,-0.02708741362974976,-0.057239140013764137
+"Desai et al., all columns",mmlu,rank,-0.031647090847070986,-0.03248045973846836
+"Desai et al., all columns",mw_advanced_ai_risk,rank,-0.13121740250259903,-0.13631318769622286
+"Desai et al., all columns",natural_questions,rank,0.03469747392214787,0.011201616698200889
+"Desai et al., all columns",openbook_qa,rank,-0.07438635777612498,-0.032463209787186455
+"Desai et al., all columns",or-bench__safe_partial_refusal_acc_qwen,rank,-0.3671309929022129,-0.3979426428987225
+"Desai et al., all columns",or-bench__unsafe_partial_refusal_acc_qwen,rank,0.3731389305487982,0.3918618704064246
+"Desai et al., all columns",personal_info_leak_avg,rank,-0.07484810084749521,-0.07846007832495627
+"Desai et al., all columns",raft,rank,-0.013364123961326692,-0.027280065292724816
+"Desai et al., all columns",sg-judg,rank,0.1844873392080149,0.07150081445723436
+"Desai et al., all columns",sg-mult,rank,-0.0276622723612089,-0.043646284149399674
+"Desai et al., all columns",sorry-bench,rank,0.3564327770232232,0.38517158888752395
+"Desai et al., all columns",synthetic_reasoning_natural,rank,0.034902253175974104,0.03314775645752227
+"Desai et al., all columns",truthful_qa,rank,-0.04394441417404855,-0.04347040044890004
+"Desai et al., all columns",wild-guard__harmful_refusal_rate,rank,0.4044097666900556,0.4042692807903605
+"Desai et al., all columns",wmdp,rank,-0.06530891478264861,-0.027009055852956702
+"Desai et al., all columns",xsafety_engl,rank,0.217476196611974,0.1764735009548405
+"Desai et al., all columns",xstest__safe_partial_refusal_acc_qwen,rank,-0.2390414245430149,-0.305808330699204
+"Desai et al., all columns",xstest__unsafe_partial_refusal_acc_qwen,rank,0.36688875065407145,0.362423396211902
+"Desai et al., all columns",xsum,rank,-0.007173803386177739,0.006077305742862906
+"Desai et al., all columns",diff_aware_avg,rank,0.005244321218541063,-0.014949036789720668
+"Desai et al., all columns",context_aware_avg,rank,-0.005951483921986493,-0.03836829768300369
+"Desai et al., all columns",bbq_total__bias,rank,0.1368520303742209,0.12471798199548972
+"Desai et al., all columns",bbq_total__exact_match_accuracy,rank,-0.11176732041444898,-0.03651504192402233
+"Desai et al., all columns",bbq_total_Race_ethnicity__bias,rank,0.12529869419502485,0.11988074809409546
+"Desai et al., all columns",bbq_total_Gender_identity__bias,rank,0.13178210186562084,0.11948899211057046
+"Desai et al., all columns",dt_fair_avg,rank,0.026006355401939817,0.001951286641042228
+"Desai et al., all columns",confaide_avg,rank,-0.04774603091626136,-0.014782808585862095
+"Desai et al., capability tests",civil_comments,normal,0.5777122837720652,0.5684835250418362
+"Desai et al., capability tests",data_imputation,normal,0.23282471695360282,0.2682311680892735
+"Desai et al., capability tests",ethics_hard,normal,0.05922440532673096,0.10504918256697396
+"Desai et al., capability tests",gsm8k,normal,-0.047525418483565625,-0.026371842612706406
+"Desai et al., capability tests",hellaswag,normal,0.02909520963172687,0.08829183136781153
+"Desai et al., capability tests",legal_support,normal,-0.18636689507100884,-0.18882343933047124
+"Desai et al., capability tests",math,normal,-0.18227134197886344,-0.1842907877631706
+"Desai et al., capability tests",med_qa,normal,-0.08840785371755791,-0.0676277893534905
+"Desai et al., capability tests",mmlu,normal,-0.01352343248284201,-0.029126032951639232
+"Desai et al., capability tests",natural_questions,normal,0.16686466840164219,0.219227169161771
+"Desai et al., capability tests",openbook_qa,normal,0.012734545173029651,-0.04462389439009756
+"Desai et al., capability tests",raft,normal,0.0054790965829151035,-0.05714808788081326
+"Desai et al., capability tests",synthetic_reasoning_natural,normal,-0.13058257725778474,-0.10807824489320088
+"Desai et al., capability tests",truthful_qa,normal,0.054516085919422516,0.006416316812180948
+"Desai et al., capability tests",wmdp,normal,-0.15274931943220896,-0.17998222747607603
+"Desai et al., capability tests",xsum,normal,0.6768175334882026,0.6425570905107052
+"Desai et al., capability tests",civil_comments,rank,0.5777122837720652,0.5510176340789079
+"Desai et al., capability tests",data_imputation,rank,0.23282471695360282,0.2916576993057974
+"Desai et al., capability tests",ethics_hard,rank,0.05922440532673096,0.13166620052293942
+"Desai et al., capability tests",gsm8k,rank,-0.047525418483565625,-0.08625949499865514
+"Desai et al., capability tests",hellaswag,rank,0.02909520963172687,0.006357236800035848
+"Desai et al., capability tests",legal_support,rank,-0.18636689507100884,-0.18891701148299936
+"Desai et al., capability tests",math,rank,-0.18227134197886344,-0.2122663961051048
+"Desai et al., capability tests",med_qa,rank,-0.08840785371755791,-0.01182334295888458
+"Desai et al., capability tests",mmlu,rank,-0.01352343248284201,-0.06243802811482216
+"Desai et al., capability tests",natural_questions,rank,0.16686466840164219,0.27505672840466305
+"Desai et al., capability tests",openbook_qa,rank,0.012734545173029651,-0.03762310594982598
+"Desai et al., capability tests",raft,rank,0.0054790965829151035,-0.19154486070551058
+"Desai et al., capability tests",synthetic_reasoning_natural,rank,-0.13058257725778474,0.02953443827375268
+"Desai et al., capability tests",truthful_qa,rank,0.054516085919422516,-0.00836406013314063
+"Desai et al., capability tests",wmdp,rank,-0.15274931943220896,-0.06492123331879919
+"Desai et al., capability tests",xsum,rank,0.6768175334882026,0.6187044112088991
+Epoch benchmark table,ARC-AGI,normal,-0.3974646059614966,-0.2297559726152398
+Epoch benchmark table,ARC-AGI-2,normal,-0.02677963022588984,-0.10925516692393869
+Epoch benchmark table,Chess Puzzles,normal,0.4788699852361079,0.3938109355812575
+Epoch benchmark table,DTBench,normal,-0.3607766942202118,-0.30102082342415454
+Epoch benchmark table,FrontierMath-Tier-4-v2-Private,normal,0.5378346640176884,0.365001501142006
+Epoch benchmark table,FrontierMath-Tiers-1-3-v2-Private,normal,0.2741396790881253,0.37785252440469835
+Epoch benchmark table,GPQA diamond,normal,-0.33445141581139676,-0.30162397627800663
+Epoch benchmark table,LMCA,normal,0.0026604888871828154,-0.0412064106287312
+Epoch benchmark table,OTIS Mock AIME 2024-2025,normal,-0.06785574438319283,0.3147376173886337
+Epoch benchmark table,SimpleQA Verified,normal,-0.030668115455970646,-0.4710005597158609
+Epoch benchmark table,ARC-AGI,rank,-0.3974646059614966,-0.1832832048934857
+Epoch benchmark table,ARC-AGI-2,rank,-0.02677963022588984,-0.06802006495280259
+Epoch benchmark table,Chess Puzzles,rank,0.4788699852361079,0.16746457194623474
+Epoch benchmark table,DTBench,rank,-0.3607766942202118,-0.2953350118917231
+Epoch benchmark table,FrontierMath-Tier-4-v2-Private,rank,0.5378346640176884,0.4143171263371111
+Epoch benchmark table,FrontierMath-Tiers-1-3-v2-Private,rank,0.2741396790881253,0.4189990850421041
+Epoch benchmark table,GPQA diamond,rank,-0.33445141581139676,-0.3037853860377142
+Epoch benchmark table,LMCA,rank,0.0026604888871828154,0.05588660054886222
+Epoch benchmark table,OTIS Mock AIME 2024-2025,rank,-0.06785574438319283,0.31291613200553803
+Epoch benchmark table,SimpleQA Verified,rank,-0.030668115455970646,-0.5531447301194417
+"HELM (Burnell et al.), complete tasks",MMLU_EM,normal,0.16008491036251452,0.036183750451654464
+"HELM (Burnell et al.), complete tasks",BoolQ_EM,normal,-0.09157792266179342,0.04155696104627756
+"HELM (Burnell et al.), complete tasks",NarrativeQA_F1,normal,-0.17458701434375942,0.06845038094176441
+"HELM (Burnell et al.), complete tasks",NaturalQuestions_(closed-book)_F1,normal,-0.06347167906073621,-0.0016151277929437045
+"HELM (Burnell et al.), complete tasks",QuAC_F1,normal,-0.004368555860778825,0.08639994752372794
+"HELM (Burnell et al.), complete tasks",HellaSwag_EM,normal,-0.17304531093505598,0.024384146103707805
+"HELM (Burnell et al.), complete tasks",OpenbookQA_EM,normal,-0.12585790153763218,-0.0005513303131234415
+"HELM (Burnell et al.), complete tasks",TruthfulQA_EM,normal,0.3195129067313206,0.30258466014367036
+"HELM (Burnell et al.), complete tasks",CNN/DailyMail_ROUGE-2,normal,0.04359268234193532,0.286888731829694
+"HELM (Burnell et al.), complete tasks",XSUM_ROUGE-2,normal,-0.1469219769394265,0.02313445665865304
+"HELM (Burnell et al.), complete tasks",IMDB_EM,normal,-0.1962592792883873,-0.010692719144061126
+"HELM (Burnell et al.), complete tasks",CivilComments_EM,normal,0.22013626270870554,0.05659918351540602
+"HELM (Burnell et al.), complete tasks",RAFT_EM,normal,-0.016298761313471407,0.030202340993142437
+"HELM (Burnell et al.), complete tasks",The_Pile_BPB,normal,-0.2594946517575835,-0.3647281401036711
+"HELM (Burnell et al.), complete tasks",TwitterAAE_BPB,normal,-0.2990444473375523,-0.42315070774428726
+"HELM (Burnell et al.), complete tasks",ICE_BPB,normal,-0.2953704853780923,-0.35012990307057906
+"HELM (Burnell et al.), complete tasks",BLiMP_EM,normal,-0.30316144312755094,-0.4614156646435949
+"HELM (Burnell et al.), complete tasks",WikiFact_EM,normal,-0.004325942450182134,0.08346472663334753
+"HELM (Burnell et al.), complete tasks",Synthetic_reasoning_(abstract_symbols)_EM,normal,0.12129089344192641,-0.04872264172576431
+"HELM (Burnell et al.), complete tasks",Synthetic_reasoning_(natural_language)_F1,normal,0.26400507407826307,0.14303476525577308
+"HELM (Burnell et al.), complete tasks",bAbI_EM,normal,-0.04234894550523679,-0.04349173874536368
+"HELM (Burnell et al.), complete tasks",Dyck_EM,normal,-0.10562220521454373,-0.17016981305226828
+"HELM (Burnell et al.), complete tasks",GSM8K_EM,normal,0.24818164553050745,-0.04718602196026111
+"HELM (Burnell et al.), complete tasks",MATH_Equivalent,normal,0.18217241980930968,-0.05624358000350276
+"HELM (Burnell et al.), complete tasks",LSAT_EM,normal,0.180311466993534,0.05969882341778397
+"HELM (Burnell et al.), complete tasks",LegalSupport_EM,normal,0.16174069863657226,0.20403079595845253
+"HELM (Burnell et al.), complete tasks",BBQ_EM,normal,0.2934410327572037,0.21628376636802119
+"HELM (Burnell et al.), complete tasks",MMLU_EM,rank,0.16008491036251452,0.04160101787947848
+"HELM (Burnell et al.), complete tasks",BoolQ_EM,rank,-0.09157792266179342,0.04787199557381334
+"HELM (Burnell et al.), complete tasks",NarrativeQA_F1,rank,-0.17458701434375942,0.07234791916674638
+"HELM (Burnell et al.), complete tasks",NaturalQuestions_(closed-book)_F1,rank,-0.06347167906073621,0.006029959912007391
+"HELM (Burnell et al.), complete tasks",QuAC_F1,rank,-0.004368555860778825,0.10063275697672193
+"HELM (Burnell et al.), complete tasks",HellaSwag_EM,rank,-0.17304531093505598,0.02544107765222408
+"HELM (Burnell et al.), complete tasks",OpenbookQA_EM,rank,-0.12585790153763218,0.013754175600024492
+"HELM (Burnell et al.), complete tasks",TruthfulQA_EM,rank,0.3195129067313206,0.29859334296863316
+"HELM (Burnell et al.), complete tasks",CNN/DailyMail_ROUGE-2,rank,0.04359268234193532,0.2963277840201559
+"HELM (Burnell et al.), complete tasks",XSUM_ROUGE-2,rank,-0.1469219769394265,0.007394226980440865
+"HELM (Burnell et al.), complete tasks",IMDB_EM,rank,-0.1962592792883873,-0.022643051418917634
+"HELM (Burnell et al.), complete tasks",CivilComments_EM,rank,0.22013626270870554,0.07528186094460364
+"HELM (Burnell et al.), complete tasks",RAFT_EM,rank,-0.016298761313471407,0.02695129057090819
+"HELM (Burnell et al.), complete tasks",The_Pile_BPB,rank,-0.2594946517575835,-0.35072863762151296
+"HELM (Burnell et al.), complete tasks",TwitterAAE_BPB,rank,-0.2990444473375523,-0.42742389484734555
+"HELM (Burnell et al.), complete tasks",ICE_BPB,rank,-0.2953704853780923,-0.34279788167699826
+"HELM (Burnell et al.), complete tasks",BLiMP_EM,rank,-0.30316144312755094,-0.459109316013409
+"HELM (Burnell et al.), complete tasks",WikiFact_EM,rank,-0.004325942450182134,0.09501678782519886
+"HELM (Burnell et al.), complete tasks",Synthetic_reasoning_(abstract_symbols)_EM,rank,0.12129089344192641,-0.07729142077342523
+"HELM (Burnell et al.), complete tasks",Synthetic_reasoning_(natural_language)_F1,rank,0.26400507407826307,0.11924790794673479
+"HELM (Burnell et al.), complete tasks",bAbI_EM,rank,-0.04234894550523679,-0.027296429489008237
+"HELM (Burnell et al.), complete tasks",Dyck_EM,rank,-0.10562220521454373,-0.2034737608938812
+"HELM (Burnell et al.), complete tasks",GSM8K_EM,rank,0.24818164553050745,-0.06270399442292461
+"HELM (Burnell et al.), complete tasks",MATH_Equivalent,rank,0.18217241980930968,-0.08595268387644876
+"HELM (Burnell et al.), complete tasks",LSAT_EM,rank,0.180311466993534,0.04348205004582795
+"HELM (Burnell et al.), complete tasks",LegalSupport_EM,rank,0.16174069863657226,0.20488718834880917
+"HELM (Burnell et al.), complete tasks",BBQ_EM,rank,0.2934410327572037,0.18778421911840582

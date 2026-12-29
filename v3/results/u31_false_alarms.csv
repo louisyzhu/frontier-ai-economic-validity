@@ -1,0 +1,9 @@
+dataset,limits,check_1,check_2,both,congruence_p50,n_tables,status
+AA-96 (main grid),of the analysis,0.0604,0.0154,0.0089,0.45619697162969164,10000,unplanned
+AA-96 (main grid),of each table,0.0455,0.0,0.0,0.4586915060070205,2000,unplanned
+AA-409,of the analysis,0.1493,0.0076,0.0021,0.7485591500639528,10000,unplanned
+Open LLM Leaderboard v2,of the analysis,1.0,0.0406,0.0406,0.9976386230419614,10000,unplanned
+"Desai et al., all columns",of the analysis,0.4577,0.0205,0.0189,0.8351927099819396,10000,unplanned
+"Desai et al., capability tests",of the analysis,0.7707,0.0216,0.0214,0.9473327008748277,10000,unplanned
+Epoch benchmark table,of the analysis,0.0238,0.0109,0.0029,0.4365201866185585,10000,unplanned
+"HELM (Burnell et al.), complete tasks",of the analysis,0.0736,0.0103,0.0038,0.5419645510388764,10000,unplanned

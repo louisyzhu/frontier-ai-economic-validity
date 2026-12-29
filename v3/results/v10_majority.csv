@@ -1,0 +1,17 @@
+grid,learner,label,contrast,n_targets_cfg_above_zero,n_targets_base_above_zero
+G89,elasticnet,c1,mean->kpa,3,3
+G89,elasticnet,c2,mean->f1,3,3
+G89,elasticnet,c4,f1->k3,0,0
+G89,elasticnet,c5,mean->k3,2,2
+G89,ridge,c1,mean->kpa,3,3
+G89,ridge,c2,mean->f1,3,3
+G89,ridge,c4,f1->k3,1,1
+G89,ridge,c5,mean->k3,2,2
+G96,elasticnet,c1,mean->kpa,4,4
+G96,elasticnet,c2,mean->f1,4,4
+G96,elasticnet,c4,f1->k3,0,0
+G96,elasticnet,c5,mean->k3,2,2
+G96,ridge,c1,mean->kpa,4,4
+G96,ridge,c2,mean->f1,4,4
+G96,ridge,c4,f1->k3,0,0
+G96,ridge,c5,mean->k3,2,3

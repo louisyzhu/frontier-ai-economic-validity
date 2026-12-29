@@ -1,0 +1,8 @@
+name,developer,releaseDate,lacks
+Grok Build 0.1 0616,xAI,,"tau2,ifbench,terminalbenchHard"
+"Claude Sonnet 5 (Adaptive Reasoning, Max Effort)",Anthropic,2026-06-30,"tau2,ifbench,terminalbenchHard"
+Nex-N2-Pro,Nex AGI,2026-06-02,terminalbenchHard
+GPT-4o mini,OpenAI,2024-07-18,"omniscience,tau2,lcr,critpt,terminalbenchHard"
+DiffusionGemma 26B A4B,Google,2026-06-10,"tau2,terminalbenchHard"
+GPT-5.5 Instant (June 2026),OpenAI,2026-06-25,"tau2,ifbench,terminalbenchHard"
+"Claude Sonnet 5 (Non-reasoning, High Effort)",Anthropic,2026-06-30,"tau2,ifbench,terminalbenchHard"

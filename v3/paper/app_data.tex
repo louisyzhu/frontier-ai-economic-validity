@@ -1,0 +1,80 @@
+\section{Data}
+\label{app:data}
+
+This appendix supports Section~\ref{sec:data}. It describes the benchmarks, the rule for including them, the \V{n.g96} configurations, the table with one row per model and the correlations that the factor models analyse.
+
+\subsection{Benchmarks}
+\label{app:battery}
+
+Table~\ref{tab:battery} lists every candidate benchmark with what it scores, how many configurations have a score on it and what role it plays. The operator runs all twelve primary benchmarks itself, with one harness per benchmark \citep{aa2026}. Three of them, AA-Omniscience, AA-LCR and Terminal-Bench Hard, are benchmarks that the operator built or assembled.
+
+\begin{table}[!htb]
+\caption{\textbf{Candidate benchmarks.} Coverage is the number of configurations with a score, among the \V{n.parsed} in the snapshot and among the \V{n.retained} that pass the inclusion rule. A higher score is better on every benchmark.}
+\label{tab:battery}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\fit{tables/battery}
+\end{table}
+
+The benchmarks were introduced in separate papers, namely GDPval \citep{patwardhan2025gdpval}, Terminal-Bench \citep{merrill2026terminalbench}, \tauthree{} \citep{shi2026tauknowledge}, \tautwo{} \citep{barres2025tau2}, APEX-Agents \citep{vidgen2026apex}, GPQA Diamond \citep{rein2023gpqa}, HLE \citep{phan2025hle}, MMMU-Pro \citep{yue2025mmmupro}, SciCode \citep{tian2024scicode}, CritPt \citep{zhu2025critpt} and IFBench \citep{pyatkin2025ifbench}. In three cases, the column on the leaderboard differs from the published benchmark. First, the GDPval column is the operator's own implementation of the public tasks. A panel of language models compares outputs in pairs, and the comparisons are converted into an Elo rating \citep{aa2026}, whereas the authors of the benchmark use human experts \citep{patwardhan2025gdpval}. Second, the operator runs only the telecommunications part of \tautwo{}. Like the other benchmarks of this family \citep{yao2024taubench}, it scores an agent by the state that a conversation with a simulated user leaves behind. \tauthree{} is the banking part of $\tau$-Knowledge \citep{shi2026tauknowledge}. Third, the operator uses version 2.1 of Terminal-Bench, and the paper that we cite presents version 2.0.
+
+\subsection{The inclusion rule}
+\label{app:coverage}
+
+The rule has two thresholds, which the plan named and which we confirmed from counts of coverage alone, before we looked at any score. A benchmark stays if at least sixty configurations have a score on it. A configuration stays if it has a score on at least eight of the thirteen benchmarks that pass. One of the thirteen, MMMU-Pro, is not a primary benchmark. If we required it as well, only \V{n.g96.mmmu} of the \V{n.g96} complete configurations would remain.
+
+Coverage differs strongly between benchmarks. Three of the economic four have scores for about a fifth of the configurations, whereas \tautwo{} and the other eight have scores for most of them. The number of complete rows therefore depends on these three benchmarks. They have \V{n.sparse3} joint rows, of which \V{v4.in103not96} lack one or more of the other nine scores.
+
+\subsection{The \V{n.g96} complete configurations}
+\label{app:sample}
+
+The complete configurations are not a random part of the leaderboard. Table~\ref{tab:sample} compares them with the other \V{n.outside} configurations that pass the rule. They were released later, include more reasoning configurations, and score higher on each of the nine well-covered benchmarks, by \V{v4.smd.min} to \V{v4.smd.max} standard deviations. The operator thus ran the economic benchmarks mostly on recent and strong configurations. Table~\ref{tab:configs} lists all \V{n.g96}.
+
+\begin{table}[H]
+\caption{\textbf{The \V{n.g96} complete configurations are newer and stronger than the others.} Scores are standardised over all configurations that pass the rule. The figure in brackets is the difference between the two means divided by the pooled standard deviation.}
+\label{tab:sample}
+\centering
+\footnotesize
+\fit{tables/sample}
+\end{table}
+
+\input{tables/configs}
+
+\subsection{One row per model}
+\label{app:planunit}
+
+The plan named one row per model, at its best-scoring configuration. An earlier version of this study built \V{pu.n89} such rows, and two errors affected them. First, the code that removed the reasoning setting from a name missed some settings, such as ``(xhigh)''. GPT-5.5 (xhigh) therefore counted as a second model. Second, where the best configuration of a model lacked a score, the code took the score of another configuration of the same model. This happened for three models, namely GPT-5 mini, MiMo-V2-Flash and Nova 2.0 Lite, whose scores on GDPval, Terminal-Bench v2.1 and \tauthree{} came from another configuration.
+
+We now take the configuration of each model with the highest overall index of the operator, and we require all twelve scores at that configuration. This leaves \V{pu.n} rows. Table~\ref{tab:planunit} shows what the correction changes. The verdicts on the reported scale stay the same. On the other scales, however, the gain of the one-factor score becomes larger, and on normal scores the rule of H4 is now met when models are resampled. Removing the three filled rows alone has the same effect. The place of the economic four also depends on the rows. On unadjusted ranks, they are \V{sc.g96.rank.raw.rank.ord} of \V{blocks.four} blocks for the \V{n.g96} configurations and \V{pu.rank.rank.raw}th for the \V{pu.n} corrected rows. We use the corrected rows for H4 throughout. The earlier \V{pu.n89} rows remain only in some robustness checks, and we name them there.
+
+\begin{table}[!htb]
+\caption{\textbf{Correcting the table with one row per model changes one verdict.} Unadjusted scores unless stated otherwise. Where a cell holds three numbers, they belong to the reported scale, ranks and normal scores. The place of the economic four is counted among \V{blocks.four} blocks. The last four rows give the gain of the one-factor score over the average for five economic benchmarks under ridge regression, with a 95\% interval over models and the number of benchmarks that gain individually.}
+\label{tab:planunit}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\fit{tables/plan_unit}
+\end{table}
+
+\subsection{Scores and correlations}
+\label{app:eda}
+
+Table~\ref{tab:desc} describes the scores on each benchmark, and Table~\ref{tab:corr} gives the correlations that the factor models analyse. All unadjusted correlations are positive. They lie between \V{pearson.raw.min.g96} and \V{pearson.raw.max.g96} with a mean of \V{pearson.raw.mean.g96}, and the mean rank correlation is \V{spearman.mean.g96}. After date adjustment, they lie between \V{pearson.adj.min.g96} and \V{pearson.adj.max.g96} with a mean of \V{pearson.adj.mean.g96}. Two standard statistics confirm that the scores share enough variance for a factor analysis. Bartlett's statistic is \V{bartlett.chi2.g96} on \V{bartlett.df} degrees of freedom, and the Kaiser--Meyer--Olkin measure of sampling adequacy \citep{kaiser1970,kaiser1974rice} is \V{kmo.g96}.
+
+\begin{table}[!htb]
+\caption{\textbf{Scores on the twelve benchmarks, \V{n.g96} configurations.} Economic benchmarks are in bold. Means and standard deviations are in the units of the leaderboard, which are a fraction for ten benchmarks, a penalised score for AA-Omniscience and an Elo rating for GDPval. The last three columns give the $\Rsq$ of a regression on release date, the loading in a model with one factor, and the held-out $\Rsq$ of a ridge regression on the other eleven benchmarks.}
+\label{tab:desc}
+\centering
+\footnotesize
+\fit{tables/desc}
+\end{table}
+
+\begin{table}[!htb]
+\caption{\textbf{Correlations among the twelve benchmarks, \V{n.g96} configurations.} Unadjusted scores are below the diagonal and date-adjusted scores above it. Economic benchmarks are in bold.}
+\label{tab:corr}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\fit{tables/corr}
+\end{table}
